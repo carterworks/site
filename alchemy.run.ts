@@ -1,6 +1,6 @@
 import { adopt } from "alchemy/AdoptPolicy";
 import * as Alchemy from "alchemy";
-import * as Cloudflare from "alchemy/Cloudflare";
+import * as Cloudflare from "@alchemy.run/cloudflare";
 import * as Stage from "alchemy/Stage";
 import * as Effect from "effect/Effect";
 

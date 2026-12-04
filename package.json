@@ -37,13 +37,14 @@
     "deploy": "alchemy deploy"
   },
   "devDependencies": {
+    "@alchemy.run/cloudflare": "2.0.0-beta.88",
     "@astrojs/check": "0.9.10",
     "@astrojs/ts-plugin": "1.10.11",
-    "@effect/platform-node": "4.0.3",
+    "@effect/platform-node": "4.2.0",
     "@types/node": "25.9.3",
-    "alchemy": "2.0.0-beta.81",
+    "alchemy": "2.0.0-beta.88",
     "astro": "7.4.7",
-    "effect": "4.0.3",
+    "effect": "4.2.0",
     "happy-dom": "21.0.4",
     "oxfmt": "0.67.0",
     "playwright": "1.65.0",
