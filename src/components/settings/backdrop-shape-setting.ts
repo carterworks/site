@@ -18,6 +18,7 @@ export const SHAPES = [
   "dash",
   "slash",
   "cross",
+  "subpixel",
 ] as const;
 
 /**

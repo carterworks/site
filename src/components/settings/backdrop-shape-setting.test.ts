@@ -26,7 +26,7 @@ beforeEach(() => {
 
 test("picks a random shape for the visit, and keeps nothing past it", () => {
   const events = new EventTarget();
-  const shape = createBackdropShape(fixedRandom(0.5), events);
+  const shape = createBackdropShape(fixedRandom(0.45), events);
 
   load(events);
 
@@ -38,7 +38,7 @@ test("picks a random shape for the visit, and keeps nothing past it", () => {
 
 test("the visit's shape survives reloads and navigations", () => {
   const events = new EventTarget();
-  createBackdropShape(fixedRandom(0.5), events);
+  createBackdropShape(fixedRandom(0.45), events);
   load(events);
 
   const reloaded = new EventTarget();
@@ -65,7 +65,7 @@ test("a stored shape replaces the visit's", () => {
 
 test("with nothing stored, the row marks the shape on show as random", () => {
   const events = new EventTarget();
-  const shape = createBackdropShape(fixedRandom(0.5), events);
+  const shape = createBackdropShape(fixedRandom(0.45), events);
   load(events);
 
   expect(shape.label()).toBe("Hex (random)");
@@ -73,7 +73,7 @@ test("with nothing stored, the row marks the shape on show as random", () => {
 
 test("the first activation stores the random shape without changing it", () => {
   const events = new EventTarget();
-  const shape = createBackdropShape(fixedRandom(0.5), events);
+  const shape = createBackdropShape(fixedRandom(0.45), events);
   load(events);
 
   shape.cycle();
