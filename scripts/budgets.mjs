@@ -70,6 +70,7 @@ export default {
       "Amber LCD": 1,
       Thermal: 1,
       Grid: 1,
+      Color: 1,
     },
     offscreenPixels: {
       "Site in light": 0,
@@ -78,6 +79,7 @@ export default {
       "Amber LCD": 0,
       Thermal: 0,
       Grid: 0,
+      Color: 0,
     },
     blendedPixels: {
       "Site in light": 0,
@@ -86,6 +88,7 @@ export default {
       "Amber LCD": 0,
       Thermal: 0,
       Grid: 0,
+      Color: 0,
     },
   },
 };
