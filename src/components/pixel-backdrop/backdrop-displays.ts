@@ -108,6 +108,17 @@ export const DISPLAYS: Display[] = [
       ghostFall: 65,
     },
   },
+  // The package demo's colour panel, as it stands. A colour look's palette
+  // ignores the ink: each toy brings its own colours.
+  {
+    id: "color",
+    label: "Color",
+    scheme: "dark",
+    base: "#000000",
+    ink: "#ffffff",
+    page: { bg: "#000000", text: "#ffffff", accent: "#ffffff" },
+    look: { color: true, gap: 1, ghostRise: 35, ghostFall: 55 },
+  },
 ];
 
 type Scheme = Display["scheme"];
