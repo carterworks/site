@@ -181,8 +181,8 @@ importers:
         specifier: 3.7.4
         version: 3.7.4
       '@carterworks/pixel-backdrop':
-        specifier: 0.1.1
-        version: 0.1.1
+        specifier: 0.2.0
+        version: 0.2.0
       feed:
         specifier: 6.0.0
         version: 6.0.0
@@ -525,8 +525,8 @@ packages:
     resolution: {integrity: sha512-CuNiSqg7+e1cO/GjffyMOm5Tt2jUF9CWHHnvQ/UkqvtkGfHdgwEC0wpmq7fkN3gxwpRnrAN0WzO3vREKmNolMQ==}
     engines: {node: '>=18'}
 
-  '@carterworks/pixel-backdrop@0.1.1':
-    resolution: {integrity: sha512-85gbRdFJAlxVpR+/zo5mDNgERf05tsGUly3G95a4V5ZPfRfgYAlyWHVSMa72p+eS/Zl+fgWohPOO6j8FH7W4kA==}
+  '@carterworks/pixel-backdrop@0.2.0':
+    resolution: {integrity: sha512-/GIk4Dsnaml0q7ByEFrNlIfVvgIqkr4NnfD1QwalXiKHJ1esgowCoWniKFR+U3rDovRiftSd6WOVCTl6bZ0HFQ==}
 
   '@chevrotain/cst-dts-gen@10.5.0':
     resolution: {integrity: sha512-lhmC/FyqQ2o7pGK4Om+hzuDrm9rhFYIJ/AXoQBeongmn870Xeb0L6oGEiuR8nohFNL5sMaQEJWCxr1oIVIVXrw==}
@@ -3563,7 +3563,7 @@ snapshots:
     dependencies:
       fontkitten: 1.0.3
 
-  '@carterworks/pixel-backdrop@0.1.1': {}
+  '@carterworks/pixel-backdrop@0.2.0': {}
 
   '@chevrotain/cst-dts-gen@10.5.0':
     dependencies:

@@ -36,7 +36,11 @@ const PAGE = SITE.page.bg;
 const TEXT = SITE.page.text;
 const SITE_LOOK: Look = { ink: SITE.ink, gap: 2, levels: 5 };
 const POCKET = DISPLAYS.find(({ id }) => id === "pocket-lcd")!;
-const POCKET_LOOK: Look = { ...POCKET.look!, ink: POCKET.ink };
+const POCKET_LOOK: Look = {
+  ...POCKET.look!,
+  ink: POCKET.ink,
+  levels: POCKET.look!.levels!,
+};
 /** Finer than the backdrop's grid, so a title lit into it stays legible. */
 const DISPLAY_COLUMNS = 120;
 

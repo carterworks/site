@@ -20,4 +20,4 @@ overrides:
   yaml: ">=2.8.3"
 
 minimumReleaseAgeExclude:
-  - "@carterworks/pixel-backdrop@0.1.1"
+  - "@carterworks/pixel-backdrop@0.2.0"
