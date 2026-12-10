@@ -13,6 +13,8 @@ import {
 type Book = {
   id: string;
   shelf: Shelf;
+  title?: string;
+  series?: string;
   started?: string;
   finished?: string;
   stopped?: string;
@@ -79,6 +81,19 @@ test("bookshelfSections files a book put down under the year it was stopped, ove
       },
     ]),
   ).toEqual([["2026", [], ["dropped"]]]);
+});
+
+test("bookshelfSections lists books of a series finished on one day with the later ones first", () => {
+  const book = (title: string): Book => ({
+    id: title,
+    title,
+    series: "Saga",
+    shelf: "finished",
+    finished: "2026-08-26",
+  });
+  expect(
+    outline([book("Saga 9"), book("Saga"), book("Saga 11"), book("Saga 10")]),
+  ).toEqual([["2026", ["Saga 11", "Saga 10", "Saga 9", "Saga"], []]]);
 });
 
 test("bookshelfSections leaves out empty sections", () => {

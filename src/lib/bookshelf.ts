@@ -2,6 +2,8 @@ export type Shelf = "reading" | "finished" | "did-not-finish";
 
 type Shelved = {
   shelf: Shelf;
+  title?: string;
+  series?: string;
   started?: string;
   finished?: string;
   stopped?: string;
@@ -16,7 +18,8 @@ export type Section<T> = {
 
 /**
  * Reading first, then each year newest first, then what was finished or put
- * down at no known date. A book put down counts in the year it was stopped,
+ * down at no known date. Books of a series that share a date list the later
+ * ones first. A book put down counts in the year it was stopped,
  * or else started, as Fable records no date for stopping. Empty sections are
  * left out.
  */
@@ -24,8 +27,12 @@ export function bookshelfSections<T extends Shelved>(
   books: readonly T[],
 ): Section<T>[] {
   const on = (shelf: Shelf) => books.filter((book) => book.shelf === shelf);
+  const laterInSeries = (a: T, b: T) =>
+    a.series && a.series === b.series
+      ? (b.title ?? "").localeCompare(a.title ?? "", "en", { numeric: true })
+      : 0;
   const newestFirst = (date: (book: T) => string | undefined) => (a: T, b: T) =>
-    (date(b) ?? "").localeCompare(date(a) ?? "");
+    (date(b) ?? "").localeCompare(date(a) ?? "") || laterInSeries(a, b);
   const finished = on("finished").toSorted(
     newestFirst((book) => book.finished),
   );
