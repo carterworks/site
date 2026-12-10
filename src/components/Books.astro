@@ -74,7 +74,7 @@ const covers = await Promise.all(
 </ol>
 
 <script>
-  import { coverLook, MIRRORED, revealedLook } from "../lib/bookshelf";
+  import { coverLook, MIRRORED } from "../lib/bookshelf";
 
   type Look = ReturnType<typeof coverLook>;
 
@@ -123,8 +123,10 @@ const covers = await Promise.all(
     (entries) => {
       for (const { isIntersecting, target } of entries) {
         if (!(target instanceof BookCover)) continue;
-        if (isIntersecting && hoverless.matches) target.reveal();
-        else target.conceal();
+        target.toggleAttribute(
+          "data-revealed",
+          isIntersecting && hoverless.matches,
+        );
       }
     },
     { rootMargin: "-35% 0px" },
@@ -133,35 +135,25 @@ const covers = await Promise.all(
   /**
    * A cover drawn on a small pixel panel in the backdrop's display and shape.
    * It dissolves in as it comes into view and into a new look when the
-   * backdrop changes, as the backdrop does between toys, and pointing at or
-   * focusing its link dissolves the panel away to the cover underneath.
+   * backdrop changes, as the backdrop does between toys. Pointing at or
+   * focusing its link fades the panel out to the cover underneath.
    */
   class BookCover extends HTMLElement {
     #canvas = this.querySelector("emulated-canvas");
     #cover = this.querySelector<HTMLImageElement>("img.cover");
-    #link = this.closest("a");
-    #revealed = false;
     #lit = false;
 
     connectedCallback() {
-      if (this.#canvas === null || this.#link === null) return;
+      if (this.#canvas === null) return;
       void customElements.whenDefined("emulated-canvas").then(() => {
         if (this.isConnected) onScreen.observe(this);
       });
-      this.#link.addEventListener("pointerenter", this.reveal);
-      this.#link.addEventListener("focusin", this.reveal);
-      this.#link.addEventListener("pointerleave", this.conceal);
-      this.#link.addEventListener("focusout", this.conceal);
     }
 
     disconnectedCallback() {
       shown.delete(this);
       onScreen.unobserve(this);
       centred.unobserve(this);
-      this.#link?.removeEventListener("pointerenter", this.reveal);
-      this.#link?.removeEventListener("focusin", this.reveal);
-      this.#link?.removeEventListener("pointerleave", this.conceal);
-      this.#link?.removeEventListener("focusout", this.conceal);
     }
 
     /** Panels are costly to set up, so only those coming into view are. */
@@ -185,24 +177,11 @@ const covers = await Promise.all(
       });
     }
 
-    reveal = () => {
-      if (this.#revealed) return;
-      this.#revealed = true;
-      this.restyle();
-    };
-
-    conceal = () => {
-      const link = this.#link;
-      if (!this.#revealed || link?.matches(":hover, :focus-visible")) return;
-      this.#revealed = false;
-      this.restyle();
-    };
-
     #style() {
       const canvas = this.#canvas;
       const backdrop = backdropLook();
       if (canvas === null || backdrop === undefined) return false;
-      const look = this.#revealed ? revealedLook(backdrop.look) : backdrop.look;
+      const look = backdrop.look;
       for (const [name, value] of Object.entries(look)) {
         if (reduced.matches && name.startsWith("data-ghost")) continue;
         if (value === null) canvas.removeAttribute(name);
@@ -237,7 +216,7 @@ const covers = await Promise.all(
       if (!canvas || !cover || !context) return;
       const size = canvas.width;
       context.clearRect(0, 0, size, size);
-      if (this.#revealed || !this.#lit) return;
+      if (!this.#lit) return;
       const look = canvas.dataset;
       const glow = (1.3 * size) / Math.min(cover.naturalWidth, cover.naturalHeight);
       context.filter = `blur(${size / 16}px) saturate(1.3)`;
@@ -340,6 +319,15 @@ const covers = await Promise.all(
   emulated-canvas {
     position: relative;
     place-self: start;
+
+    a:is(:hover, :focus-visible) &,
+    [data-revealed] > & {
+      opacity: 0;
+    }
+
+    @media (prefers-reduced-motion: no-preference) {
+      transition: opacity 0.2s ease-out;
+    }
 
     /* The canvas's own :host display outranks the browser's [hidden] rule. */
     &[hidden] {

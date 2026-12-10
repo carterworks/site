@@ -155,13 +155,3 @@ export function coverLook(read: (name: string) => string | null): Attributes {
     "data-palette-invert": base && ink && luma(ink) < luma(base) ? "" : null,
   };
 }
-
-/** The look with its palette off, so a cleared bitmap shows what lies beneath. */
-export function revealedLook(look: Attributes): Attributes {
-  return Object.fromEntries(
-    Object.entries(look).map(([name, value]) => [
-      name,
-      name.startsWith("data-palette-") ? null : value,
-    ]),
-  );
-}

@@ -6,7 +6,6 @@ import {
   finishedIn,
   formatReadingDate,
   latestBook,
-  revealedLook,
   type Shelf,
 } from "./bookshelf";
 
@@ -189,12 +188,4 @@ test("coverLook keeps a palette whose ink is the lighter colour the right way ro
 
 test("coverLook draws no gap when the backdrop has none", () => {
   expect(coverLook(reading({ "data-gap": "0" }))["data-gap"]).toBe("0");
-});
-
-test("revealedLook turns the palette off and keeps the rest", () => {
-  const revealed = revealedLook(coverLook(reading(pocketLcd)));
-  expect(revealed["data-palette-base"]).toBeNull();
-  expect(revealed["data-palette-invert"]).toBeNull();
-  expect(revealed["data-shape"]).toBe("hex");
-  expect(revealed["data-gap"]).toBe("1");
 });
