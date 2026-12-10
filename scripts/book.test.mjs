@@ -35,6 +35,15 @@ test("entryFor writes the book in the file's field order, with the shelf's own d
 `);
 });
 
+test("entryFor leaves out a subtitle that only repeats the title", () => {
+  const entry = entryFor(
+    { ...windAndTruth, subtitle: windAndTruth.title },
+    "wind-and-truth",
+    { shelf: "finished", date: "2026" },
+  );
+  expect(entry).not.toContain("subtitle");
+});
+
 test("entryFor records when a book was started or put down", () => {
   const reading = entryFor(windAndTruth, "w", {
     shelf: "reading",

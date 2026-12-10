@@ -61,7 +61,9 @@ export function entryFor(book, id, { shelf, date }) {
   return [
     `- id: ${id}`,
     `  title: ${quote(book.title)}`,
-    book.subtitle && `  subtitle: ${quote(book.subtitle)}`,
+    book.subtitle !== book.title &&
+      book.subtitle &&
+      `  subtitle: ${quote(book.subtitle)}`,
     `  authors: [${book.authors.map(({ name }) => quote(name)).join(", ")}]`,
     book.series_title && `  series: ${quote(book.series_title)}`,
     `  shelf: ${shelf}`,
