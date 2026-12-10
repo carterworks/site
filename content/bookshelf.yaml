@@ -67,6 +67,7 @@
   title: "Scion"
   authors: ["James Islington"]
   shelf: finished
+  finished: "2026-09"
   pages: 240
   isbn: "9781668239261"
   fable: "https://fable.co/book/scion-by-james-islington-9781668239261"
@@ -258,6 +259,7 @@
   authors: ["Scott Meyer"]
   series: "Magic 2.0"
   shelf: finished
+  finished: "2024-05-13"
   pages: 431
   isbn: "9781477823484"
   fable: "https://fable.co/book/spell-or-high-water-magic-20-2-by-scott-meyer-9781477823484"
@@ -296,6 +298,7 @@
   authors: ["Jim Butcher"]
   series: "The Dresden Files"
   shelf: finished
+  finished: "2024-07-25"
   pages: 378
   isbn: "XxPnCoaaxC"
   fable: "https://fable.co/book/grave-peril-the-dresden-files-3-by-jim-butcher-XxPnCoaaxC"
@@ -363,6 +366,7 @@
   authors: ["Jim Butcher"]
   series: "The Dresden Files"
   shelf: finished
+  finished: "2024-08-03"
   pages: 372
   isbn: "0451459873"
   fable: "https://fable.co/book/blood-rites-the-dresden-files-6-by-jim-butcher-0451459873"
@@ -391,6 +395,7 @@
   authors: ["Jim Butcher"]
   series: "The Dresden Files"
   shelf: finished
+  finished: "2024-08-09"
   pages: 481
   isbn: "9780451463791"
   fable: "https://fable.co/book/ghost-story-the-dresden-files-13-by-jim-butcher-9780451463791"
@@ -468,6 +473,7 @@
   authors: ["Jim Butcher"]
   series: "The Dresden Files"
   shelf: finished
+  finished: "2024-08-14"
   pages: 340
   isbn: "0451464419"
   fable: "https://fable.co/book/peace-talks-the-dresden-files-16-by-jim-butcher-0451464419"
@@ -484,6 +490,7 @@
   title: "Jade Legacy"
   authors: ["Fonda Lee"]
   shelf: finished
+  finished: "2024-10-08"
   pages: 713
   isbn: "9780356510590"
   fable: "https://fable.co/book/jade-legacy-by-fonda-lee-9780356510590"
@@ -502,6 +509,7 @@
   authors: ["Fonda Lee"]
   series: "The Green Bone Saga"
   shelf: finished
+  finished: "2024-09-26"
   pages: 540
   isbn: "9780316440882"
   fable: "https://fable.co/book/new-jade-city-the-green-bone-saga-1-by-fonda-lee-9780316440882"
@@ -634,6 +642,7 @@
   title: "Spinning Silver"
   authors: ["Naomi Novik"]
   shelf: finished
+  finished: "2025-04-17"
   pages: 465
   isbn: "B0FSK8JNTG"
   fable: "https://fable.co/book/spinning-silver-by-naomi-novik-B0FSK8JNTG"
@@ -718,6 +727,7 @@
   authors: ["Becky Chambers"]
   series: "Monk & Robot"
   shelf: finished
+  finished: "2023-12-03"
   pages: 151
   isbn: "B0FSKGSDZ6"
   fable: "https://fable.co/book/a-psalm-for-the-wild-built-monk-robot-1-by-becky-chambers-B0FSKGSDZ6"
@@ -726,6 +736,7 @@
   authors: ["Brent Weeks"]
   series: "Lightbringer"
   shelf: finished
+  finished: "2023-12-03"
   pages: 40
   isbn: "B0DM1HDT16"
   fable: "https://fable.co/book/gunners-apprentice-lightbringer-25-by-brent-weeks-B0DM1HDT16"
@@ -733,6 +744,7 @@
   title: "The Burning White"
   authors: ["Brent Weeks"]
   shelf: finished
+  finished: "2023-11-26"
   pages: 960
   isbn: "9780316251303"
   fable: "https://fable.co/book/the-burning-white-by-brent-weeks-9780316251303"
@@ -769,6 +781,7 @@
   title: "Heir"
   authors: ["Sabaa Tahir"]
   shelf: finished
+  finished: "2025-07"
   pages: 512
   isbn: "9780593616949"
   fable: "https://fable.co/book/heir-by-sabaa-tahir-9780593616949"
@@ -795,6 +808,7 @@
   authors: ["Brent Weeks"]
   series: "Lightbringer"
   shelf: finished
+  finished: "2023-11-18"
   pages: 816
   isbn: "9780316235556"
   fable: "https://fable.co/book/the-broken-eye-by-brent-weeks-9780316235556"
@@ -957,6 +971,7 @@
   title: "Scythe"
   authors: ["Neal Shusterman"]
   shelf: finished
+  finished: "2024-01-20"
   pages: 435
   isbn: "B0DLSY3DQL"
   fable: "https://fable.co/book/scythe-by-neal-shusterman-B0DLSY3DQL"
@@ -965,6 +980,7 @@
   authors: ["Tamsyn Muir"]
   series: "The Locked Tomb"
   shelf: finished
+  finished: "2025-09-07"
   pages: 496
   isbn: "9781250854117"
   fable: "https://fable.co/book/nona-the-ninth-the-locked-tomb-series-by-tamsyn-muir-9781250854117"
@@ -982,6 +998,7 @@
   authors: ["Tamsyn Muir"]
   series: "The Locked Tomb"
   shelf: finished
+  finished: "2025-07-14"
   pages: 512
   isbn: "9781250313225"
   fable: "https://fable.co/book/harrow-the-ninth-the-locked-tomb-2-by-tamsyn-muir-9781250313225"
@@ -990,6 +1007,7 @@
   authors: ["Nick Martell"]
   series: "The Legacy of the Mercenary Kings"
   shelf: finished
+  finished: "2024-02-22"
   pages: 592
   isbn: "9781534437845"
   fable: "https://fable.co/book/the-voyage-of-the-forgotten-the-legacy-of-the-mercenary-kings-3-by-nick-martell-9781534437845"
@@ -1094,6 +1112,7 @@
   authors: ["Frank Beddor"]
   series: "The Looking Glass Wars"
   shelf: finished
+  finished: "2024-02-27"
   pages: 384
   isbn: "0803731531"
   fable: "https://fable.co/book/the-looking-glass-wars-the-looking-glass-wars-1-by-frank-beddor-0803731531"
@@ -1168,6 +1187,7 @@
   title: "Heretical Fishing: A Cozy Guide to Annoying the Cults, Outsmarting the Fish, and Alienating Oneself"
   authors: ["Haylock Jobson"]
   shelf: finished
+  finished: "2026-02-14"
   pages: 533
   isbn: "9781039453111"
   fable: "https://fable.co/book/heretical-fishing-a-cozy-guide-to-annoying-the-cults-outsmarting-the-fish-and-alienating-oneself-by-haylock-jobson-9781039453111"
@@ -1184,6 +1204,7 @@
   title: "Argylle"
   authors: ["Elly Conway"]
   shelf: finished
+  finished: "2024-04-14"
   pages: 384
   isbn: "9780593600016"
   fable: "https://fable.co/book/argylle-by-elly-conway-9780593600016"
@@ -1259,6 +1280,7 @@
   title: "The Perfect Run III"
   authors: ["Maxime J. Durand"]
   shelf: finished
+  finished: "2026-03-22"
   pages: 656
   isbn: "B09NPBL57X"
   fable: "https://fable.co/book/the-perfect-run-iii-by-maxime-j-durand-B09NPBL57X"
@@ -1266,6 +1288,7 @@
   title: "The Perfect Run II"
   authors: ["Maxime J. Durand"]
   shelf: finished
+  finished: "2026-03-22"
   pages: 653
   isbn: "lCY9na8ozl"
   fable: "https://fable.co/book/the-perfect-run-ii-by-maxime-j-durand-lCY9na8ozl"
@@ -1303,6 +1326,7 @@
   authors: ["Matt Dinniman"]
   series: "Dungeon Crawler Carl"
   shelf: finished
+  finished: "2024-05-07"
   pages: 732
   isbn: "B09R6C5X88"
   fable: "https://fable.co/book/the-butchers-masquerade-dungeon-crawler-carl-5-by-matt-dinniman-B09R6C5X88"
@@ -1341,6 +1365,7 @@
   authors: ["Dennis E. Taylor"]
   series: "Bobiverse"
   shelf: finished
+  finished: "2024-05-01"
   isbn: "B088C51F5H"
   fable: "https://fable.co/book/heavens-river-bobiverse-4-by-dennis-e-taylor-B088C51F5H"
 - id: for-we-are-many-bobiverse-2
