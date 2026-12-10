@@ -1,15 +1,9 @@
 import { expect, test } from "vitest";
 import {
   bookshelfSections,
-  coverLook,
   formatAuthors,
-  finishedIn,
   formatReadingDate,
-  latestBook,
   type Shelf,
-  WAVE_STAGES,
-  waveStage,
-  waveThresholds,
 } from "./bookshelf";
 
 type Book = {
@@ -21,6 +15,7 @@ type Book = {
   started?: string;
   finished?: string;
   stopped?: string;
+  hidden?: boolean;
 };
 
 test("formatReadingDate keeps the precision the date was recorded at", () => {
@@ -135,136 +130,26 @@ test("bookshelfSections leaves out empty sections", () => {
   ).toEqual(["undated"]);
 });
 
-test("latestBook is the book being read", () => {
-  expect(
-    latestBook([
-      { id: "done", shelf: "finished", finished: "2026-11-04" },
-      { id: "now", shelf: "reading", started: "2026-11-10" },
-    ])?.id,
-  ).toBe("now");
-});
-
-test("latestBook is otherwise the book finished last, never one put down", () => {
-  expect(
-    latestBook([
-      { id: "older", shelf: "finished", finished: "2026-03" },
-      { id: "dropped", shelf: "did-not-finish", stopped: "2026-12-01" },
-      { id: "newer", shelf: "finished", finished: "2026-11-04" },
-      { id: "undated", shelf: "finished" },
-    ])?.id,
-  ).toBe("newer");
-});
-
-test("finishedIn counts the books finished in a year", () => {
-  const books: Book[] = [
-    { id: "a", shelf: "finished", finished: "2026-11-04" },
-    { id: "b", shelf: "finished", finished: "2026" },
-    { id: "c", shelf: "finished", finished: "2025-12-31" },
-    { id: "d", shelf: "did-not-finish", stopped: "2026-02" },
-    { id: "e", shelf: "reading", started: "2026-12" },
-  ];
-  expect(finishedIn(books, 2026)).toBe(2);
-});
-
 test("formatAuthors joins names as an English list", () => {
   expect(formatAuthors(["Dan Wells"])).toBe("Dan Wells");
   expect(formatAuthors(["A", "B", "C"])).toBe("A, B, and C");
 });
 
-const pocketLcd: Record<string, string> = {
-  "data-gap": "2",
-  "data-shape": "hex",
-  "data-ghost": "70",
-  "data-ghost-rise": "45",
-  "data-ghost-fall": "30",
-  "data-noise": "0",
-  "data-shadow": "25",
-  "data-shadow-x": "4",
-  "data-shadow-y": "4",
-  "data-palette-base": "#889d58",
-  "data-palette-ink": "#263c2b",
-  "data-palette-levels": "4",
-};
-const reading = (attributes: Record<string, string>) => (name: string) =>
-  attributes[name] ?? null;
-
-test("coverLook copies the backdrop's display and shape, with a one-pixel gap", () => {
-  expect(coverLook(reading(pocketLcd))).toEqual({
-    "data-shape": "hex",
-    "data-ghost": "70",
-    "data-ghost-rise": "45",
-    "data-ghost-fall": "30",
-    "data-shadow": "25",
-    "data-shadow-x": "4",
-    "data-shadow-y": "4",
-    "data-palette-base": "#889d58",
-    "data-palette-ink": "#263c2b",
-    "data-palette-stops": null,
-    "data-palette-levels": "4",
-    "data-palette-dither": null,
-    "data-gap": "1",
-    "data-palette-invert": "",
-  });
-});
-
-test("coverLook leaves out the backdrop's drifting noise", () => {
-  expect(coverLook(reading({ "data-noise": "18" }))).not.toHaveProperty(
-    "data-noise",
-  );
-});
-
-test("coverLook keeps a palette whose ink is the lighter colour the right way round", () => {
-  const grid = coverLook(
-    reading({ "data-palette-base": "#04070a", "data-palette-ink": "#f2fdff" }),
-  );
-  expect(grid["data-palette-invert"]).toBeNull();
-});
-
-test("coverLook draws no gap when the backdrop has none", () => {
-  expect(coverLook(reading({ "data-gap": "0" }))["data-gap"]).toBe("0");
-});
-
-const sweep = (threshold: number) =>
-  Array.from({ length: 101 }, (_, at) => waveStage(at / 100, threshold));
-
-test("waveStage starts every cell on the panel and ends it on the cover", () => {
-  for (const threshold of [0, 0.3, 0.7, 1]) {
-    expect(waveStage(0, threshold)).toBe(0);
-    expect(waveStage(1, threshold)).toBe(WAVE_STAGES);
-  }
-});
-
-test("waveStage takes each cell through every stage in order as the wave passes", () => {
-  for (const threshold of [0, 0.5, 1]) {
-    const stages = sweep(threshold);
-    expect(stages).toEqual(stages.toSorted((a, b) => a - b));
-    expect(new Set(stages)).toEqual(new Set([0, 1, 2, 3, 4]));
-  }
-});
-
-test("waveStage reaches a cell with a lower threshold first", () => {
-  const early = sweep(0.2);
-  const late = sweep(0.8);
-  expect(early.every((stage, at) => stage >= late[at])).toBe(true);
-  expect(early.some((stage, at) => stage > late[at])).toBe(true);
-});
-
-test("waveThresholds spans 0 to 1 over the panel, the same every time", () => {
-  const field = waveThresholds(31);
-  expect(field).toHaveLength(31 * 31);
-  expect(Math.min(...field)).toBe(0);
-  expect(Math.max(...field)).toBe(1);
-  expect(waveThresholds(31)).toEqual(field);
-});
-
-// Neighbours in a uniform random field differ by a third on average.
-test("waveThresholds falls in patches, with neighbouring cells close", () => {
-  const field = waveThresholds(31);
-  let step = 0;
-  for (let y = 0; y < 31; y += 1) {
-    for (let x = 1; x < 31; x += 1) {
-      step += Math.abs(field[y * 31 + x] - field[y * 31 + x - 1]);
-    }
-  }
-  expect(step / (31 * 30)).toBeLessThan(0.2);
+test("bookshelfSections leaves out a hidden book", () => {
+  const sections = bookshelfSections([
+    { id: "gone", shelf: "reading", started: "2026-11-01", hidden: true },
+    {
+      id: "gone-done",
+      shelf: "finished",
+      finished: "2026-11-04",
+      hidden: true,
+    },
+    {
+      id: "gone-dropped",
+      shelf: "did-not-finish",
+      stopped: "2026",
+      hidden: true,
+    },
+  ]);
+  expect(sections).toEqual([]);
 });

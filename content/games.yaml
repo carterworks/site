@@ -1,0 +1,1415 @@
+- id: big-walk
+  title: "Big Walk"
+  hours: 29.0
+  platform: "Steam"
+  playing: true
+  lastPlayed: "2026-12-10"
+  played:
+    "2026": { hours: 29.0, last: "2026-12-10" }
+  steam: "https://store.steampowered.com/app/1478500/"
+- id: what-the-car
+  title: "WHAT THE CAR?"
+  hours: 9.4
+  platform: "Steam"
+  lastPlayed: "2026-12-06"
+  played:
+    "2025": { hours: 0.8, last: "2025-08" }
+    "2026": { hours: 8.6, last: "2026-12-06" }
+  steam: "https://store.steampowered.com/app/2727650/"
+- id: lego-star-wars-the-skywalker-saga
+  title: "LEGO Star Wars: The Skywalker Saga"
+  hours: 2.0
+  platform: "Steam"
+  lastPlayed: "2026-12-06"
+  played:
+    "2026": { hours: 2.0, last: "2026-12-06" }
+  steam: "https://store.steampowered.com/app/920210/"
+- id: normal-golf-game
+  title: "Normal Golf Game"
+  hours: 2.3
+  platform: "Steam"
+  playing: true
+  lastPlayed: "2026-12-04"
+  played:
+    "2026": { hours: 2.3, last: "2026-12-04" }
+  steam: "https://store.steampowered.com/app/3510740/"
+- id: golf-with-your-friends
+  title: "Golf With Your Friends"
+  hours: 66.0
+  platform: "Steam"
+  lastPlayed: "2026-11-26"
+  earlier: 19.2
+  played:
+    "2023": { hours: 1.6, last: "2023" }
+    "2024": { hours: 27.5, last: "2024-10" }
+    "2025": { hours: 16.8, last: "2025-12" }
+    "2026": { hours: 0.9, last: "2026-11-26" }
+  steam: "https://store.steampowered.com/app/431240/"
+- id: cyberpunk-2077
+  title: "Cyberpunk 2077"
+  hours: 57.2
+  platform: "Steam"
+  lastPlayed: "2026-11-19"
+  earlier: 12.2
+  played:
+    "2022": { hours: 28.6, last: "2022-12" }
+    "2023": { hours: 7.0, last: "2023" }
+    "2024": { hours: 1.2, last: "2024-09" }
+    "2025": { hours: 3.2, last: "2025-08" }
+    "2026": { hours: 5.0, last: "2026-11-19" }
+  steam: "https://store.steampowered.com/app/1091500/"
+- id: the-jackbox-party-pack-7
+  title: "The Jackbox Party Pack 7"
+  hours: 5.3
+  platform: "Steam"
+  lastPlayed: "2026-11-14"
+  played:
+    "2022": { hours: 3.2, last: "2022-11" }
+    "2023": { hours: 0.3, last: "2023" }
+    "2024": { hours: 1.1, last: "2024-10" }
+    "2026": { hours: 0.7, last: "2026-11-14" }
+  steam: "https://store.steampowered.com/app/1211630/"
+- id: the-jackbox-party-pack-8
+  title: "The Jackbox Party Pack 8"
+  hours: 4.0
+  platform: "Steam"
+  lastPlayed: "2026-11-14"
+  played:
+    "2022": { hours: 2.3, last: "2022-12" }
+    "2023": { hours: 0.4, last: "2023" }
+    "2024": { hours: 0.4, last: "2024-04" }
+    "2025": { hours: 0.3, last: "2025-04" }
+    "2026": { hours: 0.6, last: "2026-11-14" }
+  steam: "https://store.steampowered.com/app/1552350/"
+- id: the-jackbox-megapicker
+  title: "The Jackbox Megapicker"
+  hours: 2.3
+  platform: "Steam"
+  lastPlayed: "2026-11-14"
+  played:
+    "2026": { hours: 2.3, last: "2026-11-14" }
+  steam: "https://store.steampowered.com/app/2828500/"
+  hidden: true
+- id: noita
+  title: "Noita"
+  hours: 13.7
+  platform: "Steam"
+  lastPlayed: "2026-11-04"
+  earlier: 12.5
+  played:
+    "2026": { hours: 1.2, last: "2026-11-04" }
+  steam: "https://store.steampowered.com/app/881100/"
+- id: satisfactory
+  title: "Satisfactory"
+  hours: 2.0
+  platform: "Steam"
+  lastPlayed: "2026-11-02"
+  earlier: 0.7
+  played:
+    "2022": { hours: 0.8, last: "2022-02" }
+    "2026": { hours: 0.5, last: "2026-11-02" }
+  steam: "https://store.steampowered.com/app/526870/"
+- id: ultimate-chicken-horse
+  title: "Ultimate Chicken Horse"
+  hours: 15.3
+  platform: "Steam"
+  lastPlayed: "2026-10-31"
+  played:
+    "2022": { hours: 10.2, last: "2022-12" }
+    "2023": { hours: 1.3, last: "2023" }
+    "2025": { hours: 0.2, last: "2025-04" }
+    "2026": { hours: 3.6, last: "2026-10-31" }
+  steam: "https://store.steampowered.com/app/386940/"
+- id: vampire-survivors
+  title: "Vampire Survivors"
+  hours: 11.3
+  platform: "Steam"
+  lastPlayed: "2026-10-31"
+  played:
+    "2023": { hours: 7.9, last: "2023" }
+    "2024": { hours: 0.4, last: "2024-02" }
+    "2025": { hours: 2.5, last: "2025-10" }
+    "2026": { hours: 0.5, last: "2026-10-31" }
+  steam: "https://store.steampowered.com/app/1794680/"
+- id: death-stranding-director-s-cut
+  title: "DEATH STRANDING DIRECTOR'S CUT"
+  hours: 8.0
+  platform: "Steam"
+  lastPlayed: "2026-10-21"
+  played:
+    "2025": { hours: 0.7, last: "2025-07" }
+    "2026": { hours: 7.3, last: "2026-10-21" }
+  steam: "https://store.steampowered.com/app/1850570/"
+- id: boomerang-fu
+  title: "Boomerang Fu"
+  hours: 7.8
+  platform: "Steam"
+  lastPlayed: "2026-10-04"
+  played:
+    "2024": { hours: 6.5, last: "2024-09" }
+    "2025": { hours: 0.3, last: "2025-04" }
+    "2026": { hours: 1.0, last: "2026-10-04" }
+  steam: "https://store.steampowered.com/app/965680/"
+- id: lego-the-incredibles
+  title: "LEGO The Incredibles"
+  hours: 6.4
+  platform: "Steam"
+  lastPlayed: "2026-10-04"
+  played:
+    "2026": { hours: 6.4, last: "2026-10-04" }
+  steam: "https://store.steampowered.com/app/818320/"
+- id: armored-core-vi-fires-of-rubicon
+  title: "ARMORED CORE VI FIRES OF RUBICON"
+  hours: 1.3
+  platform: "Steam"
+  lastPlayed: "2026-09-14"
+  earlier: 0.3
+  played:
+    "2026": { hours: 1.0, last: "2026-09-14" }
+  steam: "https://store.steampowered.com/app/1888160/"
+- id: avatar-frontiers-of-pandora
+  title: "Avatar: Frontiers of Pandora"
+  hours: 37.6
+  platform: "Steam"
+  lastPlayed: "2026-09-04"
+  earlier: 8.5
+  played:
+    "2026": { hours: 29.1, last: "2026-09-04" }
+  steam: "https://store.steampowered.com/app/2840770/"
+- id: fallout-new-vegas
+  title: "Fallout: New Vegas"
+  hours: 4.4
+  platform: "Steam"
+  lastPlayed: "2026-09-04"
+  played:
+    "2026": { hours: 4.4, last: "2026-09-04" }
+  steam: "https://store.steampowered.com/app/22380/"
+- id: peak
+  title: "PEAK"
+  hours: 39.3
+  platform: "Steam"
+  lastPlayed: "2026-08-30"
+  earlier: 6.9
+  played:
+    "2025": { hours: 22.4, last: "2025-11" }
+    "2026": { hours: 10.0, last: "2026-08-30" }
+  steam: "https://store.steampowered.com/app/3527290/"
+- id: star-wars-jedi-survivor
+  title: "STAR WARS Jedi: Survivor"
+  hours: 50.9
+  platform: "Steam"
+  lastPlayed: "2026-06-19"
+  earlier: 2.5
+  played:
+    "2024": { hours: 42.4, last: "2024-06" }
+    "2026": { hours: 6.0, last: "2026-06-19" }
+  steam: "https://store.steampowered.com/app/1774580/"
+- id: halo-the-master-chief-collection
+  title: "Halo: The Master Chief Collection"
+  hours: 1.2
+  platform: "Steam"
+  lastPlayed: "2026-06-18"
+  played:
+    "2026": { hours: 1.2, last: "2026-06-18" }
+  steam: "https://store.steampowered.com/app/976730/"
+- id: crimson-desert-enhanced
+  title: "Crimson Desert Enhanced"
+  hours: 20.5
+  platform: "Steam"
+  lastPlayed: "2026-05-30"
+  earlier: 0.6
+  played:
+    "2026": { hours: 19.9, last: "2026-05-30" }
+  steam: "https://store.steampowered.com/app/3321460/"
+- id: batman-arkham-asylum-game-of-the-year-edition
+  title: "Batman: Arkham Asylum Game of the Year Edition"
+  hours: 17.2
+  platform: "Steam"
+  lastPlayed: "2026-05-30"
+  played:
+    "2026": { hours: 17.2, last: "2026-05-30" }
+  steam: "https://store.steampowered.com/app/35140/"
+- id: subnautica-2
+  title: "Subnautica 2"
+  hours: 13.0
+  platform: "Steam"
+  lastPlayed: "2026-05-28"
+  earlier: 1.8
+  played:
+    "2026": { hours: 11.2, last: "2026-05-28" }
+  steam: "https://store.steampowered.com/app/1962700/"
+- id: marvel-s-spider-man-2
+  title: "Marvel's Spider-Man 2"
+  hours: 36.1
+  platform: "Steam"
+  lastPlayed: "2026-05-24"
+  earlier: 2.3
+  played:
+    "2025": { hours: 32.7, last: "2025-02" }
+    "2026": { hours: 1.1, last: "2026-05-24" }
+  steam: "https://store.steampowered.com/app/2651280/"
+- id: ultimate-sheep-raccoon
+  title: "Ultimate Sheep Raccoon"
+  hours: 6.3
+  platform: "Steam"
+  lastPlayed: "2026-05-24"
+  played:
+    "2025": { hours: 0.1, last: "2025-12" }
+    "2026": { hours: 6.2, last: "2026-05-24" }
+  steam: "https://store.steampowered.com/app/2923350/"
+- id: star-wars-the-force-unleashed-ultimate-sith-edition
+  title: "STAR WARS - The Force Unleashed Ultimate Sith Edition"
+  hours: 3.3
+  platform: "Steam"
+  lastPlayed: "2026-05-12"
+  earlier: 2.5
+  played:
+    "2026": { hours: 0.8, last: "2026-05-12" }
+  steam: "https://store.steampowered.com/app/32430/"
+- id: bravery-and-greed
+  title: "Bravery and Greed"
+  hours: 2.1
+  platform: "Steam"
+  lastPlayed: "2026-04-22"
+  played:
+    "2026": { hours: 2.1, last: "2026-04-22" }
+  steam: "https://store.steampowered.com/app/943370/"
+- id: date-everything
+  title: "Date Everything!"
+  hours: 1.9
+  platform: "Steam"
+  lastPlayed: "2026-04-02"
+  played:
+    "2025": { hours: 1.1, last: "2025-10" }
+    "2026": { hours: 0.8, last: "2026-04-02" }
+  steam: "https://store.steampowered.com/app/2201320/"
+- id: dispatch
+  title: "Dispatch"
+  hours: 8.4
+  platform: "Steam"
+  lastPlayed: "2026-03-30"
+  played:
+    "2025": { hours: 0.9, last: "2025-12" }
+    "2026": { hours: 7.5, last: "2026-03-30" }
+  steam: "https://store.steampowered.com/app/2592160/"
+- id: mirror-s-edge
+  title: "Mirror's Edge"
+  hours: 7.9
+  platform: "Steam"
+  lastPlayed: "2026-03-29"
+  played:
+    "2026": { hours: 7.9, last: "2026-03-29" }
+  steam: "https://store.steampowered.com/app/17410/"
+- id: the-jackbox-party-pack-3
+  title: "The Jackbox Party Pack 3"
+  hours: 25.0
+  platform: "Steam"
+  lastPlayed: "2026-03-05"
+  played:
+    "2022": { hours: 3.2, last: "2022-12" }
+    "2023": { hours: 1.1, last: "2023" }
+    "2024": { hours: 0.7, last: "2024-10" }
+    "2026": { hours: 20.0, last: "2026-03-05" }
+  steam: "https://store.steampowered.com/app/434170/"
+- id: borderlands-2
+  title: "Borderlands 2"
+  hours: 9.6
+  platform: "Steam"
+  lastPlayed: "2026-02-13"
+  earlier: 9.4
+  played:
+    "2026": { hours: 0.2, last: "2026-02-13" }
+  steam: "https://store.steampowered.com/app/49520/"
+- id: lords-of-the-fallen-2014
+  title: "Lords Of The Fallen 2014"
+  hours: 1.1
+  platform: "Steam"
+  lastPlayed: "2026-01-17"
+  played:
+    "2026": { hours: 1.1, last: "2026-01-17" }
+  steam: "https://store.steampowered.com/app/265300/"
+- id: fall-guys
+  title: "Fall Guys"
+  hours: 39.8
+  platform: "Steam"
+  lastPlayed: "2025-12-24"
+  earlier: 35.3
+  played:
+    "2022": { hours: 4.5, last: "2022-09" }
+  steam: "https://store.steampowered.com/app/1097150/"
+- id: tomb-raider-game-of-the-year
+  title: "Tomb Raider Game of the Year"
+  hours: 12.2
+  platform: "Steam"
+  lastPlayed: "2025-12-24"
+  earlier: 12.2
+  steam: "https://store.steampowered.com/app/203160/"
+- id: grow-home
+  title: "Grow Home"
+  hours: 1.0
+  platform: "Steam"
+  lastPlayed: "2025-12-24"
+  earlier: 1.0
+  steam: "https://store.steampowered.com/app/323320/"
+- id: assassin-s-creed-iv-black-flag
+  title: "Assassin’s Creed IV Black Flag"
+  hours: 45.9
+  platform: "Steam"
+  lastPlayed: "2025-12-13"
+  earlier: 45.6
+  played:
+    "2025": { hours: 0.3, last: "2025-12-13" }
+  steam: "https://store.steampowered.com/app/242050/"
+- id: baldur-s-gate-3
+  title: "Baldur's Gate 3"
+  hours: 68.4
+  platform: "Steam"
+  lastPlayed: "2025-11-15"
+  earlier: 6.0
+  played:
+    "2023": { hours: 50.1, last: "2023" }
+    "2024": { hours: 6.5, last: "2024-08" }
+    "2025": { hours: 5.8, last: "2025-11-15" }
+  steam: "https://store.steampowered.com/app/1086940/"
+- id: castle-crashers
+  title: "Castle Crashers"
+  hours: 22.9
+  platform: "Steam"
+  lastPlayed: "2025-08-28"
+  earlier: 20.9
+  played:
+    "2025": { hours: 2.0, last: "2025-08-28" }
+  steam: "https://store.steampowered.com/app/204360/"
+- id: factorio
+  title: "Factorio"
+  hours: 77.8
+  platform: "Steam"
+  lastPlayed: "2025-08-22"
+  earlier: 63.5
+  played:
+    "2023": { hours: 7.4, last: "2023" }
+    "2024": { hours: 6.2, last: "2024-11" }
+    "2025": { hours: 0.7, last: "2025-08-22" }
+  steam: "https://store.steampowered.com/app/427520/"
+- id: speedrunners
+  title: "SpeedRunners"
+  hours: 5.8
+  platform: "Steam"
+  lastPlayed: "2025-08-05"
+  earlier: 1.0
+  played:
+    "2024": { hours: 4.4, last: "2024-11" }
+    "2025": { hours: 0.4, last: "2025-08-05" }
+  steam: "https://store.steampowered.com/app/207140/"
+- id: a-short-hike
+  title: "A Short Hike"
+  hours: 2.3
+  platform: "Steam"
+  lastPlayed: "2025-07-13"
+  earlier: 0.7
+  played:
+    "2025": { hours: 1.6, last: "2025-07-13" }
+  steam: "https://store.steampowered.com/app/1055540/"
+- id: valheim
+  title: "Valheim"
+  hours: 40.7
+  platform: "Steam"
+  lastPlayed: "2025-05-09"
+  earlier: 33.8
+  played:
+    "2025": { hours: 6.9, last: "2025-05-09" }
+  steam: "https://store.steampowered.com/app/892970/"
+- id: another-crab-s-treasure
+  title: "Another Crab's Treasure"
+  hours: 3.5
+  platform: "Steam"
+  lastPlayed: "2025-04-30"
+  played:
+    "2025": { hours: 3.5, last: "2025-04-30" }
+  steam: "https://store.steampowered.com/app/1887840/"
+- id: split-fiction
+  title: "Split Fiction"
+  hours: 18.6
+  platform: "Steam"
+  lastPlayed: "2025-04-28"
+  earlier: 1.5
+  played:
+    "2025": { hours: 17.1, last: "2025-04-28" }
+  steam: "https://store.steampowered.com/app/2001120/"
+- id: what-the-golf
+  title: "WHAT THE GOLF?"
+  hours: 19.2
+  platform: "Steam"
+  lastPlayed: "2025-03-12"
+  earlier: 15.1
+  played:
+    "2022": { hours: 1.7, last: "2022-12" }
+    "2023": { hours: 1.2, last: "2023" }
+    "2024": { hours: 0.8, last: "2024-08" }
+    "2025": { hours: 0.4, last: "2025-03-12" }
+  steam: "https://store.steampowered.com/app/785790/"
+- id: half-life
+  title: "Half-Life"
+  hours: 1.7
+  platform: "Steam"
+  lastPlayed: "2025-02-23"
+  played:
+    "2025": { hours: 1.7, last: "2025-02-23" }
+  steam: "https://store.steampowered.com/app/70/"
+- id: the-elder-scrolls-v-skyrim-special-edition
+  title: "The Elder Scrolls V: Skyrim Special Edition"
+  hours: 92.0
+  platform: "Steam"
+  lastPlayed: "2025-02-14"
+  earlier: 61.4
+  played:
+    "2022": { hours: 2.6, last: "2022-04" }
+    "2024": { hours: 28.0, last: "2024-12" }
+  steam: "https://store.steampowered.com/app/489830/"
+- id: shenzhen-i-o
+  title: "SHENZHEN I/O"
+  hours: 1.2
+  platform: "Steam"
+  lastPlayed: "2025-01-03"
+  earlier: 1.1
+  played:
+    "2025": { hours: 0.1, last: "2025-01-03" }
+  steam: "https://store.steampowered.com/app/504210/"
+- id: batman-arkham-origins
+  title: "Batman: Arkham Origins"
+  hours: 17.5
+  platform: "Steam"
+  lastPlayed: "2024-12-24"
+  earlier: 16.0
+  played:
+    "2024": { hours: 1.5, last: "2024-12-24" }
+  steam: "https://store.steampowered.com/app/209000/"
+- id: the-pathless
+  title: "The Pathless"
+  hours: 3.0
+  platform: "Steam"
+  lastPlayed: "2024-12-24"
+  earlier: 1.8
+  played:
+    "2023": { hours: 0.9, last: "2023" }
+    "2024": { hours: 0.3, last: "2024-12-24" }
+  steam: "https://store.steampowered.com/app/1492680/"
+- id: return-to-monkey-island
+  title: "Return to Monkey Island"
+  hours: 6.3
+  platform: "Steam"
+  lastPlayed: "2024-11-16"
+  played:
+    "2024": { hours: 6.3, last: "2024-11-16" }
+  steam: "https://store.steampowered.com/app/2060130/"
+- id: middle-earth-shadow-of-war
+  title: "Middle-earth: Shadow of War"
+  hours: 43.4
+  platform: "Steam"
+  lastPlayed: "2024-11-06"
+  earlier: 41.5
+  played:
+    "2024": { hours: 1.9, last: "2024-11-06" }
+  steam: "https://store.steampowered.com/app/356190/"
+- id: batman-arkham-city-game-of-the-year-edition
+  title: "Batman: Arkham City - Game of the Year Edition"
+  hours: 3.4
+  platform: "Steam"
+  lastPlayed: "2024-10-26"
+  played:
+    "2024": { hours: 3.4, last: "2024-10-26" }
+  steam: "https://store.steampowered.com/app/200260/"
+- id: age-of-mythology-retold
+  title: "Age of Mythology: Retold"
+  hours: 3.4
+  platform: "Steam"
+  lastPlayed: "2024-10-17"
+  played:
+    "2024": { hours: 3.4, last: "2024-10-17" }
+  steam: "https://store.steampowered.com/app/1934680/"
+- id: gang-beasts
+  title: "Gang Beasts"
+  hours: 11.1
+  platform: "Steam"
+  lastPlayed: "2024-09-13"
+  earlier: 9.6
+  played:
+    "2024": { hours: 1.5, last: "2024-09-13" }
+  steam: "https://store.steampowered.com/app/285900/"
+- id: subnautica-below-zero
+  title: "Subnautica: Below Zero"
+  hours: 55.5
+  platform: "Steam"
+  lastPlayed: "2024-08-25"
+  earlier: 24.9
+  played:
+    "2022": { hours: 7.6, last: "2022-06" }
+    "2024": { hours: 23.0, last: "2024-08-25" }
+  steam: "https://store.steampowered.com/app/848450/"
+- id: distance
+  title: "Distance"
+  hours: 14.7
+  platform: "Steam"
+  lastPlayed: "2024-08-02"
+  earlier: 10.7
+  played:
+    "2022": { hours: 2.9, last: "2022-11" }
+    "2023": { hours: 0.5, last: "2023" }
+    "2024": { hours: 0.6, last: "2024-08-02" }
+  steam: "https://store.steampowered.com/app/233610/"
+- id: titanfall-2
+  title: "Titanfall 2"
+  hours: 1.5
+  platform: "Steam"
+  lastPlayed: "2024-06-16"
+  earlier: 0.1
+  played:
+    "2023": { hours: 0.1, last: "2023" }
+    "2024": { hours: 1.3, last: "2024-06-16" }
+  steam: "https://store.steampowered.com/app/1237970/"
+- id: songs-of-conquest
+  title: "Songs of Conquest"
+  hours: 2.1
+  platform: "Steam"
+  lastPlayed: "2024-05-24"
+  played:
+    "2024": { hours: 2.1, last: "2024-05-24" }
+  steam: "https://store.steampowered.com/app/867210/"
+- id: dave-the-diver
+  title: "DAVE THE DIVER"
+  hours: 12.6
+  platform: "Steam"
+  lastPlayed: "2024-05-14"
+  played:
+    "2024": { hours: 12.6, last: "2024-05-14" }
+  steam: "https://store.steampowered.com/app/1868140/"
+- id: just-cause-3
+  title: "Just Cause 3"
+  hours: 56.8
+  platform: "Steam"
+  lastPlayed: "2024-05-07"
+  earlier: 49.7
+  played:
+    "2022": { hours: 6.0, last: "2022-05" }
+    "2024": { hours: 1.1, last: "2024-05-07" }
+  steam: "https://store.steampowered.com/app/225540/"
+- id: tunic
+  title: "TUNIC"
+  hours: 17.1
+  platform: "Steam"
+  lastPlayed: "2024-03-31"
+  played:
+    "2024": { hours: 17.1, last: "2024-03-31" }
+  steam: "https://store.steampowered.com/app/553420/"
+- id: rocket-league
+  title: "Rocket League"
+  hours: 34.5
+  platform: "Steam"
+  lastPlayed: "2024-03-15"
+  earlier: 33.2
+  played:
+    "2024": { hours: 1.3, last: "2024-03-15" }
+  steam: "https://store.steampowered.com/app/252950/"
+- id: deus-ex-human-revolution-director-s-cut
+  title: "Deus Ex: Human Revolution - Director's Cut"
+  hours: 24.2
+  platform: "Steam"
+  lastPlayed: "2024-03-15"
+  earlier: 21.9
+  played:
+    "2023": { hours: 1.3, last: "2023" }
+    "2024": { hours: 1.0, last: "2024-03-15" }
+  steam: "https://store.steampowered.com/app/238010/"
+- id: hotline-miami
+  title: "Hotline Miami"
+  hours: 5.2
+  platform: "Steam"
+  lastPlayed: "2024-03-13"
+  earlier: 5.1
+  played:
+    "2024": { hours: 0.1, last: "2024-03-13" }
+  steam: "https://store.steampowered.com/app/219150/"
+- id: lethal-company
+  title: "Lethal Company"
+  hours: 4.2
+  platform: "Steam"
+  lastPlayed: "2024-02-02"
+  played:
+    "2023": { hours: 0.9, last: "2023" }
+    "2024": { hours: 3.3, last: "2024-02-02" }
+  steam: "https://store.steampowered.com/app/1966720/"
+- id: deus-ex-game-of-the-year-edition
+  title: "Deus Ex: Game of the Year Edition"
+  hours: 16.6
+  platform: "Steam"
+  lastPlayed: "2024-01-05"
+  earlier: 16.2
+  played:
+    "2024": { hours: 0.4, last: "2024-01-05" }
+  steam: "https://store.steampowered.com/app/6910/"
+- id: the-curse-of-monkey-island
+  title: "The Curse of Monkey Island"
+  hours: 2.6
+  platform: "Steam"
+  lastPlayed: "2024-01-05"
+  earlier: 2.5
+  played:
+    "2024": { hours: 0.1, last: "2024-01-05" }
+  steam: "https://store.steampowered.com/app/730820/"
+- id: rollerdrome
+  title: "Rollerdrome"
+  hours: 1.9
+  platform: "Steam"
+  lastPlayed: "2023-12-25"
+  earlier: 1.9
+  steam: "https://store.steampowered.com/app/1294420/"
+- id: stardew-valley
+  title: "Stardew Valley"
+  hours: 30.4
+  platform: "Steam"
+  lastPlayed: "2023-12-06"
+  earlier: 29.0
+  played:
+    "2023": { hours: 1.4, last: "2023-12-06" }
+  steam: "https://store.steampowered.com/app/413150/"
+- id: escape-simulator
+  title: "Escape Simulator"
+  hours: 3.9
+  platform: "Steam"
+  lastPlayed: "2023-11-03"
+  played:
+    "2023": { hours: 3.9, last: "2023-11-03" }
+  steam: "https://store.steampowered.com/app/1435790/"
+- id: portal-2
+  title: "Portal 2"
+  hours: 42.5
+  platform: "Steam"
+  lastPlayed: "2023-10-18"
+  earlier: 38.4
+  played:
+    "2022": { hours: 4.1, last: "2022-12" }
+  steam: "https://store.steampowered.com/app/620/"
+- id: biped
+  title: "Biped"
+  hours: 1.1
+  platform: "Steam"
+  lastPlayed: "2023-10-18"
+  played:
+    "2022": { hours: 0.1, last: "2022-11" }
+    "2023": { hours: 1.0, last: "2023-10-18" }
+  steam: "https://store.steampowered.com/app/1071870/"
+- id: risk-of-rain-2
+  title: "Risk of Rain 2"
+  hours: 11.8
+  platform: "Steam"
+  lastPlayed: "2023-08-04"
+  played:
+    "2023": { hours: 11.8, last: "2023-08-04" }
+  steam: "https://store.steampowered.com/app/632360/"
+- id: a-hat-in-time
+  title: "A Hat in Time"
+  hours: 14.4
+  platform: "Steam"
+  lastPlayed: "2023-05-13"
+  earlier: 1.6
+  played:
+    "2022": { hours: 12.7, last: "2022-06" }
+    "2023": { hours: 0.1, last: "2023-05-13" }
+  steam: "https://store.steampowered.com/app/253230/"
+- id: stick-fight-the-game
+  title: "Stick Fight: The Game"
+  hours: 2.7
+  platform: "Steam"
+  lastPlayed: "2023-05-13"
+  played:
+    "2022": { hours: 2.7, last: "2022-11" }
+  steam: "https://store.steampowered.com/app/674940/"
+- id: praey-for-the-gods
+  title: "Praey for the Gods"
+  hours: 5.6
+  platform: "Steam"
+  lastPlayed: "2023-05-08"
+  earlier: 5.1
+  played:
+    "2023": { hours: 0.5, last: "2023-05-08" }
+  steam: "https://store.steampowered.com/app/494430/"
+- id: age-of-mythology-extended-edition
+  title: "Age of Mythology: Extended Edition"
+  hours: 2.2
+  platform: "Steam"
+  lastPlayed: "2023-03-21"
+  earlier: 1.4
+  played:
+    "2023": { hours: 0.8, last: "2023-03-21" }
+  steam: "https://store.steampowered.com/app/266840/"
+- id: retroarch
+  title: "RetroArch"
+  hours: 10.6
+  platform: "Steam"
+  lastPlayed: "2023-03-11"
+  played:
+    "2022": { hours: 10.6, last: "2022-10" }
+  steam: "https://store.steampowered.com/app/1118310/"
+- id: middle-earth-shadow-of-mordor
+  title: "Middle-earth: Shadow of Mordor"
+  hours: 40.9
+  platform: "Steam"
+  lastPlayed: "2023-01-21"
+  earlier: 38.9
+  played:
+    "2022": { hours: 1.0, last: "2022-10" }
+    "2023": { hours: 1.0, last: "2023-01-21" }
+  steam: "https://store.steampowered.com/app/241930/"
+- id: warhammer-vermintide-2
+  title: "Warhammer: Vermintide 2"
+  hours: 31.1
+  platform: "Steam"
+  lastPlayed: "2022-11-16"
+  earlier: 31.1
+  steam: "https://store.steampowered.com/app/552500/"
+- id: portal
+  title: "Portal"
+  hours: 6.9
+  platform: "Steam"
+  lastPlayed: "2022-10-23"
+  earlier: 5.7
+  played:
+    "2022": { hours: 1.2, last: "2022-10-23" }
+  steam: "https://store.steampowered.com/app/400/"
+- id: star-wars-battlefront-ii-classic-2005
+  title: "STAR WARS Battlefront II (Classic, 2005)"
+  hours: 7.6
+  platform: "Steam"
+  lastPlayed: "2022-10-22"
+  earlier: 6.9
+  played:
+    "2022": { hours: 0.7, last: "2022-10-22" }
+  steam: "https://store.steampowered.com/app/6060/"
+- id: hades
+  title: "Hades"
+  hours: 8.3
+  platform: "Steam"
+  lastPlayed: "2022-10-21"
+  played:
+    "2022": { hours: 8.3, last: "2022-10-21" }
+  steam: "https://store.steampowered.com/app/1145360/"
+- id: cave-story
+  title: "Cave Story+"
+  hours: 7.6
+  platform: "Steam"
+  lastPlayed: "2022-10-07"
+  earlier: 1.3
+  played:
+    "2022": { hours: 6.3, last: "2022-10-07" }
+  steam: "https://store.steampowered.com/app/200900/"
+- id: ark-survival-evolved
+  title: "ARK: Survival Evolved"
+  hours: 9.2
+  platform: "Steam"
+  lastPlayed: "2022-07-14"
+  played:
+    "2022": { hours: 9.2, last: "2022-07-14" }
+  steam: "https://store.steampowered.com/app/346110/"
+- id: subnautica
+  title: "Subnautica"
+  hours: 116.1
+  platform: "Steam"
+  lastPlayed: "2022-06-15"
+  earlier: 77.5
+  played:
+    "2022": { hours: 38.6, last: "2022-06-15" }
+  steam: "https://store.steampowered.com/app/264710/"
+- id: halo-infinite
+  title: "Halo Infinite"
+  hours: 21.9
+  platform: "Steam"
+  lastPlayed: "2022-06-09"
+  earlier: 5.8
+  played:
+    "2022": { hours: 16.1, last: "2022-06-09" }
+  steam: "https://store.steampowered.com/app/1240440/"
+- id: the-jackbox-party-pack-2
+  title: "The Jackbox Party Pack 2"
+  hours: 10.9
+  platform: "Steam"
+  lastPlayed: "2022-05-05"
+  earlier: 10.2
+  played:
+    "2022": { hours: 0.7, last: "2022-05-05" }
+  steam: "https://store.steampowered.com/app/397460/"
+- id: talespire
+  title: "TaleSpire"
+  hours: 12.0
+  platform: "Steam"
+  lastPlayed: "2022-04-27"
+  earlier: 4.7
+  played:
+    "2022": { hours: 7.3, last: "2022-04-27" }
+  steam: "https://store.steampowered.com/app/720620/"
+- id: the-secret-of-monkey-island-special-edition
+  title: "The Secret of Monkey Island: Special Edition"
+  hours: 17.0
+  platform: "Steam"
+  lastPlayed: "2022-04-15"
+  earlier: 14.9
+  played:
+    "2022": { hours: 2.1, last: "2022-04-15" }
+  steam: "https://store.steampowered.com/app/32360/"
+- id: monkey-island-2-special-edition-lechuck-s-revenge
+  title: "Monkey Island 2 Special Edition: LeChuck’s Revenge"
+  hours: 4.1
+  platform: "Steam"
+  lastPlayed: "2022-04-15"
+  earlier: 2.0
+  played:
+    "2022": { hours: 2.1, last: "2022-04-15" }
+  steam: "https://store.steampowered.com/app/32460/"
+- id: tabletop-simulator
+  title: "Tabletop Simulator"
+  hours: 11.6
+  platform: "Steam"
+  lastPlayed: "2022-01-12"
+  earlier: 8.3
+  played:
+    "2022": { hours: 3.3, last: "2022-01-12" }
+  steam: "https://store.steampowered.com/app/286160/"
+- id: metal-gear-solid-v-the-phantom-pain
+  title: "METAL GEAR SOLID V: THE PHANTOM PAIN"
+  hours: 12.3
+  platform: "Steam"
+  lastPlayed: "2021-10-25"
+  played:
+    "2021": { hours: 12.3, last: "2021-10-25" }
+  steam: "https://store.steampowered.com/app/287700/"
+- id: retroarch-playtest
+  title: "RetroArch Playtest"
+  hours: 1.8
+  platform: "Steam"
+  lastPlayed: "2021-06-30"
+  played:
+    "2021": { hours: 1.8, last: "2021-06-30" }
+  steam: "https://store.steampowered.com/app/1472070/"
+- id: psychonauts
+  title: "Psychonauts"
+  hours: 17.4
+  platform: "Steam"
+  lastPlayed: "2021-06-29"
+  played:
+    "2021": { hours: 17.4, last: "2021-06-29" }
+  steam: "https://store.steampowered.com/app/3830/"
+- id: wallpaper-engine
+  title: "Wallpaper Engine"
+  hours: 2.9
+  platform: "Steam"
+  lastPlayed: "2021-02-26"
+  played:
+    "2021": { hours: 2.9, last: "2021-02-26" }
+  steam: "https://store.steampowered.com/app/431960/"
+- id: drawful-2
+  title: "Drawful 2"
+  hours: 3.0
+  platform: "Steam"
+  lastPlayed: "2020-12-31"
+  played:
+    "2020": { hours: 3.0, last: "2020-12-31" }
+  steam: "https://store.steampowered.com/app/442070/"
+- id: among-us
+  title: "Among Us"
+  hours: 8.4
+  platform: "Steam"
+  lastPlayed: "2020-12-09"
+  played:
+    "2020": { hours: 8.4, last: "2020-12-09" }
+  steam: "https://store.steampowered.com/app/945360/"
+- id: steamvr
+  title: "SteamVR"
+  hours: 157.3
+  platform: "Steam"
+  lastPlayed: "2020-11-21"
+  played:
+    "2020": { hours: 157.3, last: "2020-11-21" }
+  steam: "https://store.steampowered.com/app/250820/"
+- id: destiny-2
+  title: "Destiny 2"
+  hours: 92.6
+  platform: "Steam"
+  lastPlayed: "2020-11-15"
+  played:
+    "2020": { hours: 92.6, last: "2020-11-15" }
+  steam: "https://store.steampowered.com/app/1085660/"
+- id: lego-the-hobbit
+  title: "LEGO The Hobbit"
+  hours: 2.7
+  platform: "Steam"
+  lastPlayed: "2020-09-27"
+  played:
+    "2020": { hours: 2.7, last: "2020-09-27" }
+  steam: "https://store.steampowered.com/app/285160/"
+- id: the-elder-scrolls-v-skyrim
+  title: "The Elder Scrolls V: Skyrim"
+  hours: 211.3
+  platform: "Steam"
+  lastPlayed: "2020-09-04"
+  played:
+    "2020": { hours: 211.3, last: "2020-09-04" }
+  steam: "https://store.steampowered.com/app/72850/"
+- id: hitman-absolution
+  title: "Hitman: Absolution"
+  hours: 1.7
+  platform: "Steam"
+  lastPlayed: "2020-08-28"
+  played:
+    "2020": { hours: 1.7, last: "2020-08-28" }
+  steam: "https://store.steampowered.com/app/203140/"
+- id: divinity-original-sin-2-definitive-edition
+  title: "Divinity: Original Sin 2 - Definitive Edition"
+  hours: 7.6
+  platform: "Steam"
+  lastPlayed: "2020-08-21"
+  played:
+    "2020": { hours: 7.6, last: "2020-08-21" }
+  steam: "https://store.steampowered.com/app/435150/"
+- id: ftl-faster-than-light
+  title: "FTL: Faster Than Light"
+  hours: 17.0
+  platform: "Steam"
+  lastPlayed: "2020-07-17"
+  played:
+    "2020": { hours: 17.0, last: "2020-07-17" }
+  steam: "https://store.steampowered.com/app/212680/"
+- id: star-wars-jedi-fallen-order
+  title: "STAR WARS Jedi: Fallen Order"
+  hours: 26.9
+  platform: "Steam"
+  lastPlayed: "2020-07-12"
+  played:
+    "2020": { hours: 26.9, last: "2020-07-12" }
+  steam: "https://store.steampowered.com/app/1172380/"
+- id: moss-vr
+  title: "Moss VR"
+  hours: 8.9
+  platform: "Steam"
+  lastPlayed: "2020-07-03"
+  played:
+    "2020": { hours: 8.9, last: "2020-07-03" }
+  steam: "https://store.steampowered.com/app/846470/"
+- id: terraria
+  title: "Terraria"
+  hours: 82.5
+  platform: "Steam"
+  lastPlayed: "2020-05-21"
+  played:
+    "2020": { hours: 82.5, last: "2020-05-21" }
+  steam: "https://store.steampowered.com/app/105600/"
+- id: bioshock-remastered
+  title: "BioShock Remastered"
+  hours: 1.9
+  platform: "Steam"
+  lastPlayed: "2020-04-17"
+  played:
+    "2020": { hours: 1.9, last: "2020-04-17" }
+  steam: "https://store.steampowered.com/app/409710/"
+- id: little-nightmares
+  title: "Little Nightmares"
+  hours: 2.0
+  platform: "Steam"
+  lastPlayed: "2020-03-14"
+  played:
+    "2020": { hours: 2.0, last: "2020-03-14" }
+  steam: "https://store.steampowered.com/app/424840/"
+- id: budget-cuts
+  title: "Budget Cuts"
+  hours: 1.1
+  platform: "Steam"
+  lastPlayed: "2020-03-07"
+  played:
+    "2020": { hours: 1.1, last: "2020-03-07" }
+  steam: "https://store.steampowered.com/app/400940/"
+- id: i-love-you-colonel-sanders-a-finger-lickin-good-dating-simulator
+  title: "I Love You, Colonel Sanders! A Finger Lickin’ Good Dating Simulator"
+  hours: 2.8
+  platform: "Steam"
+  lastPlayed: "2019-09-29"
+  played:
+    "2019": { hours: 2.8, last: "2019-09-29" }
+  steam: "https://store.steampowered.com/app/1121910/"
+- id: life-is-strange-episode-1
+  title: "Life is Strange - Episode 1"
+  hours: 1.1
+  platform: "Steam"
+  lastPlayed: "2019-09-03"
+  played:
+    "2019": { hours: 1.1, last: "2019-09-03" }
+  steam: "https://store.steampowered.com/app/319630/"
+- id: torchlight-ii
+  title: "Torchlight II"
+  hours: 1.5
+  platform: "Steam"
+  lastPlayed: "2019-05-18"
+  played:
+    "2019": { hours: 1.5, last: "2019-05-18" }
+  steam: "https://store.steampowered.com/app/200710/"
+- id: star-wars-knights-of-the-old-republic
+  title: "STAR WARS Knights of the Old Republic"
+  hours: 1.9
+  platform: "Steam"
+  lastPlayed: "2019-05-12"
+  played:
+    "2019": { hours: 1.9, last: "2019-05-12" }
+  steam: "https://store.steampowered.com/app/32370/"
+- id: trine-2-complete-story
+  title: "Trine 2: Complete Story"
+  hours: 3.6
+  platform: "Steam"
+  lastPlayed: "2019-02-26"
+  played:
+    "2019": { hours: 3.6, last: "2019-02-26" }
+  steam: "https://store.steampowered.com/app/35720/"
+- id: brutal-legend
+  title: "Brutal Legend"
+  hours: 1.2
+  platform: "Steam"
+  lastPlayed: "2019-02-18"
+  played:
+    "2019": { hours: 1.2, last: "2019-02-18" }
+  steam: "https://store.steampowered.com/app/225260/"
+- id: ori-and-the-blind-forest-definitive-edition
+  title: "Ori and the Blind Forest: Definitive Edition"
+  hours: 6.4
+  platform: "Steam"
+  lastPlayed: "2018-12-27"
+  played:
+    "2018": { hours: 6.4, last: "2018-12-27" }
+  steam: "https://store.steampowered.com/app/387290/"
+- id: left-4-dead-2
+  title: "Left 4 Dead 2"
+  hours: 1.5
+  platform: "Steam"
+  lastPlayed: "2018-11-25"
+  played:
+    "2018": { hours: 1.5, last: "2018-11-25" }
+  steam: "https://store.steampowered.com/app/550/"
+- id: the-witcher-2-assassins-of-kings-enhanced-edition
+  title: "The Witcher 2: Assassins of Kings Enhanced Edition"
+  hours: 9.5
+  platform: "Steam"
+  lastPlayed: "2018-07-10"
+  played:
+    "2018": { hours: 9.5, last: "2018-07-10" }
+  steam: "https://store.steampowered.com/app/20920/"
+- id: trine-enchanted-edition
+  title: "Trine Enchanted Edition"
+  hours: 4.9
+  platform: "Steam"
+  lastPlayed: "2018-06-21"
+  played:
+    "2018": { hours: 4.9, last: "2018-06-21" }
+  steam: "https://store.steampowered.com/app/35700/"
+- id: totally-accurate-battlegrounds
+  title: "Totally Accurate Battlegrounds"
+  hours: 1.0
+  platform: "Steam"
+  lastPlayed: "2018-06-16"
+  played:
+    "2018": { hours: 1.0, last: "2018-06-16" }
+  steam: "https://store.steampowered.com/app/823130/"
+- id: batman-arkham-knight
+  title: "Batman: Arkham Knight"
+  hours: 34.0
+  platform: "Steam"
+  lastPlayed: "2018-05-26"
+  played:
+    "2018": { hours: 34.0, last: "2018-05-26" }
+  steam: "https://store.steampowered.com/app/208650/"
+- id: aer-memories-of-old
+  title: "AER Memories of Old"
+  hours: 3.6
+  platform: "Steam"
+  lastPlayed: "2018-05-12"
+  played:
+    "2018": { hours: 3.6, last: "2018-05-12" }
+  steam: "https://store.steampowered.com/app/331870/"
+- id: the-elder-scrolls-online
+  title: "The Elder Scrolls Online"
+  hours: 32.0
+  platform: "Steam"
+  lastPlayed: "2018-04-14"
+  played:
+    "2018": { hours: 32.0, last: "2018-04-14" }
+  steam: "https://store.steampowered.com/app/306130/"
+- id: god-eater-resurrection
+  title: "GOD EATER RESURRECTION"
+  hours: 1.9
+  platform: "Steam"
+  lastPlayed: "2018-04-07"
+  played:
+    "2018": { hours: 1.9, last: "2018-04-07" }
+  steam: "https://store.steampowered.com/app/460870/"
+- id: abzu
+  title: "ABZU"
+  hours: 8.0
+  platform: "Steam"
+  lastPlayed: "2018-03-08"
+  played:
+    "2018": { hours: 8.0, last: "2018-03-08" }
+  steam: "https://store.steampowered.com/app/384190/"
+- id: dark-souls-prepare-to-die-edition
+  title: "DARK SOULS: Prepare To Die Edition"
+  hours: 21.0
+  platform: "Steam"
+  lastPlayed: "2018-01-11"
+  played:
+    "2018": { hours: 21.0, last: "2018-01-11" }
+  steam: "https://store.steampowered.com/app/211420/"
+- id: goat-simulator
+  title: "Goat Simulator"
+  hours: 2.6
+  platform: "Steam"
+  lastPlayed: "2017-08-30"
+  played:
+    "2017": { hours: 2.6, last: "2017-08-30" }
+  steam: "https://store.steampowered.com/app/265930/"
+- id: besiege
+  title: "Besiege"
+  hours: 3.8
+  platform: "Steam"
+  lastPlayed: "2017-04-09"
+  played:
+    "2017": { hours: 3.8, last: "2017-04-09" }
+  steam: "https://store.steampowered.com/app/346010/"
+- id: sid-meier-s-civilization-v
+  title: "Sid Meier's Civilization V"
+  hours: 22.5
+  platform: "Steam"
+  lastPlayed: "2016-12-22"
+  played:
+    "2016": { hours: 22.5, last: "2016-12-22" }
+  steam: "https://store.steampowered.com/app/8930/"
+- id: dishonored
+  title: "Dishonored"
+  hours: 3.6
+  platform: "Steam"
+  lastPlayed: "2016-12-20"
+  played:
+    "2016": { hours: 3.6, last: "2016-12-20" }
+  steam: "https://store.steampowered.com/app/205100/"
+- id: road-to-ballhalla
+  title: "Road to Ballhalla"
+  hours: 1.2
+  platform: "Steam"
+  lastPlayed: "2016-10-09"
+  played:
+    "2016": { hours: 1.2, last: "2016-10-09" }
+  steam: "https://store.steampowered.com/app/425410/"
+- id: mcpixel
+  title: "McPixel"
+  hours: 4.0
+  platform: "Steam"
+  lastPlayed: "2016-07-30"
+  played:
+    "2016": { hours: 4.0, last: "2016-07-30" }
+  steam: "https://store.steampowered.com/app/220860/"
+- id: beat-hazard
+  title: "Beat Hazard"
+  hours: 5.5
+  platform: "Steam"
+  lastPlayed: "2016-04-08"
+  played:
+    "2016": { hours: 5.5, last: "2016-04-08" }
+  steam: "https://store.steampowered.com/app/49600/"
+- id: burnout-paradise-the-ultimate-box
+  title: "Burnout Paradise: The Ultimate Box"
+  hours: 10.5
+  platform: "Steam"
+  lastPlayed: "2015-10-05"
+  played:
+    "2015": { hours: 10.5, last: "2015-10-05" }
+  steam: "https://store.steampowered.com/app/24740/"
+- id: thomas-was-alone
+  title: "Thomas Was Alone"
+  hours: 4.3
+  platform: "Steam"
+  lastPlayed: "2014-01-18"
+  played:
+    "2014": { hours: 4.3, last: "2014-01-18" }
+  steam: "https://store.steampowered.com/app/220780/"
+- id: capsized
+  title: "Capsized"
+  hours: 1.2
+  platform: "Steam"
+  lastPlayed: "2013-08-27"
+  played:
+    "2013": { hours: 1.2, last: "2013-08-27" }
+  steam: "https://store.steampowered.com/app/95300/"
+- id: batman-arkham-city
+  title: "Batman: Arkham City"
+  hours: 27.7
+  platform: "Steam"
+  lastPlayed: "2013-07-27"
+  played:
+    "2013": { hours: 27.7, last: "2013-07-27" }
+  steam: "https://store.steampowered.com/app/57400/"
+- id: costume-quest
+  title: "Costume Quest"
+  hours: 9.3
+  platform: "Steam"
+  lastPlayed: "2013-07-27"
+  played:
+    "2013": { hours: 9.3, last: "2013-07-27" }
+  steam: "https://store.steampowered.com/app/115100/"
+- id: stacking
+  title: "Stacking"
+  hours: 5.0
+  platform: "Steam"
+  lastPlayed: "2013-07-27"
+  played:
+    "2013": { hours: 5.0, last: "2013-07-27" }
+  steam: "https://store.steampowered.com/app/115110/"
+- id: indie-game-the-movie
+  title: "Indie Game: The Movie"
+  hours: 4.4
+  platform: "Steam"
+  lastPlayed: "2013-07-24"
+  played:
+    "2013": { hours: 4.4, last: "2013-07-24" }
+  steam: "https://store.steampowered.com/app/207080/"
+- id: worms-revolution
+  title: "Worms Revolution"
+  hours: 12.2
+  platform: "Steam"
+  lastPlayed: "2013-07-23"
+  played:
+    "2013": { hours: 12.2, last: "2013-07-23" }
+  steam: "https://store.steampowered.com/app/200170/"
+- id: bastion
+  title: "Bastion"
+  hours: 13.6
+  platform: "Steam"
+  lastPlayed: "2013-07-22"
+  played:
+    "2013": { hours: 13.6, last: "2013-07-22" }
+  steam: "https://store.steampowered.com/app/107100/"
+- id: scribblenauts-unlimited
+  title: "Scribblenauts Unlimited"
+  hours: 11.8
+  platform: "Steam"
+  lastPlayed: "2013-07-22"
+  played:
+    "2013": { hours: 11.8, last: "2013-07-22" }
+  steam: "https://store.steampowered.com/app/218680/"
+- id: awesomenauts
+  title: "Awesomenauts"
+  hours: 9.8
+  platform: "Steam"
+  lastPlayed: "2013-07-22"
+  played:
+    "2013": { hours: 9.8, last: "2013-07-22" }
+  steam: "https://store.steampowered.com/app/204300/"
+- id: garry-s-mod
+  title: "Garry's Mod"
+  hours: 7.6
+  platform: "Steam"
+  lastPlayed: "2013-07-22"
+  played:
+    "2013": { hours: 7.6, last: "2013-07-22" }
+  steam: "https://store.steampowered.com/app/4000/"
+- id: organ-trail-director-s-cut
+  title: "Organ Trail: Director's Cut"
+  hours: 8.0
+  platform: "Steam"
+  lastPlayed: "2013-07-21"
+  played:
+    "2013": { hours: 8.0, last: "2013-07-21" }
+  steam: "https://store.steampowered.com/app/233740/"
+- id: offspring-fling
+  title: "Offspring Fling!"
+  hours: 3.8
+  platform: "Steam"
+  lastPlayed: "2013-07-20"
+  played:
+    "2013": { hours: 3.8, last: "2013-07-20" }
+  steam: "https://store.steampowered.com/app/211360/"
+- id: deus-ex-human-revolution
+  title: "Deus Ex: Human Revolution"
+  hours: 26.5
+  platform: "Steam"
+  lastPlayed: "2013-07-10"
+  played:
+    "2013": { hours: 26.5, last: "2013-07-10" }
+  steam: "https://store.steampowered.com/app/28050/"
+- id: tiny-and-big-grandpa-s-leftovers
+  title: "Tiny and Big: Grandpa's Leftovers"
+  hours: 3.5
+  platform: "Steam"
+  lastPlayed: "2013-06-19"
+  played:
+    "2013": { hours: 3.5, last: "2013-06-19" }
+  steam: "https://store.steampowered.com/app/205910/"
+- id: the-basement-collection
+  title: "The Basement Collection"
+  hours: 6.9
+  platform: "Steam"
+  lastPlayed: "2013-03-30"
+  played:
+    "2013": { hours: 6.9, last: "2013-03-30" }
+  steam: "https://store.steampowered.com/app/214790/"
+- id: tales-of-monkey-island-complete-season
+  title: "Tales of Monkey Island: Complete Season"
+  hours: 4.3
+  platform: "Steam"
+  lastPlayed: "2013-01-08"
+  played:
+    "2013": { hours: 4.3, last: "2013-01-08" }
+  steam: "https://store.steampowered.com/app/31170/"
+- id: animal-well
+  title: "ANIMAL WELL"
+  hours: 7.8
+  platform: "Steam"
+  earlier: 0.8
+  played:
+    "2024": { hours: 6.6, last: "2024-09" }
+    "2025": { hours: 0.4, last: "2025-09" }
+  steam: "https://store.steampowered.com/app/813230/"
+- id: deep-rock-galactic
+  title: "Deep Rock Galactic"
+  hours: 4.6
+  platform: "Steam"
+  earlier: 2.1
+  played:
+    "2025": { hours: 2.5, last: "2025-04" }
+  steam: "https://store.steampowered.com/app/548430/"
+- id: balatro
+  title: "Balatro"
+  hours: 3.1
+  platform: "Steam"
+  earlier: 0.1
+  played:
+    "2024": { hours: 2.4, last: "2024-11" }
+    "2025": { hours: 0.6, last: "2025-05" }
+  steam: "https://store.steampowered.com/app/2379780/"
+- id: no-man-s-sky
+  title: "No Man's Sky"
+  hours: 69.2
+  platform: "Steam"
+  earlier: 52.3
+  played:
+    "2022": { hours: 4.0, last: "2022-06" }
+    "2023": { hours: 1.1, last: "2023" }
+    "2024": { hours: 0.5, last: "2024-08" }
+    "2025": { hours: 11.3, last: "2025-12" }
+  steam: "https://store.steampowered.com/app/275850/"
+- id: just-cause-2
+  title: "Just Cause 2"
+  hours: 45.7
+  platform: "Steam"
+  steam: "https://store.steampowered.com/app/8190/"
+- id: control-ultimate-edition
+  title: "Control Ultimate Edition"
+  hours: 15.5
+  platform: "GOG"
+  heroic: "2049187585"
+- id: team-fortress-2
+  title: "Team Fortress 2"
+  hours: 2.1
+  platform: "Steam"
+  steam: "https://store.steampowered.com/app/440/"

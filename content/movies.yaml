@@ -1,0 +1,288 @@
+- id: dug-s-special-mission-2009
+  title: "Dug's Special Mission"
+  year: 2009
+  shelf: finished
+  watched: ["2026-02-27", "2026-11-28"]
+  tmdb: "https://www.themoviedb.org/movie/24589"
+- id: frozen-2013
+  title: "Frozen"
+  year: 2013
+  shelf: finished
+  watched: ["2026-11-28"]
+  tmdb: "https://www.themoviedb.org/movie/109445"
+- id: return-to-never-land-2002
+  title: "Return to Never Land"
+  year: 2002
+  shelf: finished
+  watched: ["2026-11-27"]
+  tmdb: "https://www.themoviedb.org/movie/16690"
+- id: the-lego-batman-movie-2017
+  title: "The Lego Batman Movie"
+  year: 2017
+  shelf: finished
+  watched: ["2026-11-20"]
+  tmdb: "https://www.themoviedb.org/movie/324849"
+- id: how-the-grinch-stole-christmas-2000
+  title: "How the Grinch Stole Christmas"
+  year: 2000
+  shelf: finished
+  watched: ["2026-11-11"]
+  tmdb: "https://www.themoviedb.org/movie/8871"
+- id: the-star-of-christmas-2002
+  title: "The Star of Christmas"
+  year: 2002
+  shelf: finished
+  watched: ["2026-11-11"]
+  tmdb: "https://www.themoviedb.org/movie/275068"
+- id: star-wars-1977
+  title: "Star Wars"
+  year: 1977
+  shelf: finished
+  watched: ["2026-11-10"]
+  tmdb: "https://www.themoviedb.org/movie/11"
+- id: kpop-demon-hunters-2025
+  title: "KPop Demon Hunters"
+  year: 2025
+  shelf: finished
+  watched: ["2026-02-21", "2026-10-23"]
+  tmdb: "https://www.themoviedb.org/movie/803796"
+- id: coco-2017
+  title: "Coco"
+  year: 2017
+  shelf: finished
+  watched: ["2025-09-20", "2026-10-19"]
+  tmdb: "https://www.themoviedb.org/movie/354912"
+- id: eternity-2025
+  title: "Eternity"
+  year: 2025
+  shelf: finished
+  watched: ["2026-10-16"]
+  tmdb: "https://www.themoviedb.org/movie/1259102"
+- id: nimona-2023
+  title: "Nimona"
+  year: 2023
+  shelf: finished
+  watched: ["2026-08-28", "2026-09-26"]
+  tmdb: "https://www.themoviedb.org/movie/961323"
+- id: the-wizard-of-oz-1939
+  title: "The Wizard of Oz"
+  year: 1939
+  shelf: finished
+  watched: ["2026-09-25"]
+  tmdb: "https://www.themoviedb.org/movie/630"
+- id: hercules-1997
+  title: "Hercules"
+  year: 1997
+  shelf: finished
+  watched: ["2026-09-18"]
+  tmdb: "https://www.themoviedb.org/movie/11970"
+- id: the-twilight-saga-eclipse-2010
+  title: "The Twilight Saga: Eclipse"
+  year: 2010
+  shelf: finished
+  watched: ["2026-09-18"]
+  tmdb: "https://www.themoviedb.org/movie/24021"
+- id: the-twilight-saga-new-moon-2009
+  title: "The Twilight Saga: New Moon"
+  year: 2009
+  shelf: finished
+  watched: ["2026-09-15"]
+  tmdb: "https://www.themoviedb.org/movie/18239"
+- id: twilight-2008
+  title: "Twilight"
+  year: 2008
+  shelf: finished
+  watched: ["2026-09-14"]
+  tmdb: "https://www.themoviedb.org/movie/8966"
+- id: dan-in-real-life-2007
+  title: "Dan in Real Life"
+  year: 2007
+  shelf: finished
+  watched: ["2026-08-28"]
+  tmdb: "https://www.themoviedb.org/movie/7211"
+- id: die-hard-1988
+  title: "Die Hard"
+  year: 1988
+  shelf: finished
+  watched: ["2026-08-07"]
+  tmdb: "https://www.themoviedb.org/movie/562"
+- id: beauty-and-the-beast-1991
+  title: "Beauty and the Beast"
+  year: 1991
+  shelf: finished
+  watched: ["2026-07-24"]
+  tmdb: "https://www.themoviedb.org/movie/10020"
+- id: lava-2015
+  title: "Lava"
+  year: 2015
+  shelf: finished
+  watched: ["2026-06-12", "2026-06-25", "2026-07-24"]
+  tmdb: "https://www.themoviedb.org/movie/286192"
+- id: sleeping-beauty-1959
+  title: "Sleeping Beauty"
+  year: 1959
+  shelf: finished
+  watched: ["2026-07-17"]
+  tmdb: "https://www.themoviedb.org/movie/10882"
+- id: veggietales-dave-and-the-giant-pickle-1996
+  title: "VeggieTales: Dave and the Giant Pickle"
+  year: 1996
+  shelf: finished
+  watched: ["2026-04-14", "2026-07-12"]
+  tmdb: "https://www.themoviedb.org/movie/273127"
+- id: moana-2016
+  title: "Moana"
+  year: 2016
+  shelf: finished
+  watched: ["2026-04-24", "2026-07-07"]
+  tmdb: "https://www.themoviedb.org/movie/277834"
+- id: toy-story-2-1999
+  title: "Toy Story 2"
+  year: 1999
+  shelf: finished
+  watched: ["2026-07-07"]
+  tmdb: "https://www.themoviedb.org/movie/863"
+- id: from-russia-with-love-1963
+  title: "From Russia with Love"
+  year: 1963
+  shelf: finished
+  watched: ["2026-06-12"]
+  tmdb: "https://www.themoviedb.org/movie/657"
+- id: mickey-and-the-beanstalk-1947
+  title: "Mickey and the Beanstalk"
+  year: 1947
+  shelf: finished
+  watched: ["2026-06-12"]
+  tmdb: "https://www.themoviedb.org/movie/31135"
+- id: cars-2006
+  title: "Cars"
+  year: 2006
+  shelf: finished
+  watched: ["2026-05-02", "2026-05-24"]
+  tmdb: "https://www.themoviedb.org/movie/920"
+- id: horton-hears-a-who-2008
+  title: "Horton Hears a Who!"
+  year: 2008
+  shelf: finished
+  watched: ["2026-05-22"]
+  tmdb: "https://www.themoviedb.org/movie/12222"
+- id: remarkably-bright-creatures-2026
+  title: "Remarkably Bright Creatures"
+  year: 2026
+  shelf: finished
+  watched: ["2026-05-14"]
+  tmdb: "https://www.themoviedb.org/movie/1330021"
+- id: the-incredibles-2004
+  title: "The Incredibles"
+  year: 2004
+  shelf: finished
+  watched: ["2026-04-22"]
+  tmdb: "https://www.themoviedb.org/movie/9806"
+- id: my-neighbor-totoro-1988
+  title: "My Neighbor Totoro"
+  year: 1988
+  shelf: finished
+  watched: ["2026-03-27"]
+  tmdb: "https://www.themoviedb.org/movie/8392"
+- id: up-2009
+  title: "Up"
+  year: 2009
+  shelf: finished
+  watched: ["2026-02-27"]
+  tmdb: "https://www.themoviedb.org/movie/14160"
+- id: the-notebook-2004
+  title: "The Notebook"
+  year: 2004
+  shelf: finished
+  watched: ["2026-02-14"]
+  tmdb: "https://www.themoviedb.org/movie/11036"
+- id: dumbo-1941
+  title: "Dumbo"
+  year: 1941
+  shelf: finished
+  watched: ["2026-01-23"]
+  tmdb: "https://www.themoviedb.org/movie/11360"
+- id: jonah-a-veggietales-movie-2002
+  title: "Jonah: A VeggieTales Movie"
+  year: 2002
+  shelf: finished
+  watched: ["2026-01-19"]
+  tmdb: "https://www.themoviedb.org/movie/15173"
+- id: veggietales-rack-shack-benny-1995
+  title: "VeggieTales: Rack, Shack & Benny"
+  year: 1995
+  shelf: finished
+  watched: ["2026-01-18"]
+  tmdb: "https://www.themoviedb.org/movie/273318"
+- id: tangled-2010
+  title: "Tangled"
+  year: 2010
+  shelf: finished
+  watched: ["2025-12-26"]
+  tmdb: "https://www.themoviedb.org/movie/38757"
+- id: klaus-2019
+  title: "Klaus"
+  year: 2019
+  shelf: finished
+  watched: ["2025-12-19"]
+  tmdb: "https://www.themoviedb.org/movie/508965"
+- id: ron-s-gone-wrong-2021
+  title: "Ron's Gone Wrong"
+  year: 2021
+  shelf: finished
+  watched: ["2025-11-14"]
+  tmdb: "https://www.themoviedb.org/movie/482321"
+- id: how-to-train-your-dragon-2010
+  title: "How to Train Your Dragon"
+  year: 2010
+  shelf: finished
+  watched: ["2025-11-04"]
+  tmdb: "https://www.themoviedb.org/movie/10191"
+- id: hotel-transylvania-2012
+  title: "Hotel Transylvania"
+  year: 2012
+  shelf: finished
+  watched: ["2025-10-31"]
+  tmdb: "https://www.themoviedb.org/movie/76492"
+- id: big-hero-6-2014
+  title: "Big Hero 6"
+  year: 2014
+  shelf: finished
+  watched: ["2025-10-18"]
+  tmdb: "https://www.themoviedb.org/movie/177572"
+- id: tarzan-1999
+  title: "Tarzan"
+  year: 1999
+  shelf: finished
+  watched: ["2025-09-24"]
+  tmdb: "https://www.themoviedb.org/movie/37135"
+- id: the-proposal-2009
+  title: "The Proposal"
+  year: 2009
+  shelf: finished
+  watched: ["2025-08-28"]
+  tmdb: "https://www.themoviedb.org/movie/18240"
+- id: monsters-inc-2001
+  title: "Monsters, Inc."
+  year: 2001
+  shelf: finished
+  watched: ["2025-08-16"]
+  tmdb: "https://www.themoviedb.org/movie/585"
+- id: ocean-s-twelve-2004
+  title: "Ocean's Twelve"
+  year: 2004
+  shelf: finished
+  watched: ["2025-08-05"]
+  tmdb: "https://www.themoviedb.org/movie/163"
+- id: the-land-before-time-1988
+  title: "The Land Before Time"
+  year: 1988
+  shelf: finished
+  watched: ["2025-06-20"]
+  tmdb: "https://www.themoviedb.org/movie/12144"
+- id: toy-story-1995
+  title: "Toy Story"
+  year: 1995
+  shelf: finished
+  watched: ["2025-05-09"]
+  tmdb: "https://www.themoviedb.org/movie/862"

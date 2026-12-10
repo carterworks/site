@@ -1,0 +1,149 @@
+---
+import type { ImageMetadata } from "astro";
+import { getImage } from "astro:assets";
+import { COVER_WIDTH, type ShelfItem } from "../lib/media-diet";
+
+interface Props {
+  /** Everything in the year, in order; each takes a slot, by its cover or else its title. */
+  items: ShelfItem[];
+}
+
+/** Slots across the strip: a wide column, and a narrow one under 30rem. */
+const WIDE = 8;
+const NARROW = 4;
+
+const stored = import.meta.glob<ImageMetadata>("../../content/covers/**/*.avif", {
+  eager: true,
+  import: "default",
+});
+const imageOf = (item: ShelfItem) =>
+  item.cover ? stored[`../../content/covers/${item.cover}.avif`] : undefined;
+// Covered items go first, so a title tile shows only when a year runs out of covers.
+const items = [
+  ...Astro.props.items.filter((item) => imageOf(item)),
+  ...Astro.props.items.filter((item) => !imageOf(item)),
+];
+const total = items.length;
+/** Items shown in `slots`, leaving the last slot for the rest only when they don't all fit. */
+const shownIn = (slots: number) => (total > slots ? slots - 1 : total);
+const wide = shownIn(WIDE);
+const narrow = shownIn(NARROW);
+const moreWide = total > wide;
+const moreNarrowOnly = !moreWide && total > narrow;
+const thumbs = await Promise.all(
+  items.slice(0, wide).map(async (item) => {
+    const image = imageOf(item);
+    return {
+      item,
+      image: image && (await getImage({ src: image, width: COVER_WIDTH, format: "avif" })),
+    };
+  }),
+);
+---
+
+<span class="strip" aria-hidden="true">
+  {
+    thumbs.map(({ item, image }, at) => (
+      <span
+        class:list={["frame", { "wide-only": at >= narrow, titled: !image }]}
+        data-kind={item.kind}
+        style={`--at: ${at}`}
+      >
+        {image ? <img src={image.src} alt="" loading="lazy" decoding="async" /> : item.title}
+      </span>
+    ))
+  }
+  {
+    moreWide && (
+      <span class="frame more" style={`--at: ${wide}`}>
+        <span class="wide-only">+{total - wide}</span>
+        <span class="narrow-only">+{total - narrow}</span>
+      </span>
+    )
+  }
+  {
+    moreNarrowOnly && (
+      <span class="frame more narrow-only" style={`--at: ${narrow}`}>
+        +{total - narrow}
+      </span>
+    )
+  }
+</span>
+
+<style>
+  .strip {
+    display: grid;
+    grid-template-columns: repeat(8, minmax(0, 1fr));
+    gap: var(--size-2xs);
+    margin-block-start: var(--size-xs);
+  }
+
+  .frame {
+    aspect-ratio: 2 / 3;
+    overflow: hidden;
+  }
+
+  img {
+    display: block;
+    inline-size: 100%;
+    block-size: 100%;
+    object-fit: cover;
+  }
+
+  .titled {
+    display: grid;
+    place-items: center;
+    padding: var(--size-2xs);
+    text-align: center;
+    overflow-wrap: anywhere;
+    background: color-mix(in oklab, var(--color-text) 12%, var(--color-bg));
+  }
+
+  .more {
+    display: grid;
+    place-items: center;
+    font-weight: bold;
+    background: color-mix(in oklab, var(--color-text) 12%, var(--color-bg));
+  }
+
+  .narrow-only {
+    display: none;
+  }
+
+  /* Under about 8 tiles of 3lh, the strip holds 4. */
+  @container (inline-size < 30rem) {
+    .strip {
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+    }
+
+    .wide-only {
+      display: none;
+    }
+
+    .narrow-only {
+      display: revert;
+    }
+
+    .more.narrow-only {
+      display: grid;
+    }
+  }
+
+  @media (prefers-reduced-motion: no-preference) {
+    .frame {
+      transition: translate 180ms cubic-bezier(0.2, 0.8, 0.2, 1) calc(var(--at) * 20ms),
+        scale 180ms cubic-bezier(0.2, 0.8, 0.2, 1);
+    }
+
+    :global(summary:hover) .frame,
+    :global(summary:focus-visible) .frame {
+      translate: 0 -0.25lh;
+    }
+
+    :global(summary) .frame:hover {
+      translate: 0 -0.5lh;
+      scale: 1.06;
+      transition-delay: 0ms;
+    }
+  }
+</style>

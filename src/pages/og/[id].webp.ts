@@ -8,7 +8,7 @@ import {
   displaysFor,
 } from "../../components/pixel-backdrop/backdrop-displays";
 import { getPostTitle, getPublishedPosts } from "../../lib/blog";
-import { latestBook } from "../../lib/bookshelf";
+import { mediaDietSections } from "../../lib/media-diet";
 import { formatDateLong } from "../../lib/date";
 import {
   cardLandscape,
@@ -26,8 +26,8 @@ import { pages } from "../../lib/pages";
 type Scene = "horizon" | "peaks" | "display";
 
 type Card = {
-  /** A book cover's file, stood at the right of the card. */
-  cover?: string;
+  /** Cover files, newest first, stood in a row at the bottom right of the card. */
+  covers?: string[];
   id: string;
   label: string;
   line?: string;
@@ -36,7 +36,8 @@ type Card = {
 };
 
 const SIZE = 48;
-const COVER_HEIGHT = 380;
+const COVER_HEIGHT = 250;
+const COVERS = 4;
 const [SITE] = displaysFor("light");
 const PAGE = SITE.page.bg;
 const TEXT = SITE.page.text;
@@ -71,15 +72,35 @@ export async function getStaticPaths() {
     ...data,
     id,
   }));
-  const finished = books.filter(({ shelf }) => shelf === "finished").length;
-  const latest = latestBook(books);
-  const latestCover = latest && `content/covers/${latest.id}.avif`;
+  const movies = (await getCollection("movies")).map(({ data, id }) => ({
+    ...data,
+    id,
+  }));
+  const shows = (await getCollection("shows")).map(({ data, id }) => ({
+    ...data,
+    id,
+  }));
+  const games = (await getCollection("games")).map(({ data, id }) => ({
+    ...data,
+    id,
+  }));
+  const sections = mediaDietSections({ books, movies, shows, games });
+  const recentCovers = sections
+    .flatMap((section) => section.items)
+    .flatMap(({ cover }) => {
+      const file = cover && `content/covers/${cover}.avif`;
+      return file && existsSync(file) ? [file] : [];
+    })
+    .slice(0, COVERS);
+  const finished = books.filter(
+    ({ hidden, shelf }) => !hidden && shelf === "finished",
+  ).length;
   const pageCards: Record<string, Partial<Card>> = {
     index: { title: undefined, scene: "peaks" },
     blog: { line: `${posts.length} posts` },
-    bookshelf: {
+    "media-diet": {
       line: `${finished} books`,
-      cover: latestCover && existsSync(latestCover) ? latestCover : undefined,
+      covers: recentCovers,
     },
     play: { scene: "display" },
   };
@@ -170,22 +191,34 @@ async function backdrop(card: Card) {
   return paint(litText(mask, seed, DISPLAY_COLUMNS), POCKET_LOOK);
 }
 
-async function cover(file: string): Promise<Node> {
-  const { data, info } = await sharp(file)
-    .resize({ height: COVER_HEIGHT })
-    .png()
-    .toBuffer({ resolveWithObject: true });
+async function covers(files: string[]): Promise<Node> {
+  const images = await Promise.all(
+    files.map(async (file): Promise<Node> => {
+      const { data, info } = await sharp(file)
+        .resize({ height: COVER_HEIGHT })
+        .png()
+        .toBuffer({ resolveWithObject: true });
+      return {
+        type: "image",
+        src: data,
+        style: {
+          boxShadow: "0 12px 40px rgba(0, 0, 0, 0.35)",
+          height: info.height,
+          width: info.width,
+        },
+      };
+    }),
+  );
   return {
-    type: "image",
-    src: data,
+    type: "container",
     style: {
-      boxShadow: "0 12px 40px rgba(0, 0, 0, 0.35)",
-      height: info.height,
+      bottom: 64,
+      display: "flex",
+      gap: 24,
       position: "absolute",
       right: 64,
-      top: 170,
-      width: info.width,
     },
+    children: images,
   };
 }
 
@@ -217,7 +250,7 @@ async function cardNode(card: Card): Promise<Node> {
         },
       },
       header(card, display ? POCKET.base : undefined),
-      ...(card.cover ? [await cover(card.cover)] : []),
+      ...(card.covers?.length ? [await covers(card.covers)] : []),
       ...(display
         ? []
         : [

@@ -34,7 +34,8 @@
     "perf:device": "astro build && node scripts/perf-device.mjs",
     "perf:device:test": "astro build && node scripts/perf-device.mjs --self-test",
     "verify": "oxfmt --check . && pnpm check && pnpm test",
-    "deploy": "alchemy deploy"
+    "deploy": "alchemy deploy",
+    "media:sync": "fnox --no-daemon -c fnox.toml -P local exec -- node scripts/media-sync.mjs"
   },
   "devDependencies": {
     "@alchemy.run/cloudflare": "2.0.0-beta.88",

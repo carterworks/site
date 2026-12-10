@@ -1,0 +1,293 @@
+- id: the-traitors-season-3
+  series: The Traitors
+  season: 3
+  episodes: 12
+  year: 2023
+  shelf: finished
+  started: "2026-11-10"
+  finished: "2026-12-05"
+  tmdb: "https://www.themoviedb.org/tv/215943/season/3"
+- id: avatar-seven-havens-season-1
+  series: "Avatar: Seven Havens"
+  season: 1
+  episodes: 13
+  year: 2026
+  shelf: finished
+  started: "2026-11-11"
+  finished: "2026-11-20"
+  tmdb: "https://www.themoviedb.org/tv/284833/season/1"
+- id: the-traitors-season-1
+  series: The Traitors
+  season: 1
+  episodes: 11
+  year: 2023
+  shelf: finished
+  started: "2026-10-10"
+  finished: "2026-11-10"
+  tmdb: "https://www.themoviedb.org/tv/215943/season/1"
+- id: the-traitors-season-2
+  series: The Traitors
+  season: 2
+  episodes: 12
+  year: 2023
+  shelf: finished
+  started: "2026-10-23"
+  finished: "2026-11-10"
+  tmdb: "https://www.themoviedb.org/tv/215943/season/2"
+- id: scrubs-season-1
+  series: Scrubs
+  season: 1
+  episodes: 9
+  year: 2026
+  shelf: finished
+  started: "2026-10-21"
+  finished: "2026-10-23"
+  tmdb: "https://www.themoviedb.org/tv/295778/season/1"
+- id: squatters-season-1
+  series: Squatters
+  season: 1
+  episodes: 14
+  year: 2025
+  shelf: finished
+  started: "2026-09-07"
+  finished: "2026-09-25"
+  tmdb: "https://www.themoviedb.org/tv/294242/season/1"
+- id: fallout-season-2
+  series: Fallout
+  season: 2
+  episodes: 8
+  year: 2024
+  shelf: finished
+  started: "2026-08-26"
+  finished: "2026-09-18"
+  tmdb: "https://www.themoviedb.org/tv/106379/season/2"
+- id: fallout-season-1
+  series: Fallout
+  season: 1
+  episodes: 8
+  year: 2024
+  shelf: finished
+  started: "2026-08-08"
+  finished: "2026-08-20"
+  tmdb: "https://www.themoviedb.org/tv/106379/season/1"
+- id: scooby-doo-where-are-you-season-1
+  series: Scooby-Doo, Where Are You!
+  season: 1
+  episodes: 17
+  year: 1969
+  shelf: finished
+  started: "2026-03-03"
+  finished: "2026-08-08"
+  tmdb: "https://www.themoviedb.org/tv/926/season/1"
+- id: the-other-bennet-sister-season-1
+  series: The Other Bennet Sister
+  season: 1
+  episodes: 10
+  year: 2026
+  shelf: finished
+  started: "2026-03-27"
+  finished: "2026-04-18"
+  tmdb: "https://www.themoviedb.org/tv/273866/season/1"
+- id: bridgerton-season-4
+  series: Bridgerton
+  season: 4
+  episodes: 8
+  year: 2020
+  shelf: finished
+  started: "2026-02-07"
+  finished: "2026-02-28"
+  tmdb: "https://www.themoviedb.org/tv/91239/season/4"
+- id: bridgerton-season-3
+  series: Bridgerton
+  season: 3
+  episodes: 8
+  year: 2020
+  shelf: finished
+  started: "2026-02-02"
+  finished: "2026-02-07"
+  tmdb: "https://www.themoviedb.org/tv/91239/season/3"
+- id: bridgerton-season-2
+  series: Bridgerton
+  season: 2
+  episodes: 8
+  year: 2020
+  shelf: finished
+  started: "2026-01-28"
+  finished: "2026-01-30"
+  tmdb: "https://www.themoviedb.org/tv/91239/season/2"
+- id: bridgerton-season-1
+  series: Bridgerton
+  season: 1
+  episodes: 8
+  year: 2020
+  shelf: finished
+  started: "2026-01-07"
+  finished: "2026-01-27"
+  tmdb: "https://www.themoviedb.org/tv/91239/season/1"
+- id: visionquest-season-1
+  series: VisionQuest
+  season: 1
+  year: 2026
+  shelf: watching
+  tmdb: "https://www.themoviedb.org/tv/213375"
+- id: adventure-time-fionna-and-cake-season-1
+  series: "Adventure Time: Fionna and Cake"
+  season: 1
+  episodes: 10
+  year: 2023
+  shelf: finished
+  tmdb: "https://www.themoviedb.org/tv/131378/season/1"
+- id: avatar-the-last-airbender-season-1
+  series: "Avatar: The Last Airbender"
+  season: 1
+  episodes: 20
+  year: 2005
+  shelf: finished
+  tmdb: "https://www.themoviedb.org/tv/246/season/1"
+- id: avatar-the-last-airbender-season-2
+  series: "Avatar: The Last Airbender"
+  season: 2
+  episodes: 20
+  year: 2005
+  shelf: finished
+  tmdb: "https://www.themoviedb.org/tv/246/season/2"
+- id: avatar-the-last-airbender-season-3
+  series: "Avatar: The Last Airbender"
+  season: 3
+  episodes: 21
+  year: 2005
+  shelf: finished
+  tmdb: "https://www.themoviedb.org/tv/246/season/3"
+- id: bee-and-puppycat-season-1
+  series: Bee and PuppyCat
+  season: 1
+  episodes: 10
+  year: 2013
+  shelf: finished
+  tmdb: "https://www.themoviedb.org/tv/61174/season/1"
+- id: gravity-falls-season-1
+  series: Gravity Falls
+  season: 1
+  episodes: 20
+  year: 2012
+  shelf: finished
+  tmdb: "https://www.themoviedb.org/tv/40075/season/1"
+- id: gravity-falls-season-2
+  series: Gravity Falls
+  season: 2
+  episodes: 20
+  year: 2012
+  shelf: finished
+  tmdb: "https://www.themoviedb.org/tv/40075/season/2"
+- id: my-adventures-with-superman-season-1
+  series: My Adventures with Superman
+  season: 1
+  episodes: 10
+  year: 2023
+  shelf: finished
+  tmdb: "https://www.themoviedb.org/tv/125928/season/1"
+- id: my-adventures-with-superman-season-2
+  series: My Adventures with Superman
+  season: 2
+  episodes: 10
+  year: 2023
+  shelf: finished
+  tmdb: "https://www.themoviedb.org/tv/125928/season/2"
+- id: over-the-garden-wall-season-1
+  series: Over the Garden Wall
+  season: 1
+  episodes: 10
+  year: 2014
+  shelf: finished
+  tmdb: "https://www.themoviedb.org/tv/61617/season/1"
+- id: steven-universe-season-1
+  series: Steven Universe
+  season: 1
+  episodes: 49
+  year: 2013
+  shelf: finished
+  tmdb: "https://www.themoviedb.org/tv/61175/season/1"
+- id: steven-universe-season-2
+  series: Steven Universe
+  season: 2
+  episodes: 29
+  year: 2013
+  shelf: finished
+  tmdb: "https://www.themoviedb.org/tv/61175/season/2"
+- id: steven-universe-season-3
+  series: Steven Universe
+  season: 3
+  episodes: 24
+  year: 2013
+  shelf: finished
+  tmdb: "https://www.themoviedb.org/tv/61175/season/3"
+- id: steven-universe-season-4
+  series: Steven Universe
+  season: 4
+  episodes: 24
+  year: 2013
+  shelf: finished
+  tmdb: "https://www.themoviedb.org/tv/61175/season/4"
+- id: steven-universe-season-5
+  series: Steven Universe
+  season: 5
+  episodes: 28
+  year: 2013
+  shelf: finished
+  tmdb: "https://www.themoviedb.org/tv/61175/season/5"
+- id: steven-universe-future-season-1
+  series: Steven Universe Future
+  season: 1
+  episodes: 20
+  year: 2019
+  shelf: finished
+  tmdb: "https://www.themoviedb.org/tv/94280/season/1"
+- id: the-legend-of-korra-season-2
+  series: The Legend of Korra
+  season: 2
+  episodes: 14
+  year: 2012
+  shelf: finished
+  tmdb: "https://www.themoviedb.org/tv/33880/season/2"
+- id: the-legend-of-korra-season-3
+  series: The Legend of Korra
+  season: 3
+  episodes: 13
+  year: 2012
+  shelf: finished
+  tmdb: "https://www.themoviedb.org/tv/33880/season/3"
+- id: the-legend-of-korra-season-4
+  series: The Legend of Korra
+  season: 4
+  episodes: 13
+  year: 2012
+  shelf: finished
+  tmdb: "https://www.themoviedb.org/tv/33880/season/4"
+- id: the-owl-house-season-2
+  series: The Owl House
+  season: 2
+  episodes: 10
+  year: 2020
+  shelf: finished
+  tmdb: "https://www.themoviedb.org/tv/92685/season/2"
+- id: the-tick-season-1
+  series: The Tick
+  season: 1
+  episodes: 13
+  year: 1994
+  shelf: finished
+  tmdb: "https://www.themoviedb.org/tv/14540/season/1"
+- id: the-tick-season-2
+  series: The Tick
+  season: 2
+  episodes: 13
+  year: 1994
+  shelf: finished
+  tmdb: "https://www.themoviedb.org/tv/14540/season/2"
+- id: the-tick-season-3
+  series: The Tick
+  season: 3
+  episodes: 10
+  year: 1994
+  shelf: finished
+  tmdb: "https://www.themoviedb.org/tv/14540/season/3"

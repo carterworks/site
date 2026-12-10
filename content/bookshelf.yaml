@@ -837,6 +837,15 @@
   pages: 465
   isbn: "9781938570506"
   fable: "https://fable.co/book/isles-of-the-emberdark-by-brandon-sanderson-9781938570506"
+- id: heir
+  title: "Heir"
+  authors: ["Sabaa Tahir"]
+  shelf: finished
+  finished: "2025-07"
+  pages: 512
+  isbn: "9780593616949"
+  fable: "https://fable.co/book/heir-by-sabaa-tahir-9780593616949"
+  hidden: true
 - id: educated
   title: "Educated"
   authors: ["Tara Westover"]
