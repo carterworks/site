@@ -9,8 +9,6 @@ export default defineConfig({
   build: { inlineStylesheets: "always" },
   integrations: [sitemap({ filter: (page) => !page.endsWith("/play/") })],
   output: "static",
-  // Bookshelf covers, fetched and resized at build so the page serves them itself.
-  image: { domains: ["cdn.fable.co", "m.media-amazon.com"] },
   env: {
     schema: {
       DEV: envField.boolean({

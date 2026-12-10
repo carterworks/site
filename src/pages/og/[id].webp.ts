@@ -1,3 +1,4 @@
+import { existsSync } from "node:fs";
 import { readFile } from "node:fs/promises";
 import { getCollection } from "astro:content";
 import sharp from "sharp";
@@ -25,7 +26,7 @@ import { pages } from "../../lib/pages";
 type Scene = "horizon" | "peaks" | "display";
 
 type Card = {
-  /** A book cover's URL, stood at the right of the card. */
+  /** A book cover's file, stood at the right of the card. */
   cover?: string;
   id: string;
   label: string;
@@ -66,12 +67,20 @@ const pathLabel = (path: string) => (path === "/" ? "" : path.slice(0, -1));
 
 export async function getStaticPaths() {
   const posts = await getPublishedPosts();
-  const books = (await getCollection("books")).map(({ data }) => data);
+  const books = (await getCollection("books")).map(({ data, id }) => ({
+    ...data,
+    id,
+  }));
   const finished = books.filter(({ shelf }) => shelf === "finished").length;
+  const latest = latestBook(books);
+  const latestCover = latest && `content/covers/${latest.id}.avif`;
   const pageCards: Record<string, Partial<Card>> = {
     index: { title: undefined, scene: "peaks" },
     blog: { line: `${posts.length} posts` },
-    bookshelf: { line: `${finished} books`, cover: latestBook(books)?.cover },
+    bookshelf: {
+      line: `${finished} books`,
+      cover: latestCover && existsSync(latestCover) ? latestCover : undefined,
+    },
     play: { scene: "display" },
   };
   const cards: Card[] = [
@@ -161,10 +170,8 @@ async function backdrop(card: Card) {
   return paint(litText(mask, seed, DISPLAY_COLUMNS), POCKET_LOOK);
 }
 
-async function cover(url: string): Promise<Node> {
-  const response = await fetch(url);
-  if (!response.ok) throw new Error(`${response.status} fetching ${url}`);
-  const { data, info } = await sharp(await response.arrayBuffer())
+async function cover(file: string): Promise<Node> {
+  const { data, info } = await sharp(file)
     .resize({ height: COVER_HEIGHT })
     .png()
     .toBuffer({ resolveWithObject: true });

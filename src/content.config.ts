@@ -29,7 +29,6 @@ const books = defineCollection({
     stopped: readingDate.optional(),
     pages: z.number().int().positive().optional(),
     isbn: z.string().optional(),
-    cover: z.url().optional(),
     fable: z.url().optional(),
   }),
 });

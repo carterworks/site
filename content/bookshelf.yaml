@@ -7,7 +7,6 @@
   finished: "2026-11-04"
   pages: 115
   isbn: "9781938570575"
-  cover: "https://cdn.fable.co/covers/9781938570575.jpg"
   fable: "https://fable.co/book/elsecallerking-lopen-the-first-of-alethkar-by-isaac-stewart-9781938570575"
 - id: tristan-strong-punches-a-hole-in-the-sky-tristan-strong-1
   title: "Tristan Strong Punches a Hole in the Sky (Tristan Strong, #1)"
@@ -17,7 +16,6 @@
   finished: "2026-10"
   pages: 482
   isbn: "9MwDAGaSMF"
-  cover: "https://cdn.fable.co/covers/9MwDAGaSMF.jpg"
   fable: "https://fable.co/book/tristan-strong-punches-a-hole-in-the-sky-tristan-strong-1-by-kwame-mbalia-9MwDAGaSMF"
 - id: the-martian
   title: "The Martian"
@@ -29,7 +27,6 @@
   finished: "2026-10-08"
   pages: 400
   isbn: "9780804139038"
-  cover: "https://cdn.fable.co/covers/9780804139038.jpg"
   fable: "https://fable.co/book/the-martian-by-andy-weir-9780804139038"
 - id: the-fires-of-december
   title: "The Fires of December"
@@ -39,7 +36,6 @@
   finished: "2026-09"
   pages: 452
   isbn: "B0G5B6QMMW"
-  cover: "https://cdn.fable.co/covers/B0G5B6QMMW.jpg"
   fable: "https://fable.co/book/the-fires-of-december-by-brandon-sanderson-B0G5B6QMMW"
 - id: heaven-official-s-blessing
   title: "Heaven Official's Blessing"
@@ -50,7 +46,6 @@
   finished: "2026-09-14"
   pages: 412
   isbn: "9781638585510"
-  cover: "https://cdn.fable.co/covers/9781638585510.jpg"
   fable: "https://fable.co/book/heaven-officials-blessing-by-mo-xiang-tong-xiu-9781638585510"
 - id: nimona
   title: "Nimona"
@@ -60,7 +55,6 @@
   finished: "2026-09-14"
   pages: 272
   isbn: "lfa7idQTYF"
-  cover: "https://cdn.fable.co/covers/lfa7idQTYF.jpg"
   fable: "https://fable.co/book/nimona-by-nd-stevenson-lfa7idQTYF"
 - id: scion
   title: "Scion"
@@ -68,7 +62,6 @@
   shelf: finished
   pages: 240
   isbn: "9781668239261"
-  cover: "https://cdn.fable.co/covers/9781668239261.jpg"
   fable: "https://fable.co/book/scion-by-james-islington-9781668239261"
 - id: he-who-fights-with-monsters-12-a-litrpg-adventure
   title: "He Who Fights with Monsters 12: A LitRPG Adventure"
@@ -80,7 +73,6 @@
   finished: "2026-08-31"
   pages: 735
   isbn: "B0DXTWNP6M"
-  cover: "https://cdn.fable.co/covers/B0DXTWNP6M.jpg"
   fable: "https://fable.co/book/he-who-fights-with-monsters-12-a-litrpg-adventure-by-shirtaloon-B0DXTWNP6M"
 - id: he-who-fights-with-monsters-10-he-who-fights-with-monsters-10
   title: "He Who Fights with Monsters 10 (He Who Fights with Monsters, #10)"
@@ -89,7 +81,6 @@
   shelf: finished
   pages: 758
   isbn: "kXGhylgJok"
-  cover: "https://cdn.fable.co/covers/kXGhylgJok.jpg"
   fable: "https://fable.co/book/he-who-fights-with-monsters-10-he-who-fights-with-monsters-10-by-shirtaloon-kXGhylgJok"
 - id: he-who-fights-with-monsters-11-he-who-fights-with-monsters-11
   title: "He Who Fights with Monsters 11 (He Who Fights with Monsters #11)"
@@ -98,7 +89,6 @@
   shelf: finished
   pages: 984
   isbn: "rKjyH0uQW3"
-  cover: "https://cdn.fable.co/covers/rKjyH0uQW3.jpg"
   fable: "https://fable.co/book/he-who-fights-with-monsters-11-he-who-fights-with-monsters-11-by-shirtaloon-rKjyH0uQW3"
 - id: he-who-fights-with-monsters-9-he-who-fights-with-monsters-9
   title: "He Who Fights with Monsters 9 (He Who Fights with Monsters #9)"
@@ -109,7 +99,6 @@
   finished: "2026-08-26"
   pages: 662
   isbn: "jpexn1q6Eq"
-  cover: "https://cdn.fable.co/covers/jpexn1q6Eq.jpg"
   fable: "https://fable.co/book/he-who-fights-with-monsters-9-he-who-fights-with-monsters-9-by-shirtaloon-jpexn1q6Eq"
 - id: he-who-fights-with-monsters-8-he-who-fights-with-monsters-8
   title: "He Who Fights With Monsters 8 (He Who Fights with Monsters, #8)"
@@ -120,7 +109,6 @@
   finished: "2026-08-12"
   pages: 624
   isbn: "3AI6bAK3h3"
-  cover: "https://cdn.fable.co/covers/3AI6bAK3h3.jpg"
   fable: "https://fable.co/book/he-who-fights-with-monsters-8-he-who-fights-with-monsters-8-by-shirtaloon-3AI6bAK3h3"
 - id: he-who-fights-with-monsters-7-he-who-fights-with-monsters-7
   title: "He Who Fights With Monsters 7 (He Who Fights with Monsters, #7)"
@@ -129,7 +117,6 @@
   shelf: finished
   pages: 622
   isbn: "7bCvwuHiqN"
-  cover: "https://cdn.fable.co/covers/7bCvwuHiqN.jpg"
   fable: "https://fable.co/book/he-who-fights-with-monsters-7-he-who-fights-with-monsters-7-by-shirtaloon-7bCvwuHiqN"
 - id: he-who-fights-with-monsters-6-he-who-fights-with-monsters-6
   title: "He Who Fights with Monsters 6 (He Who Fights with Monsters, #6)"
@@ -140,7 +127,6 @@
   finished: "2026-08-05"
   pages: 564
   isbn: "rWZtnHIMKR"
-  cover: "https://cdn.fable.co/covers/rWZtnHIMKR.jpg"
   fable: "https://fable.co/book/he-who-fights-with-monsters-6-he-who-fights-with-monsters-6-by-shirtaloon-rWZtnHIMKR"
 - id: he-who-fights-with-monsters-5-he-who-fights-with-monsters-5
   title: "He Who Fights with Monsters 5 (He Who Fights with Monsters, #5)"
@@ -150,7 +136,6 @@
   finished: "2026-07"
   pages: 759
   isbn: "5jGA8mLhxi"
-  cover: "https://cdn.fable.co/covers/5jGA8mLhxi.jpg"
   fable: "https://fable.co/book/he-who-fights-with-monsters-5-he-who-fights-with-monsters-5-by-shirtaloon-5jGA8mLhxi"
 - id: he-who-fights-with-monsters-4-he-who-fights-with-monsters-4
   title: "He Who Fights with Monsters 4 (He Who Fights with Monsters, #4)"
@@ -161,7 +146,6 @@
   finished: "2026-07-23"
   pages: 828
   isbn: "2eVZkQwnh2"
-  cover: "https://cdn.fable.co/covers/2eVZkQwnh2.jpg"
   fable: "https://fable.co/book/he-who-fights-with-monsters-4-he-who-fights-with-monsters-4-by-shirtaloon-2eVZkQwnh2"
 - id: he-who-fights-with-monsters-3-he-who-fights-with-monsters-3
   title: "He Who Fights with Monsters 3 (He Who Fights with Monsters, #3)"
@@ -172,7 +156,6 @@
   finished: "2026-07-22"
   pages: 895
   isbn: "4L55PqWHUJ"
-  cover: "https://cdn.fable.co/covers/4L55PqWHUJ.jpg"
   fable: "https://fable.co/book/he-who-fights-with-monsters-3-he-who-fights-with-monsters-3-by-shirtaloon-4L55PqWHUJ"
 - id: he-who-fights-with-monsters-2-he-who-fights-with-monsters-2
   title: "He Who Fights with Monsters 2 (He Who Fights with Monsters, #2)"
@@ -183,7 +166,6 @@
   finished: "2026-07-19"
   pages: 826
   isbn: "XgCdSRcENB"
-  cover: "https://cdn.fable.co/covers/XgCdSRcENB.jpg"
   fable: "https://fable.co/book/he-who-fights-with-monsters-2-he-who-fights-with-monsters-2-by-shirtaloon-XgCdSRcENB"
 - id: he-who-fights-with-monsters-he-who-fights-with-monsters-1
   title: "He Who Fights with Monsters (He Who Fights with Monsters, #1)"
@@ -194,7 +176,6 @@
   finished: "2026-07-19"
   pages: 680
   isbn: "O7WA9OkasU"
-  cover: "https://cdn.fable.co/covers/O7WA9OkasU.jpg"
   fable: "https://fable.co/book/he-who-fights-with-monsters-he-who-fights-with-monsters-1-by-shirtaloon-O7WA9OkasU"
 - id: interesting-facts-about-space
   title: "Interesting Facts about Space"
@@ -205,7 +186,6 @@
   finished: "2026-07-13"
   pages: 320
   isbn: "9781668014257"
-  cover: "https://cdn.fable.co/covers/9781668014257.jpg"
   fable: "https://fable.co/book/interesting-facts-about-space-by-emily-austin-9781668014257"
 - id: twelve-months
   title: "Twelve Months"
@@ -216,7 +196,6 @@
   finished: "2026-06-24"
   pages: 480
   isbn: "9780593199350"
-  cover: "https://cdn.fable.co/covers/9780593199350.jpg"
   fable: "https://fable.co/book/twelve-months-by-jim-butcher-9780593199350"
 - id: godkiller
   title: "Godkiller"
@@ -228,7 +207,6 @@
   finished: "2026-06-20"
   pages: 304
   isbn: "9780063348288"
-  cover: "https://cdn.fable.co/covers/9780063348288.jpg"
   fable: "https://fable.co/book/godkiller-by-hannah-kaner-9780063348288"
 - id: brigands-breadknives
   title: "Brigands & Breadknives"
@@ -239,7 +217,6 @@
   finished: "2026-06-16"
   pages: 352
   isbn: "9781250334893"
-  cover: "https://cdn.fable.co/covers/9781250334893.jpg"
   fable: "https://fable.co/book/brigands-breadknives-by-travis-baldree-9781250334893"
 - id: malibu-rising-a-read-with-jenna-pick
   title: "Malibu Rising: A Read with Jenna Pick"
@@ -251,7 +228,6 @@
   finished: "2026-06-13"
   pages: 400
   isbn: "9781524798666"
-  cover: "https://cdn.fable.co/covers/9781524798666.jpg"
   fable: "https://fable.co/book/malibu-rising-a-read-with-jenna-pick-by-taylor-jenkins-reid-9781524798666"
 - id: a-parade-of-horribles
   title: "A Parade of Horribles"
@@ -262,7 +238,6 @@
   finished: "2026-05-14"
   pages: 704
   isbn: "B0DZVCS96D"
-  cover: "https://cdn.fable.co/covers/B0DZVCS96D_032326.jpg"
   fable: "https://fable.co/book/a-parade-of-horribles-by-matt-dinniman-B0DZVCS96D"
 - id: neil-patrick-harris-choose-your-own-autobiography
   title: "Neil Patrick Harris: Choose Your Own Autobiography"
@@ -271,7 +246,6 @@
   started: "2026-04-26"
   finished: "2026-04-30"
   isbn: "Rrnh6Z6qpY"
-  cover: "https://cdn.fable.co/covers/Rrnh6Z6qpY.jpg"
   fable: "https://fable.co/book/neil-patrick-harris-choose-your-own-autobiography-by-neil-patrick-harris-Rrnh6Z6qpY"
 - id: spell-or-high-water-magic-2-0-2
   title: "Spell or High Water (Magic 2.0, #2)"
@@ -280,7 +254,6 @@
   shelf: finished
   pages: 431
   isbn: "9781477823484"
-  cover: "https://cdn.fable.co/covers/9781477823484.jpg"
   fable: "https://fable.co/book/spell-or-high-water-magic-20-2-by-scott-meyer-9781477823484"
 - id: off-to-be-the-wizard-magic-2-0-1
   title: "Off to Be the Wizard (Magic 2.0, #1)"
@@ -290,7 +263,6 @@
   finished: "2024-05-12"
   pages: 373
   isbn: "9781612184715"
-  cover: "https://cdn.fable.co/covers/1612184715.jpg"
   fable: "https://fable.co/book/off-to-be-the-wizard-magic-20-1-by-scott-meyer-9781612184715"
 - id: summer-knight-the-dresden-files-4
   title: "Summer Knight (The Dresden Files, #4)"
@@ -299,7 +271,6 @@
   finished: "2024-07-30"
   pages: 446
   isbn: "0451458923"
-  cover: "https://cdn.fable.co/covers/0451458923.jpg"
   fable: "https://fable.co/book/summer-knight-the-dresden-files-4-by-jim-butcher-0451458923"
 - id: fool-moon-the-dresden-files-2
   title: "Fool Moon (The Dresden Files, #2)"
@@ -308,7 +279,6 @@
   finished: "2024-07-25"
   pages: 432
   isbn: "9780451458124"
-  cover: "https://cdn.fable.co/covers/0451458125.jpg"
   fable: "https://fable.co/book/fool-moon-the-dresden-files-2-by-jim-butcher-9780451458124"
 - id: grave-peril-the-dresden-files-3
   title: "Grave Peril (The Dresden Files, #3)"
@@ -316,7 +286,6 @@
   shelf: finished
   pages: 378
   isbn: "XxPnCoaaxC"
-  cover: "https://cdn.fable.co/covers/XxPnCoaaxC.jpg"
   fable: "https://fable.co/book/grave-peril-the-dresden-files-3-by-jim-butcher-XxPnCoaaxC"
 - id: storm-front-the-dresden-files-1
   title: "Storm Front (The Dresden Files, #1)"
@@ -325,7 +294,6 @@
   finished: "2024-07-24"
   pages: 355
   isbn: "0451457811"
-  cover: "https://cdn.fable.co/covers/0451457811.jpg"
   fable: "https://fable.co/book/storm-front-the-dresden-files-1-by-jim-butcher-0451457811"
 - id: the-go-giver-a-little-story-about-a-powerful-business-idea
   title: "The Go-Giver: A Little Story About a Powerful Business Idea"
@@ -334,7 +302,6 @@
   finished: "2024-05-26"
   pages: 133
   isbn: "9781591842002"
-  cover: "https://cdn.fable.co/covers/159184200X.jpg"
   fable: "https://fable.co/book/the-go-giver-a-little-story-about-a-powerful-business-idea-by-bob-burg-9781591842002"
 - id: an-unwelcome-quest-magic-2-0-3
   title: "An Unwelcome Quest (Magic 2.0, #3)"
@@ -343,7 +310,6 @@
   finished: "2024-05-20"
   pages: 434
   isbn: "mLL5GGmxnZ"
-  cover: "https://cdn.fable.co/covers/mLL5GGmxnZ.jpg"
   fable: "https://fable.co/book/an-unwelcome-quest-magic-20-3-by-scott-meyer-mLL5GGmxnZ"
 - id: white-night-the-dresden-files-9
   title: "White Night (The Dresden Files, #9)"
@@ -351,7 +317,6 @@
   shelf: finished
   finished: "2024-08-06"
   isbn: "0451461401"
-  cover: "https://cdn.fable.co/covers/0451461401.jpg"
   fable: "https://fable.co/book/white-night-the-dresden-files-9-by-jim-butcher-0451461401"
 - id: proven-guilty-the-dresden-files-8
   title: "Proven Guilty (The Dresden Files, #8)"
@@ -360,7 +325,6 @@
   finished: "2024-08-05"
   pages: 547
   isbn: "9780451461032"
-  cover: "https://cdn.fable.co/covers/0451461037.jpg"
   fable: "https://fable.co/book/proven-guilty-the-dresden-files-8-by-jim-butcher-9780451461032"
 - id: dead-beat-the-dresden-files-7
   title: "Dead Beat (The Dresden Files, #7)"
@@ -369,14 +333,12 @@
   finished: "2024-08-04"
   pages: 528
   isbn: "9780451460912"
-  cover: "https://cdn.fable.co/covers/045146091X.jpg"
   fable: "https://fable.co/book/dead-beat-the-dresden-files-7-by-jim-butcher-9780451460912"
 - id: blood-rites-the-dresden-files-6
   title: "Blood Rites (The Dresden Files, #6)"
   authors: ["Jim Butcher"]
   shelf: finished
   isbn: "0451459873"
-  cover: "https://cdn.fable.co/covers/0451459873.jpg"
   fable: "https://fable.co/book/blood-rites-the-dresden-files-6-by-jim-butcher-0451459873"
 - id: death-masks-dresden-files
   title: "Death Masks (Dresden Files)"
@@ -386,7 +348,6 @@
   finished: "2024-08-01"
   pages: 464
   isbn: "9780451459404"
-  cover: "https://cdn.fable.co/covers/9780451459404.jpg"
   fable: "https://fable.co/book/death-masks-dresden-files-by-jim-butcher-9780451459404"
 - id: skin-game
   title: "Skin Game"
@@ -396,7 +357,6 @@
   finished: "2024-08-13"
   pages: 464
   isbn: "9780698157897"
-  cover: "https://cdn.fable.co/covers/9780698157897.jpg"
   fable: "https://fable.co/book/skin-game-by-jim-butcher-9780698157897"
 - id: ghost-story-the-dresden-files-13
   title: "Ghost Story (The Dresden Files, #13)"
@@ -404,7 +364,6 @@
   shelf: finished
   pages: 481
   isbn: "9780451463791"
-  cover: "https://cdn.fable.co/covers/045146379X.jpg"
   fable: "https://fable.co/book/ghost-story-the-dresden-files-13-by-jim-butcher-9780451463791"
 - id: cold-days-the-dresden-files-14
   title: "Cold Days (The Dresden Files, #14)"
@@ -413,7 +372,6 @@
   finished: "2024-08-11"
   pages: 528
   isbn: "9780451464408"
-  cover: "https://cdn.fable.co/covers/0451464400.jpg"
   fable: "https://fable.co/book/cold-days-the-dresden-files-14-by-jim-butcher-9780451464408"
 - id: changes-the-dresden-files-12
   title: "Changes (The Dresden Files, #12)"
@@ -421,7 +379,6 @@
   shelf: finished
   pages: 438
   isbn: "9780451463173"
-  cover: "https://cdn.fable.co/covers/045146317X.jpg"
   fable: "https://fable.co/book/changes-the-dresden-files-12-by-jim-butcher-9780451463173"
 - id: turn-coat-the-dresden-files-11
   title: "Turn Coat (The Dresden Files, #11)"
@@ -429,7 +386,6 @@
   shelf: finished
   finished: "2024-08-08"
   isbn: "0451462564"
-  cover: "https://cdn.fable.co/covers/0451462564.jpg"
   fable: "https://fable.co/book/turn-coat-the-dresden-files-11-by-jim-butcher-0451462564"
 - id: small-favor-the-dresden-files-10
   title: "Small Favor (The Dresden Files, #10)"
@@ -437,7 +393,6 @@
   shelf: finished
   finished: "2024-08-07"
   isbn: "0451461894"
-  cover: "https://cdn.fable.co/covers/0451461894.jpg"
   fable: "https://fable.co/book/small-favor-the-dresden-files-10-by-jim-butcher-0451461894"
 - id: the-priory-of-the-orange-tree
   title: "The Priory of the Orange Tree"
@@ -447,7 +402,6 @@
   finished: "2024-08-26"
   pages: 848
   isbn: "9781408883457"
-  cover: "https://cdn.fable.co/covers/9781408883457.jpg"
   fable: "https://fable.co/book/the-priory-of-the-orange-tree-by-samantha-shannon-9781408883457"
 - id: in-the-shadow-of-lightning
   title: "In the Shadow of Lightning"
@@ -457,7 +411,6 @@
   finished: "2024-09-04"
   pages: 560
   isbn: "9781250755704"
-  cover: "https://cdn.fable.co/covers/9781250755704.jpg"
   fable: "https://fable.co/book/in-the-shadow-of-lightning-by-brian-mcclellan-9781250755704"
 - id: battle-ground-the-dresden-files-17
   title: "Battle Ground (The Dresden Files, #17)"
@@ -465,14 +418,12 @@
   shelf: finished
   finished: "2024-08-16"
   isbn: "0593199308"
-  cover: "https://cdn.fable.co/covers/0593199308.jpg"
   fable: "https://fable.co/book/battle-ground-the-dresden-files-17-by-jim-butcher-0593199308"
 - id: peace-talks-the-dresden-files-16
   title: "Peace Talks (The Dresden Files, #16)"
   authors: ["Jim Butcher"]
   shelf: finished
   isbn: "0451464419"
-  cover: "https://cdn.fable.co/covers/0451464419.jpg"
   fable: "https://fable.co/book/peace-talks-the-dresden-files-16-by-jim-butcher-0451464419"
 - id: home-comforts-the-art-and-science-of-keeping-house
   title: "home comforts: the art and science of keeping house"
@@ -487,7 +438,6 @@
   shelf: finished
   pages: 713
   isbn: "9780356510590"
-  cover: "https://cdn.fable.co/covers/9780356510590.jpg"
   fable: "https://fable.co/book/jade-legacy-by-fonda-lee-9780356510590"
 - id: jade-war-the-green-bone-saga-2
   title: "Jade War (The Green Bone Saga, 2)"
@@ -497,7 +447,6 @@
   finished: "2024-10-01"
   pages: 587
   isbn: "9780316440929"
-  cover: "https://cdn.fable.co/covers/JadeWar.jpg"
   fable: "https://fable.co/book/jade-war-the-green-bone-saga-2-by-fonda-lee-9780316440929"
 - id: new-jade-city-the-green-bone-saga-1
   title: "NEW-Jade City (The Green Bone Saga, 1)"
@@ -505,7 +454,6 @@
   shelf: finished
   pages: 540
   isbn: "9780316440882"
-  cover: "https://cdn.fable.co/covers/9780316440882.jpg"
   fable: "https://fable.co/book/new-jade-city-the-green-bone-saga-1-by-fonda-lee-9780316440882"
 - id: the-sword-of-kaigen
   title: "The Sword of Kaigen"
@@ -513,7 +461,6 @@
   shelf: finished
   finished: "2024-09-12"
   isbn: "B07MNWKF2M"
-  cover: "https://cdn.fable.co/covers/wTW0MKTIts.jpg"
   fable: "https://fable.co/book/the-sword-of-kaigen-by-ml-wang-B07MNWKF2M"
 - id: the-will-of-the-many
   title: "The Will of the Many"
@@ -523,7 +470,6 @@
   finished: "2024-12-27"
   pages: 640
   isbn: "9781982141196"
-  cover: "https://cdn.fable.co/covers/9781982141196.jpg"
   fable: "https://fable.co/book/the-will-of-the-many-by-james-islington-9781982141196"
 - id: wind-and-truth
   title: "Wind and Truth"
@@ -534,7 +480,6 @@
   finished: "2024-12-08"
   pages: 1248
   isbn: "9781250319173"
-  cover: "https://cdn.fable.co/covers/9781250319173.jpg"
   fable: "https://fable.co/book/wind-and-truth-by-brandon-sanderson-9781250319173"
 - id: gathering-moss-a-natural-and-cultural-history-of-mosses
   title: "Gathering Moss: A Natural and Cultural History of Mosses"
@@ -544,7 +489,6 @@
   finished: "2024-12-11"
   pages: 168
   isbn: "9780870714993"
-  cover: "https://cdn.fable.co/covers/9780870714993.jpg"
   fable: "https://fable.co/book/gathering-moss-a-natural-and-cultural-history-of-mosses-by-robin-wall-kimmerer-9780870714993"
 - id: listen-for-the-lie
   title: "Listen for the Lie"
@@ -553,7 +497,6 @@
   finished: "2025-02-20"
   pages: 336
   isbn: "9781250880314"
-  cover: "https://cdn.fable.co/covers/9781250880314.jpg"
   fable: "https://fable.co/book/listen-for-the-lie-by-amy-tintera-9781250880314"
 - id: siege-of-vraks-warhammer-40-000
   title: "Siege of Vraks (Warhammer 40,000)"
@@ -562,7 +505,6 @@
   finished: "2025-03-08"
   pages: 304
   isbn: "9781804077511"
-  cover: "https://cdn.fable.co/covers/9781804077511.jpg"
   fable: "https://fable.co/book/siege-of-vraks-warhammer-40000-by-steve-lyons-9781804077511"
 - id: i-m-starting-to-worry-about-this-black-box-of-doom
   title: "I'm Starting to Worry About This Black Box of Doom"
@@ -572,7 +514,6 @@
   finished: "2025-02-20"
   pages: 400
   isbn: "9781250285959"
-  cover: "https://cdn.fable.co/covers/125028595X.jpg"
   fable: "https://fable.co/book/im-starting-to-worry-about-this-black-box-of-doom-by-jason-pargin-9781250285959"
 - id: six-of-crows-six-of-crows-1
   title: "Six of Crows (Six of Crows, #1)"
@@ -580,7 +521,6 @@
   shelf: finished
   finished: "2025-01-10"
   isbn: "B00UG9LC4I"
-  cover: "https://cdn.fable.co/covers/GUfiBbMIBl.jpg"
   fable: "https://fable.co/book/six-of-crows-six-of-crows-1-by-leigh-bardugo-B00UG9LC4I"
 - id: crooked-kingdom-six-of-crows-2
   title: "Crooked Kingdom (Six of Crows, #2)"
@@ -588,7 +528,6 @@
   shelf: finished
   finished: "2025-01-04"
   isbn: "B01BBXF0HM"
-  cover: "https://cdn.fable.co/covers/csW29jOnP3.jpg"
   fable: "https://fable.co/book/crooked-kingdom-six-of-crows-2-by-leigh-bardugo-B01BBXF0HM"
 - id: this-inevitable-ruin-dungeon-crawler-carl-7
   title: "This Inevitable Ruin (Dungeon Crawler Carl #7)"
@@ -596,7 +535,6 @@
   shelf: finished
   finished: "2025-01-09"
   isbn: "B0DJWKWV8W"
-  cover: "https://cdn.fable.co/covers/KuNdHAQ4ZA.jpg"
   fable: "https://fable.co/book/this-inevitable-ruin-dungeon-crawler-carl-7-by-matt-dinniman-B0DJWKWV8W"
 - id: a-torch-against-the-night
   title: "A Torch Against the Night"
@@ -606,7 +544,6 @@
   finished: "2025-05-17"
   pages: 464
   isbn: "9781101998892"
-  cover: "https://cdn.fable.co/covers/9781101998892.jpg"
   fable: "https://fable.co/book/a-torch-against-the-night-by-sabaa-tahir-9781101998892"
 - id: an-ember-in-the-ashes
   title: "An Ember in the Ashes"
@@ -615,7 +552,6 @@
   finished: "2025-05-15"
   pages: 446
   isbn: "9781595148049"
-  cover: "https://cdn.fable.co/covers/9781595148049.jpg"
   fable: "https://fable.co/book/an-ember-in-the-ashes-by-sabaa-tahir-9781595148049"
 - id: remarkably-bright-creatures
   title: "Remarkably Bright Creatures"
@@ -624,7 +560,6 @@
   finished: "2025-05-07"
   pages: 302
   isbn: "9780063204157"
-  cover: "https://cdn.fable.co/covers/9780063204157.jpg"
   fable: "https://fable.co/book/remarkably-bright-creatures-by-shelby-van-pelt-9780063204157"
 - id: spinning-silver
   title: "Spinning Silver"
@@ -632,7 +567,6 @@
   shelf: finished
   pages: 465
   isbn: "B0FSK8JNTG"
-  cover: "https://cdn.fable.co/covers/KbJdC3vif3.jpg"
   fable: "https://fable.co/book/spinning-silver-by-naomi-novik-B0FSK8JNTG"
 - id: lost-boy-the-true-story-of-captain-hook
   title: "Lost Boy: The True Story of Captain Hook"
@@ -642,7 +576,6 @@
   finished: "2025-03-22"
   pages: 304
   isbn: "9780399584022"
-  cover: "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1505240721i/32828538.jpg"
   fable: "https://fable.co/book/lost-boy-the-true-story-of-captain-hook-by-christina-henry-9780399584022"
 - id: the-black-prism-lightbringer-1
   title: "The Black Prism (Lightbringer, #1)"
@@ -650,7 +583,6 @@
   shelf: finished
   finished: "2023-11-12"
   isbn: "nyAEfhRh3g"
-  cover: "https://cdn.fable.co/covers/nyAEfhRh3g.jpg"
   fable: "https://fable.co/book/the-black-prism-lightbringer-1-by-brent-weeks-nyAEfhRh3g"
 - id: the-sunlit-man
   title: "The Sunlit Man"
@@ -660,7 +592,6 @@
   shelf: finished
   finished: "2023-10-02"
   isbn: "9781938570414"
-  cover: "https://cdn.fable.co/covers/9781938570414.jpg"
   fable: "https://fable.co/book/the-sunlit-man-by-brandon-sanderson-9781938570414"
 - id: rhythm-of-war-the-stormlight-archive-4
   title: "Rhythm of War (The Stormlight Archive, #4)"
@@ -668,7 +599,6 @@
   shelf: finished
   finished: "2020-11-18"
   isbn: "B0826NKZHR"
-  cover: "https://cdn.fable.co/covers/FPHtivckXV.jpg"
   fable: "https://fable.co/book/rhythm-of-war-the-stormlight-archive-4-by-brandon-sanderson-B0826NKZHR"
 - id: the-shadow-of-what-was-lost
   title: "The Shadow of What Was Lost"
@@ -678,7 +608,6 @@
   finished: "2020-10-19"
   pages: 704
   isbn: "9780316552745"
-  cover: "https://cdn.fable.co/covers/9780316552745.jpg"
   fable: "https://fable.co/book/the-shadow-of-what-was-lost-by-james-islington-9780316552745"
 - id: oathbringer-the-stormlight-archive-3
   title: "Oathbringer (The Stormlight Archive, #3)"
@@ -686,7 +615,6 @@
   shelf: finished
   finished: "2017-11-18"
   isbn: "woqtid9Yeq"
-  cover: "https://cdn.fable.co/covers/woqtid9Yeq.jpg"
   fable: "https://fable.co/book/oathbringer-the-stormlight-archive-3-by-brandon-sanderson-woqtid9Yeq"
 - id: a-sky-beyond-the-storm-an-ember-in-the-ashes-4
   title: "A Sky Beyond the Storm (An Ember in the Ashes, #4)"
@@ -695,7 +623,6 @@
   finished: "2025-06-06"
   pages: 516
   isbn: "9780448494548"
-  cover: "https://cdn.fable.co/covers/044849454X.jpg"
   fable: "https://fable.co/book/a-sky-beyond-the-storm-an-ember-in-the-ashes-4-by-sabaa-tahir-9780448494548"
 - id: a-reaper-at-the-gates
   title: "A Reaper at the Gates"
@@ -704,7 +631,6 @@
   finished: "2025-05-27"
   pages: 458
   isbn: "9780448494517"
-  cover: "https://cdn.fable.co/covers/9780448494517.jpg"
   fable: "https://fable.co/book/a-reaper-at-the-gates-by-sabaa-tahir-9780448494517"
 - id: a-psalm-for-the-wild-built-monk-robot-1
   title: "A Psalm for the Wild-Built (Monk & Robot, #1)"
@@ -712,7 +638,6 @@
   shelf: finished
   pages: 151
   isbn: "B0FSKGSDZ6"
-  cover: "https://cdn.fable.co/covers/B0FSKGSDZ6.jpg"
   fable: "https://fable.co/book/a-psalm-for-the-wild-built-monk-robot-1-by-becky-chambers-B0FSKGSDZ6"
 - id: gunner-s-apprentice-lightbringer-2-5
   title: "Gunner's Apprentice (Lightbringer, #2.5)"
@@ -720,7 +645,6 @@
   shelf: finished
   pages: 40
   isbn: "B0DM1HDT16"
-  cover: "https://cdn.fable.co/covers/B0DM1HDT16.jpg"
   fable: "https://fable.co/book/gunners-apprentice-lightbringer-25-by-brent-weeks-B0DM1HDT16"
 - id: the-burning-white
   title: "The Burning White"
@@ -728,7 +652,6 @@
   shelf: finished
   pages: 960
   isbn: "9780316251303"
-  cover: "https://cdn.fable.co/covers/9780316251303.jpg"
   fable: "https://fable.co/book/the-burning-white-by-brent-weeks-9780316251303"
 - id: the-blood-mirror-lightbringer-4
   title: "The Blood Mirror (Lightbringer, #4)"
@@ -736,7 +659,6 @@
   shelf: finished
   finished: "2023-11-21"
   isbn: "B01CO4AVC6"
-  cover: "https://cdn.fable.co/covers/B3wiVaVczj.jpg"
   fable: "https://fable.co/book/the-blood-mirror-lightbringer-4-by-brent-weeks-B01CO4AVC6"
 - id: the-blinding-knife-lightbringer-book-2
   title: "the blinding knife (lightbringer book 2)"
@@ -753,7 +675,6 @@
   finished: "2025-07-08"
   pages: 465
   isbn: "9781938570506"
-  cover: "https://cdn.fable.co/covers/9781938570506.jpg"
   fable: "https://fable.co/book/isles-of-the-emberdark-by-brandon-sanderson-9781938570506"
 - id: heir
   title: "Heir"
@@ -762,7 +683,6 @@
   shelf: finished
   pages: 512
   isbn: "9780593616949"
-  cover: "https://cdn.fable.co/covers/9780593616949.jpg"
   fable: "https://fable.co/book/heir-by-sabaa-tahir-9780593616949"
 - id: educated
   title: "Educated"
@@ -771,7 +691,6 @@
   finished: "2025-07-05"
   pages: 352
   isbn: "9780399590504"
-  cover: "https://cdn.fable.co/covers/9780399590504.jpg"
   fable: "https://fable.co/book/educated-by-tara-westover-9780399590504"
 - id: long-chills-and-case-dough
   title: "Long Chills and Case Dough"
@@ -780,7 +699,6 @@
   finished: "2023-12-23"
   pages: 67
   isbn: "NlqTznFORo"
-  cover: "https://cdn.fable.co/covers/NlqTznFORo.jpg"
   fable: "https://fable.co/book/long-chills-and-case-dough-by-brandon-sanderson-NlqTznFORo"
 - id: the-broken-eye
   title: "The Broken Eye"
@@ -789,7 +707,6 @@
   shelf: finished
   pages: 816
   isbn: "9780316235556"
-  cover: "https://cdn.fable.co/covers/9780316235556.jpg"
   fable: "https://fable.co/book/the-broken-eye-by-brent-weeks-9780316235556"
 - id: gideon-the-ninth-the-locked-tomb-1
   title: "Gideon the Ninth (The Locked Tomb, #1)"
@@ -797,7 +714,6 @@
   shelf: finished
   finished: "2025-07-14"
   isbn: "B07J6HWLPR"
-  cover: "https://cdn.fable.co/covers/tAFjSqHAWs.jpg"
   fable: "https://fable.co/book/gideon-the-ninth-the-locked-tomb-1-by-tamsyn-muir-B07J6HWLPR"
 - id: a-prayer-for-the-crown-shy-monk-robot-2
   title: "A Prayer for the Crown-Shy (Monk & Robot, #2)"
@@ -805,7 +721,6 @@
   shelf: finished
   finished: "2024-01-17"
   isbn: "B09CNFL3W7"
-  cover: "https://cdn.fable.co/covers/26zI36RURl.jpg"
   fable: "https://fable.co/book/a-prayer-for-the-crown-shy-monk-robot-2-by-becky-chambers-B09CNFL3W7"
 - id: children-of-time
   title: "Children of Time"
@@ -815,7 +730,6 @@
   finished: "2024-01-16"
   pages: 640
   isbn: "9780316452496"
-  cover: "https://cdn.fable.co/covers/9780316452496.jpg"
   fable: "https://fable.co/book/children-of-time-by-adrian-tchaikovsky-9780316452496"
 - id: legends-lattes
   title: "Legends & Lattes"
@@ -824,7 +738,6 @@
   finished: "2023-12-26"
   pages: 296
   isbn: "B0B3755RV9"
-  cover: "https://cdn.fable.co/covers/B0B3755RV9.jpg"
   fable: "https://fable.co/book/legends-lattes-by-travis-baldree-B0B3755RV9"
 - id: a-wizards-guide-to-defensive-baking
   title: "A Wizard’s Guide to Defensive Baking"
@@ -833,7 +746,6 @@
   finished: "2023-12-23"
   pages: 306
   isbn: "9781614505242"
-  cover: "https://cdn.fable.co/covers/9781614505242.jpg"
   fable: "https://fable.co/book/a-wizards-guide-to-defensive-baking-by-t-kingfisher-9781614505242"
 - id: dry
   title: "Dry"
@@ -842,7 +754,6 @@
   finished: "2025-07-26"
   pages: 390
   isbn: "9781481481960"
-  cover: "https://cdn.fable.co/covers/9781481481960.jpg"
   fable: "https://fable.co/book/dry-by-neal-shusterman-9781481481960"
 - id: the-devils-the-devils-1
   title: "The Devils (The Devils, #1)"
@@ -850,7 +761,6 @@
   shelf: finished
   finished: "2025-08-11"
   isbn: "B0D3CB76TV"
-  cover: "https://cdn.fable.co/covers/FDkjJmFOzb.jpg"
   fable: "https://fable.co/book/the-devils-the-devils-1-by-joe-abercrombie-B0D3CB76TV"
 - id: all-better-now
   title: "All Better Now"
@@ -859,7 +769,6 @@
   finished: "2025-07-30"
   pages: 528
   isbn: "9781534432758"
-  cover: "https://cdn.fable.co/covers/9781534432758.jpg"
   fable: "https://fable.co/book/all-better-now-by-neal-shusterman-9781534432758"
 - id: dungeon-crawler-carl-dungeon-crawler-carl-1
   title: "Dungeon Crawler Carl (Dungeon Crawler Carl, #1)"
@@ -867,7 +776,6 @@
   shelf: finished
   finished: "2024-05-02"
   isbn: "B0DT38PQYW"
-  cover: "https://cdn.fable.co/covers/Qcd0GD3WRR.jpg"
   fable: "https://fable.co/book/dungeon-crawler-carl-dungeon-crawler-carl-1-by-matt-dinniman-B0DT38PQYW"
 - id: the-two-faced-queen
   title: "The Two-Faced Queen"
@@ -877,7 +785,6 @@
   finished: "2024-02-18"
   pages: 592
   isbn: "9781534437838"
-  cover: "https://cdn.fable.co/covers/9781534437838.jpg"
   fable: "https://fable.co/book/the-two-faced-queen-by-nick-martell-9781534437838"
 - id: the-kingdom-of-liars-the-legacy-of-the-mercenary-kings-1
   title: "The Kingdom of Liars (The Legacy of the Mercenary Kings #1)"
@@ -885,7 +792,6 @@
   shelf: finished
   finished: "2024-02-15"
   isbn: "1534437789"
-  cover: "https://cdn.fable.co/covers/1534437789.jpg"
   fable: "https://fable.co/book/the-kingdom-of-liars-the-legacy-of-the-mercenary-kings-1-by-nick-martell-1534437789"
 - id: the-engineer-the-last-horizon-2
   title: "The Engineer (The Last Horizon, #2)"
@@ -894,7 +800,6 @@
   finished: "2024-02-13"
   pages: 419
   isbn: "B0CM6SG9WD"
-  cover: "https://cdn.fable.co/covers/B0CM6SG9WD.jpg"
   fable: "https://fable.co/book/the-engineer-the-last-horizon-2-by-will-wight-B0CM6SG9WD"
 - id: the-captain-the-last-horizon-1
   title: "The Captain (The Last Horizon, #1)"
@@ -902,7 +807,6 @@
   shelf: finished
   finished: "2024-02-11"
   isbn: "B0BXPYQD4D"
-  cover: "https://cdn.fable.co/covers/fugfKyGS2P.jpg"
   fable: "https://fable.co/book/the-captain-the-last-horizon-1-by-will-wight-B0BXPYQD4D"
 - id: murtagh
   title: "Murtagh"
@@ -913,7 +817,6 @@
   finished: "2024-02-09"
   pages: 704
   isbn: "9780593650882"
-  cover: "https://cdn.fable.co/covers/9780593650882.jpg"
   fable: "https://fable.co/book/murtagh-by-christopher-paolini-9780593650882"
 - id: the-toll
   title: "The Toll"
@@ -922,7 +825,6 @@
   finished: "2024-01-23"
   pages: 625
   isbn: "9781481497060"
-  cover: "https://cdn.fable.co/covers/9781481497060.jpg"
   fable: "https://fable.co/book/the-toll-by-neal-shusterman-9781481497060"
 - id: thunderhead
   title: "Thunderhead"
@@ -931,7 +833,6 @@
   finished: "2024-01-20"
   pages: 504
   isbn: "9781442472457"
-  cover: "https://cdn.fable.co/covers/9781442472457.jpg"
   fable: "https://fable.co/book/thunderhead-by-neal-shusterman-9781442472457"
 - id: scythe
   title: "Scythe"
@@ -939,7 +840,6 @@
   shelf: finished
   pages: 435
   isbn: "B0DLSY3DQL"
-  cover: "https://cdn.fable.co/covers/B0DLSY3DQL.jpg"
   fable: "https://fable.co/book/scythe-by-neal-shusterman-B0DLSY3DQL"
 - id: nona-the-ninth-the-locked-tomb-series
   title: "Nona the Ninth (The Locked Tomb Series)"
@@ -948,7 +848,6 @@
   shelf: finished
   pages: 496
   isbn: "9781250854117"
-  cover: "https://cdn.fable.co/covers/9781250854117.jpg"
   fable: "https://fable.co/book/nona-the-ninth-the-locked-tomb-series-by-tamsyn-muir-9781250854117"
 - id: atmosphere
   title: "Atmosphere"
@@ -957,7 +856,6 @@
   finished: "2025-09-03"
   pages: 337
   isbn: "B0FPSNX8QM"
-  cover: "https://cdn.fable.co/covers/B0FPSNX8QM.jpg"
   fable: "https://fable.co/book/atmosphere-by-taylor-jenkins-reid-B0FPSNX8QM"
 - id: harrow-the-ninth-the-locked-tomb-2
   title: "Harrow the Ninth (The Locked Tomb, #2)"
@@ -965,14 +863,12 @@
   shelf: finished
   pages: 512
   isbn: "9781250313225"
-  cover: "https://cdn.fable.co/covers/9781250313225.jpg"
   fable: "https://fable.co/book/harrow-the-ninth-the-locked-tomb-2-by-tamsyn-muir-9781250313225"
 - id: the-voyage-of-the-forgotten-the-legacy-of-the-mercenary-kings-3
   title: "The Voyage of the Forgotten (The Legacy of the Mercenary Kings, #3)"
   authors: ["Nick Martell"]
   shelf: finished
   isbn: "9781534437845"
-  cover: "https://cdn.fable.co/covers/9781534437845.jpg"
   fable: "https://fable.co/book/the-voyage-of-the-forgotten-the-legacy-of-the-mercenary-kings-3-by-nick-martell-9781534437845"
 - id: phantasma
   title: "Phantasma"
@@ -982,7 +878,6 @@
   finished: "2025-10-26"
   pages: 497
   isbn: "9781538769256"
-  cover: "https://cdn.fable.co/covers/9781538769256.jpg"
   fable: "https://fable.co/book/phantasma-by-kaylie-smith-9781538769256"
 - id: how-to-solve-your-own-murder
   title: "How to Solve Your Own Murder"
@@ -991,7 +886,6 @@
   finished: "2025-09-27"
   pages: 358
   isbn: "9780593474013"
-  cover: "https://cdn.fable.co/covers/9780593474013.jpg"
   fable: "https://fable.co/book/how-to-solve-your-own-murder-by-kristen-perrin-9780593474013"
 - id: there-is-no-antimemetics-division
   title: "There Is No Antimemetics Division"
@@ -999,7 +893,6 @@
   shelf: finished
   finished: "2025-09-08"
   isbn: "B08FHHQRM2"
-  cover: "https://cdn.fable.co/covers/kdk8Lm70O5.jpg"
   fable: "https://fable.co/book/there-is-no-antimemetics-division-by-qntm-B08FHHQRM2"
 - id: the-strength-of-the-few-hierarchy-2
   title: "The Strength of the Few (Hierarchy, #2)"
@@ -1008,7 +901,6 @@
   finished: "2025-11-16"
   pages: 736
   isbn: "B0DVFH8FXJ"
-  cover: "https://cdn.fable.co/covers/jGA5zYp7Ab.jpg"
   fable: "https://fable.co/book/the-strength-of-the-few-hierarchy-2-by-james-islington-B0DVFH8FXJ"
 - id: fugitive-telemetry
   title: "Fugitive Telemetry"
@@ -1017,7 +909,6 @@
   finished: "2024-03-02"
   pages: 168
   isbn: "9781250765376"
-  cover: "https://cdn.fable.co/covers/9781250765376.jpg"
   fable: "https://fable.co/book/fugitive-telemetry-by-martha-wells-9781250765376"
 - id: exit-strategy-the-murderbot-diaries-4
   title: "Exit Strategy (The Murderbot Diaries, #4)"
@@ -1025,7 +916,6 @@
   shelf: finished
   finished: "2024-02-28"
   isbn: "B078X1N8VF"
-  cover: "https://cdn.fable.co/covers/nKKXEYw2VU.jpg"
   fable: "https://fable.co/book/exit-strategy-the-murderbot-diaries-4-by-martha-wells-B078X1N8VF"
 - id: network-effect-the-murderbot-diaries-5
   title: "Network Effect (The Murderbot Diaries, #5)"
@@ -1034,7 +924,6 @@
   finished: "2024-03-01"
   pages: 350
   isbn: "1nK6r4zSbN"
-  cover: "https://cdn.fable.co/covers/1nK6r4zSbN.jpg"
   fable: "https://fable.co/book/network-effect-the-murderbot-diaries-5-by-martha-wells-1nK6r4zSbN"
 - id: rogue-protocol
   title: "Rogue Protocol"
@@ -1043,7 +932,6 @@
   finished: "2024-02-28"
   pages: 159
   isbn: "9781250191786"
-  cover: "https://cdn.fable.co/covers/9781250191786.jpg"
   fable: "https://fable.co/book/rogue-protocol-by-martha-wells-9781250191786"
 - id: artificial-condition-the-murderbot-diaries-2
   title: "Artificial Condition (The Murderbot Diaries, #2)"
@@ -1052,7 +940,6 @@
   finished: "2024-02-28"
   pages: 158
   isbn: "B0FSKGLCP5"
-  cover: "https://cdn.fable.co/covers/Toqy8OAUJA.jpg"
   fable: "https://fable.co/book/artificial-condition-the-murderbot-diaries-2-by-martha-wells-B0FSKGLCP5"
 - id: all-systems-red-the-murderbot-diaries-1
   title: "All Systems Red (The Murderbot Diaries, #1)"
@@ -1061,14 +948,12 @@
   finished: "2024-02-28"
   pages: 144
   isbn: "KAz60XxHus"
-  cover: "https://cdn.fable.co/covers/KAz60XxHus.jpg"
   fable: "https://fable.co/book/all-systems-red-the-murderbot-diaries-1-by-martha-wells-KAz60XxHus"
 - id: the-looking-glass-wars-the-looking-glass-wars-1
   title: "The Looking Glass Wars (The Looking Glass Wars, #1)"
   authors: ["Frank Beddor"]
   shelf: finished
   isbn: "0803731531"
-  cover: "https://cdn.fable.co/covers/0803731531.jpg"
   fable: "https://fable.co/book/the-looking-glass-wars-the-looking-glass-wars-1-by-frank-beddor-0803731531"
 - id: the-millionaire-next-door-the-surprising-secrets-of-america-s-wealthy
   title: "The Millionaire Next Door: The Surprising Secrets of America's Wealthy"
@@ -1076,7 +961,6 @@
   shelf: finished
   finished: "2026-01-16"
   isbn: "0671015206"
-  cover: "https://cdn.fable.co/covers/0671015206.jpg"
   fable: "https://fable.co/book/the-millionaire-next-door-the-surprising-secrets-of-americas-wealthy-by-thomas-j-stanley-0671015206"
 - id: depths-of-vanalf-grimnir-chronicles-1
   title: "Depths of Vanalf (Grimnir Chronicles, #1)"
@@ -1084,7 +968,6 @@
   shelf: finished
   finished: "2026-01-14"
   isbn: "B0DRDYL2C6"
-  cover: "https://cdn.fable.co/covers/vgomGDDJKl.jpg"
   fable: "https://fable.co/book/depths-of-vanalf-grimnir-chronicles-1-by-brady-hunsaker-B0DRDYL2C6"
 - id: the-blade-itself-the-first-law-1
   title: "The Blade Itself (The First Law, #1)"
@@ -1093,7 +976,6 @@
   finished: "2024-04-04"
   pages: 515
   isbn: "0575079797"
-  cover: "https://cdn.fable.co/covers/0575079797.jpg"
   fable: "https://fable.co/book/the-blade-itself-the-first-law-1-by-joe-abercrombie-0575079797"
 - id: dune-messiah
   title: "Dune Messiah"
@@ -1102,7 +984,6 @@
   finished: "2024-03-24"
   pages: 336
   isbn: "9780593098233"
-  cover: "https://cdn.fable.co/covers/9780593098233.jpg"
   fable: "https://fable.co/book/dune-messiah-by-frank-herbert-9780593098233"
 - id: dune
   title: "Dune"
@@ -1111,7 +992,6 @@
   finished: "2024-03-20"
   pages: 658
   isbn: "9780593099322"
-  cover: "https://cdn.fable.co/covers/9780593099322.jpg"
   fable: "https://fable.co/book/dune-by-frank-herbert-9780593099322"
 - id: gleanings-stories-from-the-arc-of-a-scythe-arc-of-a-scythe-3-5
   title: "Gleanings: Stories from the Arc of a Scythe (Arc of a Scythe, #3.5)"
@@ -1120,7 +1000,6 @@
   finished: "2024-03-07"
   pages: 423
   isbn: "1534499970"
-  cover: "https://cdn.fable.co/covers/1534499970.jpg"
   fable: "https://fable.co/book/gleanings-stories-from-the-arc-of-a-scythe-arc-of-a-scythe-35-by-neal-shusterman-1534499970"
 - id: system-collapse-the-murderbot-diaries-7
   title: "System Collapse (The Murderbot Diaries, #7)"
@@ -1129,7 +1008,6 @@
   finished: "2024-03-06"
   pages: 245
   isbn: "9781250826978"
-  cover: "https://cdn.fable.co/covers/9781250826978.jpg"
   fable: "https://fable.co/book/system-collapse-the-murderbot-diaries-7-by-martha-wells-9781250826978"
 - id: heretical-fishing-a-cozy-guide-to-annoying-the-cults-outsmarting-the-fish-and-alienating-oneself
   title: "Heretical Fishing: A Cozy Guide to Annoying the Cults, Outsmarting the Fish, and Alienating Oneself"
@@ -1137,7 +1015,6 @@
   shelf: finished
   pages: 533
   isbn: "9781039453111"
-  cover: "https://cdn.fable.co/covers/9781039453111.jpg"
   fable: "https://fable.co/book/heretical-fishing-a-cozy-guide-to-annoying-the-cults-outsmarting-the-fish-and-alienating-oneself-by-haylock-jobson-9781039453111"
 - id: everything-is-tuberculosis-the-history-and-persistence-of-our-deadliest-infection
   title: "Everything Is Tuberculosis: The History and Persistence of Our Deadliest Infection"
@@ -1146,7 +1023,6 @@
   finished: "2026-02-04"
   pages: 198
   isbn: "9780525556572"
-  cover: "https://cdn.fable.co/covers/9780525556572.jpg"
   fable: "https://fable.co/book/everything-is-tuberculosis-the-history-and-persistence-of-our-deadliest-infection-by-john-green-9780525556572"
 - id: argylle
   title: "Argylle"
@@ -1154,7 +1030,6 @@
   shelf: finished
   pages: 384
   isbn: "9780593600016"
-  cover: "https://cdn.fable.co/covers/9780593600016.jpg"
   fable: "https://fable.co/book/argylle-by-elly-conway-9780593600016"
 - id: bookshops-bonedust
   title: "Bookshops & Bonedust"
@@ -1164,7 +1039,6 @@
   finished: "2024-04-12"
   pages: 288
   isbn: "9781250886118"
-  cover: "https://cdn.fable.co/covers/9781250886118.jpg"
   fable: "https://fable.co/book/bookshops-bonedust-by-travis-baldree-9781250886118"
 - id: the-chalice-of-the-gods-percy-jackson-and-the-olympians-6
   title: "The Chalice of the Gods (Percy Jackson and the Olympians, #6)"
@@ -1173,7 +1047,6 @@
   finished: "2024-04-11"
   pages: 288
   isbn: "9781368098175"
-  cover: "https://cdn.fable.co/covers/1368098177.jpg"
   fable: "https://fable.co/book/the-chalice-of-the-gods-percy-jackson-and-the-olympians-6-by-rick-riordan-9781368098175"
 - id: the-perfect-run
   title: "The Perfect Run"
@@ -1181,7 +1054,6 @@
   shelf: finished
   finished: "2026-03-22"
   isbn: "B08WL8CS8B"
-  cover: "https://cdn.fable.co/covers/LRDCtWHzj8.jpg"
   fable: "https://fable.co/book/the-perfect-run-by-maxime-j-durand-B08WL8CS8B"
 - id: all-these-worlds-bobiverse-3
   title: "All These Worlds (Bobiverse, #3)"
@@ -1189,7 +1061,6 @@
   shelf: finished
   finished: "2024-04-28"
   isbn: "B0736185ZL"
-  cover: "https://cdn.fable.co/covers/GkGiWWru9H.jpg"
   fable: "https://fable.co/book/all-these-worlds-bobiverse-3-by-dennis-e-taylor-B0736185ZL"
 - id: we-are-legion-we-are-bob-bobiverse-1
   title: "We Are Legion (We Are Bob) (Bobiverse, #1)"
@@ -1197,7 +1068,6 @@
   shelf: finished
   finished: "2024-04-25"
   isbn: "B01LWAESYQ"
-  cover: "https://cdn.fable.co/covers/I3yhfTQV88.jpg"
   fable: "https://fable.co/book/we-are-legion-we-are-bob-bobiverse-1-by-dennis-e-taylor-B01LWAESYQ"
 - id: last-argument-of-kings-the-first-law-3
   title: "Last Argument of Kings (The First Law, #3)"
@@ -1205,7 +1075,6 @@
   shelf: finished
   finished: "2024-04-22"
   isbn: "0575077905"
-  cover: "https://cdn.fable.co/covers/0575077905.jpg"
   fable: "https://fable.co/book/last-argument-of-kings-the-first-law-3-by-joe-abercrombie-0575077905"
 - id: before-they-are-hanged
   title: "Before They Are Hanged"
@@ -1214,7 +1083,6 @@
   finished: "2024-04-18"
   pages: 580
   isbn: "9780575077881"
-  cover: "https://cdn.fable.co/covers/9780575077881.jpg"
   fable: "https://fable.co/book/before-they-are-hanged-by-joe-abercrombie-9780575077881"
 - id: the-perfect-run-iii
   title: "The Perfect Run III"
@@ -1222,14 +1090,12 @@
   shelf: finished
   pages: 656
   isbn: "B09NPBL57X"
-  cover: "https://cdn.fable.co/covers/B09NPBL57X.jpg"
   fable: "https://fable.co/book/the-perfect-run-iii-by-maxime-j-durand-B09NPBL57X"
 - id: the-perfect-run-ii
   title: "The Perfect Run II"
   authors: ["maxime j. durand"]
   shelf: finished
   isbn: "lCY9na8ozl"
-  cover: "https://cdn.fable.co/covers/lCY9na8ozl.jpg"
   fable: "https://fable.co/book/the-perfect-run-ii-by-maxime-j-durand-lCY9na8ozl"
 - id: empire-of-silence
   title: "Empire of Silence"
@@ -1240,7 +1106,6 @@
   finished: "2026-02-24"
   pages: 624
   isbn: "9780756413026"
-  cover: "https://cdn.fable.co/covers/9780756413026.jpg"
   fable: "https://fable.co/book/empire-of-silence-by-christopher-ruocchio-9780756413026"
 - id: atomic-design
   title: "Atomic Design"
@@ -1249,7 +1114,6 @@
   finished: "2026-04-08"
   pages: 189
   isbn: "9780998296609"
-  cover: "https://cdn.fable.co/covers/9780998296609.jpg"
   fable: "https://fable.co/book/atomic-design-by-brad-frost-9780998296609"
 - id: the-eye-of-the-bedlam-bride
   title: "The Eye of the Bedlam Bride"
@@ -1258,7 +1122,6 @@
   finished: "2024-05-10"
   pages: 694
   isbn: "B0C1R52V2J"
-  cover: "https://cdn.fable.co/covers/B0C1R52V2J.jpg"
   fable: "https://fable.co/book/the-eye-of-the-bedlam-bride-by-matt-dinniman-B0C1R52V2J"
 - id: the-butcher-s-masquerade-dungeon-crawler-carl-5
   title: "The Butcher's Masquerade (Dungeon Crawler Carl, #5)"
@@ -1266,7 +1129,6 @@
   shelf: finished
   pages: 732
   isbn: "B09R6C5X88"
-  cover: "https://cdn.fable.co/covers/0OCYX4DqI4.jpg"
   fable: "https://fable.co/book/the-butchers-masquerade-dungeon-crawler-carl-5-by-matt-dinniman-B09R6C5X88"
 - id: the-gate-of-the-feral-gods-dungeon-crawler-carl-4
   title: "The Gate of the Feral Gods (Dungeon Crawler Carl, #4)"
@@ -1274,7 +1136,6 @@
   shelf: finished
   finished: "2024-05-07"
   isbn: "B093DJ7F3C"
-  cover: "https://cdn.fable.co/covers/KvKP1bSANU.jpg"
   fable: "https://fable.co/book/the-gate-of-the-feral-gods-dungeon-crawler-carl-4-by-matt-dinniman-B093DJ7F3C"
 - id: the-dungeon-anarchist-s-cookbook-dungeon-crawler-carl-3
   title: "The Dungeon Anarchist's Cookbook (Dungeon Crawler Carl, #3)"
@@ -1282,7 +1143,6 @@
   shelf: finished
   finished: "2024-05-04"
   isbn: "B08V4QSV6W"
-  cover: "https://cdn.fable.co/covers/LHAdWQtfk1.jpg"
   fable: "https://fable.co/book/the-dungeon-anarchists-cookbook-dungeon-crawler-carl-3-by-matt-dinniman-B08V4QSV6W"
 - id: carl-s-doomsday-scenario-dungeon-crawler-carl-2
   title: "Carl's Doomsday Scenario (Dungeon Crawler Carl, #2)"
@@ -1290,14 +1150,12 @@
   shelf: finished
   finished: "2024-05-03"
   isbn: "B08PBCD9Y7"
-  cover: "https://cdn.fable.co/covers/1ZxovWOsyz.jpg"
   fable: "https://fable.co/book/carls-doomsday-scenario-dungeon-crawler-carl-2-by-matt-dinniman-B08PBCD9Y7"
 - id: heaven-s-river-bobiverse-4
   title: "Heaven's River (Bobiverse, #4)"
   authors: ["Dennis E. Taylor", "Ray Porter"]
   shelf: finished
   isbn: "B088C51F5H"
-  cover: "https://cdn.fable.co/covers/B088C51F5H.jpg"
   fable: "https://fable.co/book/heavens-river-bobiverse-4-by-dennis-e-taylor-B088C51F5H"
 - id: for-we-are-many-bobiverse-2
   title: "For We Are Many (Bobiverse, #2)"
@@ -1305,7 +1163,6 @@
   shelf: finished
   finished: "2024-04-27"
   isbn: "ydGIFMtuwX"
-  cover: "https://cdn.fable.co/covers/ydGIFMtuwX.jpg"
   fable: "https://fable.co/book/for-we-are-many-bobiverse-2-by-dennis-e-taylor-ydGIFMtuwX"
 - id: the-power-broker-robert-moses-and-the-fall-of-new-york
   title: "The Power Broker: Robert Moses and the Fall of New York"
@@ -1314,7 +1171,6 @@
   shelf: did-not-finish
   pages: 1246
   isbn: "9780394720241"
-  cover: "https://cdn.fable.co/covers/0394720245.jpg"
   fable: "https://fable.co/book/the-power-broker-robert-moses-and-the-fall-of-new-york-by-robert-a-caro-9780394720241"
 - id: the-day-of-the-jackal
   title: "The Day of the Jackal"
@@ -1322,7 +1178,6 @@
   shelf: did-not-finish
   pages: 432
   isbn: "9781101604670"
-  cover: "https://cdn.fable.co/covers/9781101604670.jpg"
   fable: "https://fable.co/book/the-day-of-the-jackal-by-frederick-forsyth-9781101604670"
 - id: sunbringer
   title: "Sunbringer"
@@ -1333,7 +1188,6 @@
   started: "2026-06-24"
   pages: 304
   isbn: "9780063350113"
-  cover: "https://cdn.fable.co/covers/9780063350113.jpg"
   fable: "https://fable.co/book/sunbringer-by-hannah-kaner-9780063350113"
 - id: howling-dark
   title: "Howling Dark"
@@ -1344,5 +1198,4 @@
   started: "2026-04-11"
   pages: 688
   isbn: "9780756413057"
-  cover: "https://cdn.fable.co/covers/9780756413057.jpg"
   fable: "https://fable.co/book/howling-dark-by-christopher-ruocchio-9780756413057"

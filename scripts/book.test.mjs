@@ -1,6 +1,6 @@
 // @vitest-environment node
 import { expect, test } from "vitest";
-import { entryFor, shelve, slug, today } from "./book.mjs";
+import { coverFile, entryFor, shelve, slug, today } from "./book.mjs";
 
 const windAndTruth = {
   title: "Wind and Truth",
@@ -31,7 +31,6 @@ test("entryFor writes the book in the file's field order, with the shelf's own d
   finished: "2026-12-09"
   pages: 1248
   isbn: "9781250319173"
-  cover: "https://cdn.fable.co/covers/9781250319173.jpg"
   fable: "https://fable.co/book/wind-and-truth-by-brandon-sanderson-9781250319173"
 `);
 });
@@ -50,17 +49,18 @@ test("entryFor records when a book was started or put down", () => {
 });
 
 test("shelve adds a new book at the top of the file", () => {
-  const { yaml, added } = shelve(shelf, windAndTruth, {
+  const { yaml, added, id } = shelve(shelf, windAndTruth, {
     shelf: "finished",
     date: "2026-12-09",
   });
   expect(added).toBe(true);
+  expect(id).toBe("wind-and-truth");
   expect(yaml.startsWith("- id: wind-and-truth\n")).toBe(true);
   expect(yaml.endsWith(shelf)).toBe(true);
 });
 
 test("shelve gives a book whose title is taken an id with its author", () => {
-  const { entry } = shelve(
+  const { entry, id } = shelve(
     shelf,
     { ...windAndTruth, title: "The Martian" },
     {
@@ -69,6 +69,7 @@ test("shelve gives a book whose title is taken an id with its author", () => {
     },
   );
   expect(entry.startsWith("- id: the-martian-brandon-sanderson\n")).toBe(true);
+  expect(id).toBe("the-martian-brandon-sanderson");
 });
 
 test("shelve moves a book already on the shelf and keeps its edits", () => {
@@ -79,12 +80,13 @@ test("shelve moves a book already on the shelf and keeps its edits", () => {
   started: "2026-11-20"
   isbn: "9781250319173"
 `;
-  const { yaml, added, was } = shelve(reading + shelf, windAndTruth, {
+  const { yaml, added, was, id } = shelve(reading + shelf, windAndTruth, {
     shelf: "finished",
     date: "2026-12-09",
   });
   expect(added).toBe(false);
   expect(was).toBe(reading);
+  expect(id).toBe("wind-and-truth");
   expect(yaml).toBe(
     `- id: wind-and-truth
   title: "Wind and Truth (edited)"
@@ -113,6 +115,12 @@ test("slug matches the ids the import made", () => {
   expect(
     slug("Tristan Strong Punches a Hole in the Sky (Tristan Strong, #1)"),
   ).toBe("tristan-strong-punches-a-hole-in-the-sky-tristan-strong-1");
+});
+
+test("coverFile keeps a book's cover beside the bookshelf, named for its id", () => {
+  expect(coverFile("the-martian").pathname).toMatch(
+    /\/content\/covers\/the-martian\.avif$/,
+  );
 });
 
 test("today is the local calendar date", () => {

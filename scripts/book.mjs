@@ -1,8 +1,11 @@
-import { readFile, writeFile } from "node:fs/promises";
+import { access, readFile, writeFile } from "node:fs/promises";
 import { pathToFileURL } from "node:url";
 import { parseArgs } from "node:util";
+import sharp from "sharp";
 
 const DATA = new URL("../content/bookshelf.yaml", import.meta.url);
+/** Twice the width the page shows a cover at. */
+const COVER_WIDTH = 480;
 const SEARCH = "https://api.fable.co/api/search";
 
 /** The date each shelf records. */
@@ -15,16 +18,18 @@ export const SHELVES = {
 const DATE_KEYS = ["started", "finished", "stopped"];
 const DATE = /^\d{4}(-\d{2}(-\d{2})?)?$/;
 
-const usage = `Usage: node scripts/book.mjs <title or ISBN> [--shelf=finished] [--date=YYYY-MM-DD] [--pick=N] [--dry-run]
+const usage = `Usage: node scripts/book.mjs <title or ISBN> [--shelf=finished] [--date=YYYY-MM-DD] [--pick=N] [--cover=URL] [--dry-run]
 
-Finds the book on Fable and puts it on the bookshelf, content/bookshelf.yaml.
-A book already there moves to the shelf instead, keeping any edits made to it.
+Finds the book on Fable and puts it on the bookshelf, content/bookshelf.yaml,
+with its cover in content/covers/<id>.avif. A book already there moves to the
+shelf instead, keeping any edits made to it, and gets a cover if it has none.
 
   --shelf    finished (default), reading or did-not-finish
   --date     when it was finished, started or put down, as YYYY, YYYY-MM or
              YYYY-MM-DD; today by default
   --pick     take the Nth search result rather than the first
-  --dry-run  print the entry without writing it`;
+  --cover    the cover image to save, in place of Fable's
+  --dry-run  print the entry without writing it or saving its cover`;
 
 /** @typedef {{ title: string, subtitle?: string, authors: { name: string }[], series_title?: string | null, page_count?: number | null, isbn?: string, cover_image?: string | null, url?: string, published_date?: string | null }} FableBook */
 /** @typedef {{ shelf: keyof typeof SHELVES, date: string }} Placement */
@@ -63,7 +68,6 @@ export function entryFor(book, id, { shelf, date }) {
     `  ${SHELVES[shelf]}: ${quote(date)}`,
     book.page_count && `  pages: ${book.page_count}`,
     book.isbn && `  isbn: ${quote(book.isbn)}`,
-    book.cover_image && `  cover: ${quote(book.cover_image)}`,
     book.url && `  fable: ${quote(book.url)}`,
   ]
     .filter(Boolean)
@@ -111,14 +115,33 @@ export function shelve(yaml, book, placement) {
     const was = entries[at];
     const entry = move(was, placement);
     entries[at] = entry;
-    return { yaml: entries.join(""), entry, was, added: false };
+    const id = /^- id: (.*)$/m.exec(was)?.[1] ?? "";
+    return { yaml: entries.join(""), entry, id, was, added: false };
   }
   const taken = (/** @type {string} */ id) =>
     entries.some((entry) => entry.startsWith(`- id: ${id}\n`));
   let id = slug(book.title);
   if (taken(id)) id = `${id}-${slug(book.authors[0]?.name ?? "")}`;
   const entry = entryFor(book, id, placement);
-  return { yaml: entry + yaml, entry, was: undefined, added: true };
+  return { yaml: entry + yaml, entry, id, was: undefined, added: true };
+}
+
+/** @param {string} id */
+export const coverFile = (id) =>
+  new URL(`../content/covers/${id}.avif`, import.meta.url);
+
+/**
+ * Downloads a cover and stores it in the repo, so the site never fetches it.
+ * @param {string} url
+ * @param {URL} file
+ */
+export async function saveCover(url, file) {
+  const response = await fetch(url);
+  if (!response.ok) throw new Error(`${response.status} fetching ${url}`);
+  await sharp(await response.arrayBuffer())
+    .resize({ width: COVER_WIDTH, withoutEnlargement: true })
+    .avif({ quality: 60 })
+    .toFile(file.pathname);
 }
 
 /** @param {string} query @returns {Promise<FableBook[]>} */
@@ -148,6 +171,7 @@ async function main() {
       shelf: { type: "string", default: "finished" },
       date: { type: "string" },
       pick: { type: "string", default: "1" },
+      cover: { type: "string" },
       "dry-run": { type: "boolean", default: false },
       help: { type: "boolean", short: "h" },
     },
@@ -177,18 +201,30 @@ async function main() {
   const book = results[pick - 1];
   if (!book) throw new Error(`--pick must be between 1 and ${results.length}`);
 
-  const { yaml, entry, was, added } = shelve(
+  const { yaml, entry, id, was, added } = shelve(
     await readFile(DATA, "utf8"),
     book,
     { shelf, date },
   );
   if (was) console.log(`\nAlready on the bookshelf as:\n${was}`);
   console.log(`\n${added ? "Adding" : "Changing it to"}:\n${entry}`);
+  const file = coverFile(id);
+  const hasCover = await access(file).then(
+    () => true,
+    () => false,
+  );
+  const cover = values.cover ?? (hasCover ? undefined : book.cover_image);
+  if (cover) console.log(`Cover: ${cover}`);
+  else if (!hasCover) console.log("No cover: pass one with --cover=URL");
   if (values["dry-run"]) {
-    console.log("Dry run: content/bookshelf.yaml is unchanged");
-  } else {
-    await writeFile(DATA, yaml);
-    console.log("Wrote content/bookshelf.yaml");
+    console.log("Dry run: nothing written");
+    return;
+  }
+  await writeFile(DATA, yaml);
+  console.log("Wrote content/bookshelf.yaml");
+  if (cover) {
+    await saveCover(cover, file);
+    console.log(`Saved content/covers/${id}.avif`);
   }
 }
 
