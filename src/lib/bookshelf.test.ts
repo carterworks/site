@@ -6,8 +6,10 @@ import {
   finishedIn,
   formatReadingDate,
   latestBook,
-  revealedLook,
   type Shelf,
+  WAVE_STAGES,
+  waveStage,
+  waveThresholds,
 } from "./bookshelf";
 
 type Book = {
@@ -31,8 +33,8 @@ test("formatReadingDate does not shift a day across time zones", () => {
 });
 
 const outline = (books: Book[]) =>
-  bookshelfSections(books).map(({ heading, books, didNotFinish }) => [
-    heading,
+  bookshelfSections(books).map(({ heading, count, books, didNotFinish }) => [
+    count === undefined ? heading : `${heading} — ${count}`,
     books.map((book) => book.id),
     didNotFinish.map((book) => book.id),
   ]);
@@ -48,8 +50,8 @@ test("bookshelfSections puts reading first, then each year newest first, then th
     ]),
   ).toEqual([
     ["Currently reading", ["now"], []],
-    ["2026", ["november", "october"], []],
-    ["2024", ["old"], []],
+    ["2026 — 2", ["november", "october"], []],
+    ["2024 — 1", ["old"], []],
     ["Some time ago", ["undated"], []],
   ]);
 });
@@ -64,8 +66,8 @@ test("bookshelfSections files a book put down under the year it was started", ()
       { id: "never-dated", shelf: "did-not-finish" },
     ]),
   ).toEqual([
-    ["2026", ["read"], ["june", "april"]],
-    ["2022", [], ["only-dropped"]],
+    ["2026 — 1", ["read"], ["june", "april"]],
+    ["2022 — 0", [], ["only-dropped"]],
     ["Some time ago", [], ["never-dated"]],
   ]);
 });
@@ -80,7 +82,7 @@ test("bookshelfSections files a book put down under the year it was stopped, ove
         stopped: "2026-01-04",
       },
     ]),
-  ).toEqual([["2026", [], ["dropped"]]]);
+  ).toEqual([["2026 — 0", [], ["dropped"]]]);
 });
 
 test("bookshelfSections lists books of a series finished on one day with the later ones first", () => {
@@ -93,7 +95,7 @@ test("bookshelfSections lists books of a series finished on one day with the lat
   });
   expect(
     outline([book("Saga 9"), book("Saga"), book("Saga 11"), book("Saga 10")]),
-  ).toEqual([["2026", ["Saga 11", "Saga 10", "Saga 9", "Saga"], []]]);
+  ).toEqual([["2026 — 4", ["Saga 11", "Saga 10", "Saga 9", "Saga"], []]]);
 });
 
 test("bookshelfSections leaves out empty sections", () => {
@@ -191,10 +193,47 @@ test("coverLook draws no gap when the backdrop has none", () => {
   expect(coverLook(reading({ "data-gap": "0" }))["data-gap"]).toBe("0");
 });
 
-test("revealedLook turns the palette off and keeps the rest", () => {
-  const revealed = revealedLook(coverLook(reading(pocketLcd)));
-  expect(revealed["data-palette-base"]).toBeNull();
-  expect(revealed["data-palette-invert"]).toBeNull();
-  expect(revealed["data-shape"]).toBe("hex");
-  expect(revealed["data-gap"]).toBe("1");
+const sweep = (threshold: number) =>
+  Array.from({ length: 101 }, (_, at) => waveStage(at / 100, threshold));
+
+test("waveStage starts every cell on the panel and ends it on the cover", () => {
+  for (const threshold of [0, 0.3, 0.7, 1]) {
+    expect(waveStage(0, threshold)).toBe(0);
+    expect(waveStage(1, threshold)).toBe(WAVE_STAGES);
+  }
+});
+
+test("waveStage takes each cell through every stage in order as the wave passes", () => {
+  for (const threshold of [0, 0.5, 1]) {
+    const stages = sweep(threshold);
+    expect(stages).toEqual(stages.toSorted((a, b) => a - b));
+    expect(new Set(stages)).toEqual(new Set([0, 1, 2, 3, 4]));
+  }
+});
+
+test("waveStage reaches a cell with a lower threshold first", () => {
+  const early = sweep(0.2);
+  const late = sweep(0.8);
+  expect(early.every((stage, at) => stage >= late[at])).toBe(true);
+  expect(early.some((stage, at) => stage > late[at])).toBe(true);
+});
+
+test("waveThresholds spans 0 to 1 over the panel, the same every time", () => {
+  const field = waveThresholds(31);
+  expect(field).toHaveLength(31 * 31);
+  expect(Math.min(...field)).toBe(0);
+  expect(Math.max(...field)).toBe(1);
+  expect(waveThresholds(31)).toEqual(field);
+});
+
+// Neighbours in a uniform random field differ by a third on average.
+test("waveThresholds falls in patches, with neighbouring cells close", () => {
+  const field = waveThresholds(31);
+  let step = 0;
+  for (let y = 0; y < 31; y += 1) {
+    for (let x = 1; x < 31; x += 1) {
+      step += Math.abs(field[y * 31 + x] - field[y * 31 + x - 1]);
+    }
+  }
+  expect(step / (31 * 30)).toBeLessThan(0.2);
 });

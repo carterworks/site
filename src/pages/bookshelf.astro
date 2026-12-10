@@ -9,23 +9,19 @@ const books = (await getCollection("books")).map(({ data, id }) => ({
   id,
 }));
 const sections = bookshelfSections(books);
-const finishedCount = books.filter((book) => book.shelf === "finished").length;
 ---
 
 <BaseLayout>
   <article class="stack">
-    <header class="stack">
-      <h1>Bookshelf</h1>
-      <p>
-        Carter has finished {finishedCount} books that he’s kept track of. Here
-        they are by the year he finished them, along with what he’s reading now
-        and the ones he put down.
-      </p>
-    </header>
+    <h1>Bookshelf</h1>
     {
       sections.map((section) => (
         <section class="stack" aria-labelledby={section.id}>
-          <h2 id={section.id}>{section.heading}</h2>
+          <h2 id={section.id}>
+            {section.count === undefined
+              ? section.heading
+              : `${section.heading} — ${section.count}`}
+          </h2>
           {section.books.length > 0 && <Books books={section.books} />}
           {section.didNotFinish.length > 0 && (
             <>

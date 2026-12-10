@@ -12,6 +12,8 @@ type Shelved = {
 export type Section<T> = {
   id: string;
   heading: string;
+  /** How many were finished, for a year. */
+  count?: number;
   books: T[];
   didNotFinish: T[];
 };
@@ -48,12 +50,16 @@ export function bookshelfSections<T extends Shelved>(
   ].toSorted((a, b) => b.localeCompare(a));
   const inYear = (date: string | undefined, year?: string) =>
     year ? date?.startsWith(year) === true : !date;
-  const section = (id: string, heading: string, year?: string) => ({
-    id,
-    heading,
-    books: finished.filter((book) => inYear(book.finished, year)),
-    didNotFinish: dropped.filter((book) => inYear(putDown(book), year)),
-  });
+  const section = (id: string, heading: string, year?: string) => {
+    const books = finished.filter((book) => inYear(book.finished, year));
+    return {
+      id,
+      heading,
+      count: year ? books.length : undefined,
+      books,
+      didNotFinish: dropped.filter((book) => inYear(putDown(book), year)),
+    };
+  };
 
   return [
     {
@@ -150,12 +156,90 @@ export function coverLook(read: (name: string) => string | null): Attributes {
   };
 }
 
-/** The look with its palette off, so a cleared bitmap shows what lies beneath. */
-export function revealedLook(look: Attributes): Attributes {
-  return Object.fromEntries(
-    Object.entries(look).map(([name, value]) => [
-      name,
-      name.startsWith("data-palette-") ? null : value,
-    ]),
-  );
+/**
+ * The stages a cover sharpens through on its way out of its panel: full
+ * colour, twice the cells, four times the cells, then the cover itself, with
+ * 0 the panel.
+ */
+export const WAVE_STAGES = 4;
+/** How much of the sweep a cell takes to run through every stage. */
+const WAVE_FRONT = 0.4;
+
+/**
+ * A cell's stage when the wave is `progress` (0–1) of the way across and
+ * reaches the cell at `threshold` (0–1). The sweep overshoots by the front's
+ * width, so every cell starts on the panel and ends on the cover.
+ */
+export function waveStage(progress: number, threshold: number): number {
+  if (progress >= 1) return WAVE_STAGES;
+  const reached = (progress * (1 + WAVE_FRONT) - threshold) / WAVE_FRONT;
+  return Math.min(WAVE_STAGES, Math.max(0, Math.floor(reached * WAVE_STAGES)));
+}
+
+/**
+ * When the wave reaches each cell of a `size`-square panel, 0–1, in patches
+ * about `across` to a side, as the backdrop's dissolve falls between toys. The
+ * field is stretched to span 0–1 so the wave starts and ends on time.
+ */
+export function waveThresholds(size: number, across = 5): Float32Array {
+  const noise = simplex(40503);
+  const frequency = across / size;
+  const field = new Float32Array(size * size);
+  for (let y = 0, i = 0; y < size; y += 1) {
+    for (let x = 0; x < size; x += 1, i += 1) {
+      field[i] = noise(x * frequency + 12.9898, y * frequency + 78.233);
+    }
+  }
+  const low = Math.min(...field);
+  const span = Math.max(Math.max(...field) - low, Number.EPSILON);
+  return field.map((value) => (value - low) / span);
+}
+
+const GRADIENTS = [
+  [1, 1],
+  [-1, 1],
+  [1, -1],
+  [-1, -1],
+  [1, 0],
+  [-1, 0],
+  [0, 1],
+  [0, -1],
+] as const;
+const SKEW = 0.5 * (Math.sqrt(3) - 1);
+const UNSKEW = (3 - Math.sqrt(3)) / 6;
+
+/** Seeded 2D simplex noise, about −1 to 1. */
+function simplex(seed: number) {
+  const order = Array.from({ length: 256 }, (_, at) => at);
+  let state = seed;
+  for (let i = 255; i > 0; i -= 1) {
+    state = (state * 16807) % 2147483647;
+    const j = state % (i + 1);
+    [order[i], order[j]] = [order[j], order[i]];
+  }
+  const perm = Uint8Array.from({ length: 512 }, (_, at) => order[at & 255]);
+  return (x: number, y: number) => {
+    const skew = (x + y) * SKEW;
+    const i = Math.floor(x + skew);
+    const j = Math.floor(y + skew);
+    const unskew = (i + j) * UNSKEW;
+    const x0 = x - (i - unskew);
+    const y0 = y - (j - unskew);
+    const [i1, j1] = x0 > y0 ? [1, 0] : [0, 1];
+    const ii = i & 255;
+    const jj = j & 255;
+    const corners = [
+      [x0, y0, perm[ii + perm[jj]]],
+      [x0 - i1 + UNSKEW, y0 - j1 + UNSKEW, perm[ii + i1 + perm[jj + j1]]],
+      [x0 - 1 + 2 * UNSKEW, y0 - 1 + 2 * UNSKEW, perm[ii + 1 + perm[jj + 1]]],
+    ];
+    let sum = 0;
+    for (const [dx, dy, hash] of corners) {
+      const falloff = 0.5 - dx * dx - dy * dy;
+      if (falloff <= 0) continue;
+      const [gx, gy] = GRADIENTS[hash & 7];
+      sum += falloff ** 4 * (gx * dx + gy * dy);
+    }
+    return 70 * sum;
+  };
 }
