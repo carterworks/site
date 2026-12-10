@@ -12,6 +12,8 @@ type Shelved = {
 export type Section<T> = {
   id: string;
   heading: string;
+  /** How many were finished, for a year. */
+  count?: number;
   books: T[];
   didNotFinish: T[];
 };
@@ -48,12 +50,16 @@ export function bookshelfSections<T extends Shelved>(
   ].toSorted((a, b) => b.localeCompare(a));
   const inYear = (date: string | undefined, year?: string) =>
     year ? date?.startsWith(year) === true : !date;
-  const section = (id: string, heading: string, year?: string) => ({
-    id,
-    heading,
-    books: finished.filter((book) => inYear(book.finished, year)),
-    didNotFinish: dropped.filter((book) => inYear(putDown(book), year)),
-  });
+  const section = (id: string, heading: string, year?: string) => {
+    const books = finished.filter((book) => inYear(book.finished, year));
+    return {
+      id,
+      heading,
+      count: year ? books.length : undefined,
+      books,
+      didNotFinish: dropped.filter((book) => inYear(putDown(book), year)),
+    };
+  };
 
   return [
     {

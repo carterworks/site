@@ -31,8 +31,8 @@ test("formatReadingDate does not shift a day across time zones", () => {
 });
 
 const outline = (books: Book[]) =>
-  bookshelfSections(books).map(({ heading, books, didNotFinish }) => [
-    heading,
+  bookshelfSections(books).map(({ heading, count, books, didNotFinish }) => [
+    count === undefined ? heading : `${heading} — ${count}`,
     books.map((book) => book.id),
     didNotFinish.map((book) => book.id),
   ]);
@@ -48,8 +48,8 @@ test("bookshelfSections puts reading first, then each year newest first, then th
     ]),
   ).toEqual([
     ["Currently reading", ["now"], []],
-    ["2026", ["november", "october"], []],
-    ["2024", ["old"], []],
+    ["2026 — 2", ["november", "october"], []],
+    ["2024 — 1", ["old"], []],
     ["Some time ago", ["undated"], []],
   ]);
 });
@@ -64,8 +64,8 @@ test("bookshelfSections files a book put down under the year it was started", ()
       { id: "never-dated", shelf: "did-not-finish" },
     ]),
   ).toEqual([
-    ["2026", ["read"], ["june", "april"]],
-    ["2022", [], ["only-dropped"]],
+    ["2026 — 1", ["read"], ["june", "april"]],
+    ["2022 — 0", [], ["only-dropped"]],
     ["Some time ago", [], ["never-dated"]],
   ]);
 });
@@ -80,7 +80,7 @@ test("bookshelfSections files a book put down under the year it was stopped, ove
         stopped: "2026-01-04",
       },
     ]),
-  ).toEqual([["2026", [], ["dropped"]]]);
+  ).toEqual([["2026 — 0", [], ["dropped"]]]);
 });
 
 test("bookshelfSections lists books of a series finished on one day with the later ones first", () => {
@@ -93,7 +93,7 @@ test("bookshelfSections lists books of a series finished on one day with the lat
   });
   expect(
     outline([book("Saga 9"), book("Saga"), book("Saga 11"), book("Saga 10")]),
-  ).toEqual([["2026", ["Saga 11", "Saga 10", "Saga 9", "Saga"], []]]);
+  ).toEqual([["2026 — 4", ["Saga 11", "Saga 10", "Saga 9", "Saga"], []]]);
 });
 
 test("bookshelfSections leaves out empty sections", () => {
