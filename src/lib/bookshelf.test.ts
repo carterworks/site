@@ -7,6 +7,9 @@ import {
   formatReadingDate,
   latestBook,
   type Shelf,
+  WAVE_STAGES,
+  waveStage,
+  waveThresholds,
 } from "./bookshelf";
 
 type Book = {
@@ -188,4 +191,49 @@ test("coverLook keeps a palette whose ink is the lighter colour the right way ro
 
 test("coverLook draws no gap when the backdrop has none", () => {
   expect(coverLook(reading({ "data-gap": "0" }))["data-gap"]).toBe("0");
+});
+
+const sweep = (threshold: number) =>
+  Array.from({ length: 101 }, (_, at) => waveStage(at / 100, threshold));
+
+test("waveStage starts every cell on the panel and ends it on the cover", () => {
+  for (const threshold of [0, 0.3, 0.7, 1]) {
+    expect(waveStage(0, threshold)).toBe(0);
+    expect(waveStage(1, threshold)).toBe(WAVE_STAGES);
+  }
+});
+
+test("waveStage takes each cell through every stage in order as the wave passes", () => {
+  for (const threshold of [0, 0.5, 1]) {
+    const stages = sweep(threshold);
+    expect(stages).toEqual(stages.toSorted((a, b) => a - b));
+    expect(new Set(stages)).toEqual(new Set([0, 1, 2, 3, 4]));
+  }
+});
+
+test("waveStage reaches a cell with a lower threshold first", () => {
+  const early = sweep(0.2);
+  const late = sweep(0.8);
+  expect(early.every((stage, at) => stage >= late[at])).toBe(true);
+  expect(early.some((stage, at) => stage > late[at])).toBe(true);
+});
+
+test("waveThresholds spans 0 to 1 over the panel, the same every time", () => {
+  const field = waveThresholds(31);
+  expect(field).toHaveLength(31 * 31);
+  expect(Math.min(...field)).toBe(0);
+  expect(Math.max(...field)).toBe(1);
+  expect(waveThresholds(31)).toEqual(field);
+});
+
+// Neighbours in a uniform random field differ by a third on average.
+test("waveThresholds falls in patches, with neighbouring cells close", () => {
+  const field = waveThresholds(31);
+  let step = 0;
+  for (let y = 0; y < 31; y += 1) {
+    for (let x = 1; x < 31; x += 1) {
+      step += Math.abs(field[y * 31 + x] - field[y * 31 + x - 1]);
+    }
+  }
+  expect(step / (31 * 30)).toBeLessThan(0.2);
 });

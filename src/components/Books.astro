@@ -56,6 +56,7 @@ const covers = await Promise.all(
                   aria-hidden="true"
                   hidden
                 />
+                <canvas class="wave" aria-hidden="true" hidden />
               </book-cover>
             ) : (
               <span class="tile">
@@ -74,11 +75,17 @@ const covers = await Promise.all(
 </ol>
 
 <script>
-  import { coverLook, MIRRORED } from "../lib/bookshelf";
+  import {
+    coverLook,
+    MIRRORED,
+    waveStage,
+    waveThresholds,
+  } from "../lib/bookshelf";
 
   type Look = ReturnType<typeof coverLook>;
 
   const reduced = matchMedia("(prefers-reduced-motion: reduce)");
+  const WAVE_MS = 220;
   const shown = new Set<BookCover>();
 
   // The backdrop persists across navigations, so its canvas is watched once.
@@ -129,10 +136,8 @@ const covers = await Promise.all(
     (entries) => {
       for (const { isIntersecting, target } of entries) {
         if (!(target instanceof BookCover)) continue;
-        target.toggleAttribute(
-          "data-revealed",
-          isIntersecting && hoverless.matches,
-        );
+        if (isIntersecting && hoverless.matches) target.reveal();
+        else target.conceal();
       }
     },
     { rootMargin: "-35% 0px" },
@@ -142,20 +147,33 @@ const covers = await Promise.all(
    * A cover drawn on a small pixel panel in the backdrop's display and shape.
    * It dissolves in as it comes into view and into a new look when the
    * backdrop changes, as the backdrop does between toys. Pointing at or
-   * focusing its link fades the panel out to the cover underneath.
+   * focusing its link sharpens it to the cover underneath in a wave that
+   * falls in patches, as the backdrop's dissolve does.
    */
   class BookCover extends HTMLElement {
     #canvas = this.querySelector("emulated-canvas");
+    #wave = this.querySelector<HTMLCanvasElement>("canvas.wave");
     #cover = this.querySelector<HTMLImageElement>("img.cover");
+    #link = this.closest("a");
     #columns = Number(this.#canvas?.dataset.width);
     #size = 0;
+    #stride = 0;
+    #gap = 0;
     #lit = false;
+    #revealed = false;
+    #progress = 0;
+    #frame = 0;
+    #layers: Layers | undefined;
 
     connectedCallback() {
-      if (this.#canvas === null) return;
+      if (this.#canvas === null || this.#link === null) return;
       void customElements.whenDefined("emulated-canvas").then(() => {
         if (this.isConnected) onScreen.observe(this);
       });
+      this.#link.addEventListener("pointerenter", this.reveal);
+      this.#link.addEventListener("focusin", this.reveal);
+      this.#link.addEventListener("pointerleave", this.conceal);
+      this.#link.addEventListener("focusout", this.conceal);
     }
 
     disconnectedCallback() {
@@ -163,7 +181,19 @@ const covers = await Promise.all(
       onScreen.unobserve(this);
       sized.unobserve(this);
       centred.unobserve(this);
+      cancelAnimationFrame(this.#frame);
+      this.#link?.removeEventListener("pointerenter", this.reveal);
+      this.#link?.removeEventListener("focusin", this.reveal);
+      this.#link?.removeEventListener("pointerleave", this.conceal);
+      this.#link?.removeEventListener("focusout", this.conceal);
     }
+
+    reveal = () => this.#sweep(true);
+
+    conceal = () => {
+      if (this.#link?.matches(":hover, :focus-visible")) return;
+      this.#sweep(false);
+    };
 
     fit(size: number) {
       const first = this.#size === 0;
@@ -187,6 +217,7 @@ const covers = await Promise.all(
     }
 
     restyle() {
+      this.#layers = undefined;
       this.#dissolve(() => {
         this.#style();
         this.#draw();
@@ -227,6 +258,9 @@ const covers = await Promise.all(
         Math.round((this.#size + gap) / this.#columns),
       );
       canvas.style.setProperty("--emulated-canvas-scale", `${stride - gap}px`);
+      this.#stride = stride;
+      this.#gap = gap;
+      this.#layers = undefined;
       const columns = Math.floor((this.#size + gap) / stride);
       canvas.dataset.width = `${columns}`;
       canvas.dataset.height = `${columns}`;
@@ -236,6 +270,195 @@ const covers = await Promise.all(
       this.#canvas = fresh;
       fresh.present();
       return true;
+    }
+
+    /** Runs the wave towards the cover, or back to the panel, from wherever it is. */
+    #sweep(revealed: boolean) {
+      if (this.#revealed === revealed) return;
+      this.#revealed = revealed;
+      if (!this.#lit) return;
+      cancelAnimationFrame(this.#frame);
+      const goal = revealed ? 1 : 0;
+      if (reduced.matches) {
+        this.#progress = goal;
+        this.#paint();
+        return;
+      }
+      let last: number | undefined;
+      const step = (now: number) => {
+        const advance = Math.max(0, now - (last ?? now)) / WAVE_MS;
+        last = now;
+        this.#progress = revealed
+          ? Math.min(1, this.#progress + advance)
+          : Math.max(0, this.#progress - advance);
+        this.#paint();
+        if (this.#progress !== goal) this.#frame = requestAnimationFrame(step);
+      };
+      this.#frame = requestAnimationFrame(step);
+    }
+
+    /**
+     * Each cell of the panel at its stage in the wave: the panel itself
+     * underneath, then each later stage over it wherever the wave has brought
+     * it that far.
+     */
+    #paint() {
+      const wave = this.#wave;
+      if (wave === null) return;
+      const progress = this.#progress;
+      this.toggleAttribute("data-cover", progress >= 1);
+      const layers =
+        progress > 0 && progress < 1 ? (this.#layers ??= this.#build()) : undefined;
+      wave.hidden = layers === undefined;
+      if (layers === undefined) return;
+      const { frames, field, mask, layer, at, span } = layers;
+      const cells = mask.width;
+      const stages = Uint8Array.from(field, (threshold) =>
+        waveStage(progress, threshold),
+      );
+      const furthest = Math.max(...stages);
+      const context = wave.getContext("2d")!;
+      const masking = mask.getContext("2d")!;
+      const layering = layer.getContext("2d")!;
+      const cut = masking.createImageData(cells, cells);
+      context.clearRect(0, 0, wave.width, wave.height);
+      layering.imageSmoothingEnabled = false;
+      for (let stage = 1; stage <= furthest; stage += 1) {
+        for (let cell = 0; cell < stages.length; cell += 1) {
+          cut.data[cell * 4 + 3] = stages[cell] >= stage ? 255 : 0;
+        }
+        masking.putImageData(cut, 0, 0);
+        layering.globalCompositeOperation = "copy";
+        layering.drawImage(frames[stage - 1], 0, 0);
+        layering.globalCompositeOperation = "destination-in";
+        layering.drawImage(mask, at, at, span, span);
+        context.drawImage(layer, 0, 0);
+      }
+    }
+
+    /** The wave's stages after the panel, drawn once for the tile's size and look. */
+    #build(): Layers | undefined {
+      const canvas = this.#canvas;
+      const cover = this.#cover;
+      const wave = this.#wave;
+      const backdrop = backdropLook();
+      if (!canvas || !cover || !wave || !backdrop) return undefined;
+      const ratio = devicePixelRatio;
+      const pixels = Math.round(this.#size * ratio);
+      const cells = canvas.width;
+      const gap = this.#gap;
+      const stride = this.#stride;
+      const offset = (this.#size - (cells * stride - gap)) / 2;
+      wave.width = pixels;
+      wave.height = pixels;
+      const surface = (size: number) => {
+        const made = document.createElement("canvas");
+        made.width = size;
+        made.height = size;
+        return made;
+      };
+      const sample = (count: number) => {
+        const made = surface(count);
+        const context = made.getContext("2d")!;
+        const glow = (1.3 * count) / Math.min(cover.naturalWidth, cover.naturalHeight);
+        context.filter = `blur(${(20.8 * count) / this.#size}px) saturate(1.3)`;
+        context.drawImage(
+          cover,
+          (count - cover.naturalWidth * glow) / 2,
+          (count - cover.naturalHeight * glow) / 2,
+          cover.naturalWidth * glow,
+          cover.naturalHeight * glow,
+        );
+        context.filter = "none";
+        context.imageSmoothingQuality = "high";
+        const height = Math.round(count * 0.78);
+        const width = Math.round((height * cover.naturalWidth) / cover.naturalHeight);
+        context.drawImage(
+          cover,
+          Math.floor((count - width) / 2),
+          Math.floor((count - height) / 2),
+          width,
+          height,
+        );
+        return made;
+      };
+      const panelled = () => {
+        const made = surface(pixels);
+        const context = made.getContext("2d")!;
+        const colours = sample(cells)
+          .getContext("2d")!
+          .getImageData(0, 0, cells, cells).data;
+        const edge = (at: number) => Math.round((offset + at) * ratio);
+        context.fillStyle = backdrop.gapColor;
+        context.fillRect(0, 0, pixels, pixels);
+        for (let row = 0; row < cells; row += 1) {
+          for (let column = 0; column < cells; column += 1) {
+            const at = (row * cells + column) * 4;
+            context.fillStyle = `rgb(${colours[at]} ${colours[at + 1]} ${colours[at + 2]})`;
+            const left = edge(column * stride);
+            const top = edge(row * stride);
+            context.fillRect(
+              left,
+              top,
+              edge(column * stride + stride - gap) - left,
+              edge(row * stride + stride - gap) - top,
+            );
+          }
+        }
+        return made;
+      };
+      const finer = (count: number) => {
+        const made = surface(pixels);
+        const context = made.getContext("2d")!;
+        context.imageSmoothingEnabled = false;
+        context.drawImage(sample(count), 0, 0, pixels, pixels);
+        return made;
+      };
+      return {
+        frames: [panelled(), finer(cells * 2), finer(cells * 4), this.#tile(pixels, ratio)],
+        field: waveThresholds(cells),
+        mask: surface(cells),
+        layer: surface(pixels),
+        at: (offset - gap / 2) * ratio,
+        span: cells * stride * ratio,
+      };
+    }
+
+    /** The tile as the page draws it, glow and cover, for the wave's last stage. */
+    #tile(pixels: number, ratio: number) {
+      const cover = this.#cover!;
+      const made = document.createElement("canvas");
+      made.width = pixels;
+      made.height = pixels;
+      const context = made.getContext("2d")!;
+      const { naturalWidth: wide, naturalHeight: high } = cover;
+      const rem = Number.parseFloat(getComputedStyle(document.documentElement).fontSize);
+      context.fillStyle = getComputedStyle(this).backgroundColor;
+      context.fillRect(0, 0, pixels, pixels);
+      // The glow's blur is scaled along with it, as CSS filters before transforms.
+      const glow = 1.3 * Math.max(pixels / wide, pixels / high);
+      context.filter = `blur(${16 * 1.3 * ratio}px) saturate(1.3)`;
+      context.drawImage(
+        cover,
+        (pixels - wide * glow) / 2,
+        (pixels - high * glow) / 2,
+        wide * glow,
+        high * glow,
+      );
+      context.filter = "none";
+      const most = pixels * 0.78;
+      const scale = Math.min(Math.min((most * wide) / high, most) / wide, most / high);
+      context.shadowColor = "rgb(0 0 0 / 0.35)";
+      context.shadowOffsetY = 0.25 * rem * ratio;
+      context.shadowBlur = rem * ratio;
+      context.drawImage(
+        cover,
+        (pixels - wide * scale) / 2,
+        (pixels - high * scale) / 2,
+        wide * scale,
+        high * scale,
+      );
+      return made;
     }
 
     #dissolve(change: () => void) {
@@ -302,6 +525,18 @@ const covers = await Promise.all(
     }
   }
 
+  type Layers = {
+    /** The stages after the panel, each as the whole tile at device resolution. */
+    frames: HTMLCanvasElement[];
+    field: Float32Array;
+    /** One pixel a panel cell, marking the cells at or past a stage. */
+    mask: HTMLCanvasElement;
+    layer: HTMLCanvasElement;
+    /** Where the panel's cells start, gaps included, and their extent, in device pixels. */
+    at: number;
+    span: number;
+  };
+
   customElements.define("book-cover", BookCover);
 </script>
 
@@ -367,19 +602,20 @@ const covers = await Promise.all(
     /* The cells fit the tile to within one, and the rest is more gap. */
     outline: 1rem solid var(--emulated-canvas-gap-color);
 
-    a:is(:hover, :focus-visible) &,
-    [data-revealed] > & {
-      opacity: 0;
-    }
-
-    @media (prefers-reduced-motion: no-preference) {
-      transition: opacity 0.2s ease-out;
+    [data-cover] > & {
+      visibility: hidden;
     }
 
     /* The canvas's own :host display outranks the browser's [hidden] rule. */
     &[hidden] {
       display: none;
     }
+  }
+
+  .wave {
+    position: relative;
+    inline-size: 100%;
+    block-size: 100%;
   }
 
   .no-cover {
