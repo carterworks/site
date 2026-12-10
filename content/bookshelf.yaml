@@ -1,3 +1,11 @@
+- id: extra-focus-the-quick-start-guide-to-adult-adhd
+  title: "Extra Focus: The Quick Start Guide to Adult ADHD"
+  authors: ["Jesse J. Anderson"]
+  shelf: reading
+  started: "2026-12-09"
+  pages: 176
+  isbn: "9798988644217"
+  fable: "https://fable.co/book/extra-focus-the-quick-start-guide-to-adult-adhd-by-jesse-j-anderson-9798988644217"
 - id: elsecaller-king-lopen-the-first-of-alethkar
   title: "Elsecaller/King Lopen the First of Alethkar"
   authors: ["Dan Wells", "Isaac Stewart", "Brandon Sanderson"]
@@ -64,8 +72,7 @@
   isbn: "9781668239261"
   fable: "https://fable.co/book/scion-by-james-islington-9781668239261"
 - id: he-who-fights-with-monsters-12-a-litrpg-adventure
-  title: "He Who Fights with Monsters 12: A LitRPG Adventure"
-  subtitle: "He Who Fights with Monsters 12: A LitRPG Adventure"
+  title: "He Who Fights with Monsters 12"
   authors: ["Shirtaloon", "Travis Deverell"]
   series: "He Who Fights with Monsters"
   shelf: finished
@@ -74,24 +81,26 @@
   pages: 735
   isbn: "B0DXTWNP6M"
   fable: "https://fable.co/book/he-who-fights-with-monsters-12-a-litrpg-adventure-by-shirtaloon-B0DXTWNP6M"
-- id: he-who-fights-with-monsters-10-he-who-fights-with-monsters-10
-  title: "He Who Fights with Monsters 10 (He Who Fights with Monsters, #10)"
-  authors: ["Shirtaloon"]
-  series: "He Who Fights with Monsters"
-  shelf: finished
-  pages: 758
-  isbn: "kXGhylgJok"
-  fable: "https://fable.co/book/he-who-fights-with-monsters-10-he-who-fights-with-monsters-10-by-shirtaloon-kXGhylgJok"
 - id: he-who-fights-with-monsters-11-he-who-fights-with-monsters-11
-  title: "He Who Fights with Monsters 11 (He Who Fights with Monsters #11)"
+  title: "He Who Fights with Monsters 11"
   authors: ["Shirtaloon"]
   series: "He Who Fights with Monsters"
   shelf: finished
+  finished: "2026-08-26"
   pages: 984
   isbn: "rKjyH0uQW3"
   fable: "https://fable.co/book/he-who-fights-with-monsters-11-he-who-fights-with-monsters-11-by-shirtaloon-rKjyH0uQW3"
+- id: he-who-fights-with-monsters-10-he-who-fights-with-monsters-10
+  title: "He Who Fights with Monsters 10"
+  authors: ["Shirtaloon"]
+  series: "He Who Fights with Monsters"
+  shelf: finished
+  finished: "2026-08-26"
+  pages: 758
+  isbn: "kXGhylgJok"
+  fable: "https://fable.co/book/he-who-fights-with-monsters-10-he-who-fights-with-monsters-10-by-shirtaloon-kXGhylgJok"
 - id: he-who-fights-with-monsters-9-he-who-fights-with-monsters-9
-  title: "He Who Fights with Monsters 9 (He Who Fights with Monsters #9)"
+  title: "He Who Fights with Monsters 9"
   authors: ["Shirtaloon"]
   series: "He Who Fights with Monsters"
   shelf: finished
@@ -101,7 +110,7 @@
   isbn: "jpexn1q6Eq"
   fable: "https://fable.co/book/he-who-fights-with-monsters-9-he-who-fights-with-monsters-9-by-shirtaloon-jpexn1q6Eq"
 - id: he-who-fights-with-monsters-8-he-who-fights-with-monsters-8
-  title: "He Who Fights With Monsters 8 (He Who Fights with Monsters, #8)"
+  title: "He Who Fights with Monsters 8"
   authors: ["Shirtaloon"]
   series: "He Who Fights with Monsters"
   shelf: finished
@@ -111,15 +120,16 @@
   isbn: "3AI6bAK3h3"
   fable: "https://fable.co/book/he-who-fights-with-monsters-8-he-who-fights-with-monsters-8-by-shirtaloon-3AI6bAK3h3"
 - id: he-who-fights-with-monsters-7-he-who-fights-with-monsters-7
-  title: "He Who Fights With Monsters 7 (He Who Fights with Monsters, #7)"
+  title: "He Who Fights with Monsters 7"
   authors: ["Shirtaloon"]
   series: "He Who Fights with Monsters"
   shelf: finished
+  finished: "2026-08-05"
   pages: 622
   isbn: "7bCvwuHiqN"
   fable: "https://fable.co/book/he-who-fights-with-monsters-7-he-who-fights-with-monsters-7-by-shirtaloon-7bCvwuHiqN"
 - id: he-who-fights-with-monsters-6-he-who-fights-with-monsters-6
-  title: "He Who Fights with Monsters 6 (He Who Fights with Monsters, #6)"
+  title: "He Who Fights with Monsters 6"
   authors: ["Shirtaloon"]
   series: "He Who Fights with Monsters"
   shelf: finished
@@ -129,16 +139,16 @@
   isbn: "rWZtnHIMKR"
   fable: "https://fable.co/book/he-who-fights-with-monsters-6-he-who-fights-with-monsters-6-by-shirtaloon-rWZtnHIMKR"
 - id: he-who-fights-with-monsters-5-he-who-fights-with-monsters-5
-  title: "He Who Fights with Monsters 5 (He Who Fights with Monsters, #5)"
+  title: "He Who Fights with Monsters 5"
   authors: ["Shirtaloon"]
   series: "He Who Fights with Monsters"
   shelf: finished
-  finished: "2026-07"
+  finished: "2026-07-29"
   pages: 759
   isbn: "5jGA8mLhxi"
   fable: "https://fable.co/book/he-who-fights-with-monsters-5-he-who-fights-with-monsters-5-by-shirtaloon-5jGA8mLhxi"
 - id: he-who-fights-with-monsters-4-he-who-fights-with-monsters-4
-  title: "He Who Fights with Monsters 4 (He Who Fights with Monsters, #4)"
+  title: "He Who Fights with Monsters 4"
   authors: ["Shirtaloon"]
   series: "He Who Fights with Monsters"
   shelf: finished
@@ -148,7 +158,7 @@
   isbn: "2eVZkQwnh2"
   fable: "https://fable.co/book/he-who-fights-with-monsters-4-he-who-fights-with-monsters-4-by-shirtaloon-2eVZkQwnh2"
 - id: he-who-fights-with-monsters-3-he-who-fights-with-monsters-3
-  title: "He Who Fights with Monsters 3 (He Who Fights with Monsters, #3)"
+  title: "He Who Fights with Monsters 3"
   authors: ["Shirtaloon"]
   series: "He Who Fights with Monsters"
   shelf: finished
@@ -158,7 +168,7 @@
   isbn: "4L55PqWHUJ"
   fable: "https://fable.co/book/he-who-fights-with-monsters-3-he-who-fights-with-monsters-3-by-shirtaloon-4L55PqWHUJ"
 - id: he-who-fights-with-monsters-2-he-who-fights-with-monsters-2
-  title: "He Who Fights with Monsters 2 (He Who Fights with Monsters, #2)"
+  title: "He Who Fights with Monsters 2"
   authors: ["Shirtaloon"]
   series: "He Who Fights with Monsters"
   shelf: finished
@@ -168,7 +178,7 @@
   isbn: "XgCdSRcENB"
   fable: "https://fable.co/book/he-who-fights-with-monsters-2-he-who-fights-with-monsters-2-by-shirtaloon-XgCdSRcENB"
 - id: he-who-fights-with-monsters-he-who-fights-with-monsters-1
-  title: "He Who Fights with Monsters (He Who Fights with Monsters, #1)"
+  title: "He Who Fights with Monsters"
   authors: ["Shirtaloon"]
   series: "He Who Fights with Monsters"
   shelf: finished
@@ -342,7 +352,6 @@
   fable: "https://fable.co/book/blood-rites-the-dresden-files-6-by-jim-butcher-0451459873"
 - id: death-masks-dresden-files
   title: "Death Masks (Dresden Files)"
-  subtitle: "Death Masks (Dresden Files)"
   authors: ["Jim Butcher"]
   shelf: finished
   finished: "2024-08-01"
@@ -441,7 +450,6 @@
   fable: "https://fable.co/book/jade-legacy-by-fonda-lee-9780356510590"
 - id: jade-war-the-green-bone-saga-2
   title: "Jade War (The Green Bone Saga, 2)"
-  subtitle: "Jade War (The Green Bone Saga, 2)"
   authors: ["Fonda Lee"]
   shelf: finished
   finished: "2024-10-01"
@@ -570,7 +578,6 @@
   fable: "https://fable.co/book/spinning-silver-by-naomi-novik-B0FSK8JNTG"
 - id: lost-boy-the-true-story-of-captain-hook
   title: "Lost Boy: The True Story of Captain Hook"
-  subtitle: "Lost Boy: The True Story of Captain Hook"
   authors: ["Christina Henry"]
   shelf: finished
   finished: "2025-03-22"
@@ -678,7 +685,6 @@
   fable: "https://fable.co/book/isles-of-the-emberdark-by-brandon-sanderson-9781938570506"
 - id: heir
   title: "Heir"
-  subtitle: "Heir"
   authors: ["Sabaa Tahir"]
   shelf: finished
   pages: 512
@@ -843,7 +849,6 @@
   fable: "https://fable.co/book/scythe-by-neal-shusterman-B0DLSY3DQL"
 - id: nona-the-ninth-the-locked-tomb-series
   title: "Nona the Ninth (The Locked Tomb Series)"
-  subtitle: "Nona the Ninth (The Locked Tomb Series)"
   authors: ["Tamsyn Muir"]
   shelf: finished
   pages: 496
@@ -1166,7 +1171,6 @@
   fable: "https://fable.co/book/for-we-are-many-bobiverse-2-by-dennis-e-taylor-ydGIFMtuwX"
 - id: the-power-broker-robert-moses-and-the-fall-of-new-york
   title: "The Power Broker: Robert Moses and the Fall of New York"
-  subtitle: "The Power Broker: Robert Moses and the Fall of New York"
   authors: ["Robert A. Caro"]
   shelf: did-not-finish
   pages: 1246
