@@ -1,6 +1,13 @@
 // @vitest-environment node
 import { expect, test } from "vitest";
-import { coverFile, entryFor, shelve, slug, today } from "./book.mjs";
+import {
+  coverFile,
+  entryFor,
+  shelve,
+  slug,
+  tidyTitle,
+  today,
+} from "./book.mjs";
 
 const windAndTruth = {
   title: "Wind and Truth",
@@ -44,6 +51,19 @@ test("entryFor leaves out a subtitle that only repeats the title", () => {
   expect(entry).not.toContain("subtitle");
 });
 
+test("tidyTitle drops Fable's series tag and curls apostrophes", () => {
+  expect(tidyTitle("Ghost Story (The Dresden Files, #13)")).toBe("Ghost Story");
+  expect(tidyTitle("This Inevitable Ruin (Dungeon Crawler Carl #7)")).toBe(
+    "This Inevitable Ruin",
+  );
+  expect(tidyTitle("We Are Legion (We Are Bob) (Bobiverse, #1)")).toBe(
+    "We Are Legion (We Are Bob)",
+  );
+  expect(tidyTitle("Carl's Doomsday Scenario")).toBe(
+    "Carl’s Doomsday Scenario",
+  );
+});
+
 test("entryFor records when a book was started or put down", () => {
   const reading = entryFor(windAndTruth, "w", {
     shelf: "reading",
@@ -66,6 +86,15 @@ test("shelve adds a new book at the top of the file", () => {
   expect(id).toBe("wind-and-truth");
   expect(yaml.startsWith("- id: wind-and-truth\n")).toBe(true);
   expect(yaml.endsWith(shelf)).toBe(true);
+});
+
+test("shelve leaves Fable's series tag out of a new book's id", () => {
+  const { id } = shelve(
+    shelf,
+    { ...windAndTruth, title: "Wind and Truth (The Stormlight Archive, #5)" },
+    { shelf: "finished", date: "2026" },
+  );
+  expect(id).toBe("wind-and-truth");
 });
 
 test("shelve gives a book whose title is taken an id with its author", () => {

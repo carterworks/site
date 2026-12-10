@@ -52,6 +52,14 @@ export function today(now = new Date()) {
 const quote = (/** @type {string} */ text) => JSON.stringify(text);
 
 /**
+ * The title as the bookshelf writes it: without Fable's "(Series, #2)" tag,
+ * which the series field holds, and with typographic apostrophes.
+ * @param {string} title
+ */
+export const tidyTitle = (title) =>
+  title.replace(/\s*\([^()]*#[\d.]+\)$/, "").replaceAll("'", "’");
+
+/**
  * The book's entry, in the file's field order.
  * @param {FableBook} book
  * @param {string} id
@@ -60,7 +68,7 @@ const quote = (/** @type {string} */ text) => JSON.stringify(text);
 export function entryFor(book, id, { shelf, date }) {
   return [
     `- id: ${id}`,
-    `  title: ${quote(book.title)}`,
+    `  title: ${quote(tidyTitle(book.title))}`,
     book.subtitle !== book.title &&
       book.subtitle &&
       `  subtitle: ${quote(book.subtitle)}`,
@@ -122,7 +130,7 @@ export function shelve(yaml, book, placement) {
   }
   const taken = (/** @type {string} */ id) =>
     entries.some((entry) => entry.startsWith(`- id: ${id}\n`));
-  let id = slug(book.title);
+  let id = slug(tidyTitle(book.title));
   if (taken(id)) id = `${id}-${slug(book.authors[0]?.name ?? "")}`;
   const entry = entryFor(book, id, placement);
   return { yaml: entry + yaml, entry, id, was: undefined, added: true };
