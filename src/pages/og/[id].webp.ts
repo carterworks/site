@@ -1,4 +1,5 @@
 import { readFile } from "node:fs/promises";
+import { getCollection } from "astro:content";
 import sharp from "sharp";
 import { render, type Node } from "takumi-js";
 import {
@@ -6,6 +7,7 @@ import {
   displaysFor,
 } from "../../components/pixel-backdrop/backdrop-displays";
 import { getPostTitle, getPublishedPosts } from "../../lib/blog";
+import { latestBook } from "../../lib/bookshelf";
 import { formatDateLong } from "../../lib/date";
 import {
   cardLandscape,
@@ -23,6 +25,8 @@ import { pages } from "../../lib/pages";
 type Scene = "horizon" | "peaks" | "display";
 
 type Card = {
+  /** A book cover's URL, stood at the right of the card. */
+  cover?: string;
   id: string;
   label: string;
   line?: string;
@@ -31,6 +35,7 @@ type Card = {
 };
 
 const SIZE = 48;
+const COVER_HEIGHT = 380;
 const [SITE] = displaysFor("light");
 const PAGE = SITE.page.bg;
 const TEXT = SITE.page.text;
@@ -61,9 +66,12 @@ const pathLabel = (path: string) => (path === "/" ? "" : path.slice(0, -1));
 
 export async function getStaticPaths() {
   const posts = await getPublishedPosts();
+  const books = (await getCollection("books")).map(({ data }) => data);
+  const finished = books.filter(({ shelf }) => shelf === "finished").length;
   const pageCards: Record<string, Partial<Card>> = {
     index: { title: undefined, scene: "peaks" },
     blog: { line: `${posts.length} posts` },
+    bookshelf: { line: `${finished} books`, cover: latestBook(books)?.cover },
     play: { scene: "display" },
   };
   const cards: Card[] = [
@@ -153,6 +161,27 @@ async function backdrop(card: Card) {
   return paint(litText(mask, seed, DISPLAY_COLUMNS), POCKET_LOOK);
 }
 
+async function cover(url: string): Promise<Node> {
+  const response = await fetch(url);
+  if (!response.ok) throw new Error(`${response.status} fetching ${url}`);
+  const { data, info } = await sharp(await response.arrayBuffer())
+    .resize({ height: COVER_HEIGHT })
+    .png()
+    .toBuffer({ resolveWithObject: true });
+  return {
+    type: "image",
+    src: data,
+    style: {
+      boxShadow: "0 12px 40px rgba(0, 0, 0, 0.35)",
+      height: info.height,
+      position: "absolute",
+      right: 64,
+      top: 170,
+      width: info.width,
+    },
+  };
+}
+
 async function cardNode(card: Card): Promise<Node> {
   const display = card.scene === "display";
   return {
@@ -181,6 +210,7 @@ async function cardNode(card: Card): Promise<Node> {
         },
       },
       header(card, display ? POCKET.base : undefined),
+      ...(card.cover ? [await cover(card.cover)] : []),
       ...(display
         ? []
         : [
