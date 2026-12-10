@@ -60,6 +60,23 @@ export function bookshelfSections<T extends Shelved>(
   ].filter((section) => section.books.length + section.didNotFinish.length > 0);
 }
 
+/** The book being read, or else the one finished last. */
+export function latestBook<T extends Shelved>(books: readonly T[]) {
+  return (
+    books.find((book) => book.shelf === "reading") ??
+    books
+      .filter((book) => book.shelf === "finished" && book.finished)
+      .toSorted((a, b) => b.finished!.localeCompare(a.finished!))[0]
+  );
+}
+
+export function finishedIn(books: readonly Shelved[], year: number) {
+  return books.filter(
+    (book) =>
+      book.shelf === "finished" && book.finished?.slice(0, 4) === `${year}`,
+  ).length;
+}
+
 /** Formats a YYYY, YYYY-MM or YYYY-MM-DD date at the precision it was recorded. */
 export function formatReadingDate(date: string): string {
   const [year, month, day] = date.split("-").map(Number);

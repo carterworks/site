@@ -3,7 +3,9 @@ import {
   bookshelfSections,
   coverLook,
   formatAuthors,
+  finishedIn,
   formatReadingDate,
+  latestBook,
   revealedLook,
   type Shelf,
 } from "./bookshelf";
@@ -83,6 +85,37 @@ test("bookshelfSections leaves out empty sections", () => {
   expect(
     bookshelfSections([{ shelf: "did-not-finish" }]).map(({ id }) => id),
   ).toEqual(["undated"]);
+});
+
+test("latestBook is the book being read", () => {
+  expect(
+    latestBook([
+      { id: "done", shelf: "finished", finished: "2026-11-04" },
+      { id: "now", shelf: "reading", started: "2026-11-10" },
+    ])?.id,
+  ).toBe("now");
+});
+
+test("latestBook is otherwise the book finished last, never one put down", () => {
+  expect(
+    latestBook([
+      { id: "older", shelf: "finished", finished: "2026-03" },
+      { id: "dropped", shelf: "did-not-finish", stopped: "2026-12-01" },
+      { id: "newer", shelf: "finished", finished: "2026-11-04" },
+      { id: "undated", shelf: "finished" },
+    ])?.id,
+  ).toBe("newer");
+});
+
+test("finishedIn counts the books finished in a year", () => {
+  const books: Book[] = [
+    { id: "a", shelf: "finished", finished: "2026-11-04" },
+    { id: "b", shelf: "finished", finished: "2026" },
+    { id: "c", shelf: "finished", finished: "2025-12-31" },
+    { id: "d", shelf: "did-not-finish", stopped: "2026-02" },
+    { id: "e", shelf: "reading", started: "2026-12" },
+  ];
+  expect(finishedIn(books, 2026)).toBe(2);
 });
 
 test("formatAuthors joins names as an English list", () => {
