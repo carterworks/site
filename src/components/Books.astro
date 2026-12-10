@@ -119,6 +119,19 @@ const covers = await Promise.all(
     { rootMargin: "25% 0px" },
   );
 
+  // Without hover, a cover shows itself as it passes the middle of the screen.
+  const hoverless = matchMedia("(hover: none)");
+  const centred = new IntersectionObserver(
+    (entries) => {
+      for (const { isIntersecting, target } of entries) {
+        if (!(target instanceof BookCover)) continue;
+        if (isIntersecting && hoverless.matches) target.reveal();
+        else target.conceal();
+      }
+    },
+    { rootMargin: "-35% 0px" },
+  );
+
   /**
    * A cover drawn on a small pixel panel in the backdrop's display and shape.
    * It dissolves in as it comes into view and into a new look when the
@@ -137,19 +150,20 @@ const covers = await Promise.all(
       void customElements.whenDefined("emulated-canvas").then(() => {
         if (this.isConnected) onScreen.observe(this);
       });
-      this.#link.addEventListener("pointerenter", this.#reveal);
-      this.#link.addEventListener("focusin", this.#reveal);
-      this.#link.addEventListener("pointerleave", this.#conceal);
-      this.#link.addEventListener("focusout", this.#conceal);
+      this.#link.addEventListener("pointerenter", this.reveal);
+      this.#link.addEventListener("focusin", this.reveal);
+      this.#link.addEventListener("pointerleave", this.conceal);
+      this.#link.addEventListener("focusout", this.conceal);
     }
 
     disconnectedCallback() {
       shown.delete(this);
       onScreen.unobserve(this);
-      this.#link?.removeEventListener("pointerenter", this.#reveal);
-      this.#link?.removeEventListener("focusin", this.#reveal);
-      this.#link?.removeEventListener("pointerleave", this.#conceal);
-      this.#link?.removeEventListener("focusout", this.#conceal);
+      centred.unobserve(this);
+      this.#link?.removeEventListener("pointerenter", this.reveal);
+      this.#link?.removeEventListener("focusin", this.reveal);
+      this.#link?.removeEventListener("pointerleave", this.conceal);
+      this.#link?.removeEventListener("focusout", this.conceal);
     }
 
     /** Panels are costly to set up, so only those coming into view are. */
@@ -163,6 +177,7 @@ const covers = await Promise.all(
       if (!this.isConnected) return;
       this.#lit = true;
       this.#dissolve(() => this.#draw());
+      centred.observe(this);
     }
 
     restyle() {
@@ -172,13 +187,13 @@ const covers = await Promise.all(
       });
     }
 
-    #reveal = () => {
+    reveal = () => {
       if (this.#revealed) return;
       this.#revealed = true;
       this.restyle();
     };
 
-    #conceal = () => {
+    conceal = () => {
       const link = this.#link;
       if (!this.#revealed || link?.matches(":hover, :focus-visible")) return;
       this.#revealed = false;
