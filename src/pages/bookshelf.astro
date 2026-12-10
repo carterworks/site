@@ -1,0 +1,40 @@
+---
+import { getCollection } from "astro:content";
+import BaseLayout from "../layouts/BaseLayout.astro";
+import Books from "../components/Books.astro";
+import { bookshelfSections } from "../lib/bookshelf";
+
+const books = (await getCollection("books")).map(({ data, id }) => ({
+  ...data,
+  id,
+}));
+const sections = bookshelfSections(books);
+const finishedCount = books.filter((book) => book.shelf === "finished").length;
+---
+
+<BaseLayout>
+  <article class="stack">
+    <header class="stack">
+      <h1>Bookshelf</h1>
+      <p>
+        Carter has finished {finishedCount} books that he’s kept track of. Here
+        they are by the year he finished them, along with what he’s reading now
+        and the ones he put down.
+      </p>
+    </header>
+    {
+      sections.map((section) => (
+        <section class="stack" aria-labelledby={section.id}>
+          <h2 id={section.id}>{section.heading}</h2>
+          {section.books.length > 0 && <Books books={section.books} />}
+          {section.didNotFinish.length > 0 && (
+            <>
+              <h3>Did not finish</h3>
+              <Books books={section.didNotFinish} />
+            </>
+          )}
+        </section>
+      ))
+    }
+  </article>
+</BaseLayout>

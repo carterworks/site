@@ -30,6 +30,13 @@ export const pages: Record<string, PageMetadata> = {
     ogTitle: "Resume",
     title: "Carter McBride — Resume",
   },
+  "/bookshelf/": {
+    description: "Every book Carter has read, by year.",
+    id: "bookshelf",
+    ogImageAlt: "Bookshelf, with the cover of the book Carter read last",
+    ogTitle: "Bookshelf",
+    title: "Bookshelf | carter.works",
+  },
   "/play/": {
     description: "The pixel backdrop, full-screen.",
     id: "play",

@@ -1,0 +1,360 @@
+---
+import type { ImageMetadata } from "astro";
+import { getImage } from "astro:assets";
+import type { CollectionEntry } from "astro:content";
+import { formatAuthors } from "../lib/bookshelf";
+
+interface Props {
+  books: (CollectionEntry<"books">["data"] & { id: string })[];
+}
+
+const { books } = Astro.props;
+const COLUMNS = 32;
+const COVER_WIDTH = 240;
+const stored = import.meta.glob<ImageMetadata>("../../content/covers/*.avif", {
+  eager: true,
+  import: "default",
+});
+const covers = await Promise.all(
+  books.map(({ id }) => {
+    const cover = stored[`../../content/covers/${id}.avif`];
+    return cover && getImage({ src: cover, width: COVER_WIDTH, format: "avif" });
+  }),
+);
+---
+
+<ol class="books">
+  {
+    books.map((book, at) => {
+      const cover = covers[at];
+      return (
+        <li>
+          <a href={book.fable}>
+            {cover ? (
+              <book-cover class="tile">
+                <img
+                  class="glow"
+                  src={cover.src}
+                  width={cover.attributes.width}
+                  height={cover.attributes.height}
+                  alt=""
+                  loading="lazy"
+                  decoding="async"
+                />
+                <img
+                  class="cover"
+                  src={cover.src}
+                  width={cover.attributes.width}
+                  height={cover.attributes.height}
+                  alt=""
+                  loading="lazy"
+                  decoding="async"
+                />
+                <emulated-canvas
+                  data-width={COLUMNS}
+                  data-height={COLUMNS}
+                  aria-hidden="true"
+                  hidden
+                />
+              </book-cover>
+            ) : (
+              <span class="tile">
+                <span class="no-cover" aria-hidden="true">
+                  {book.title}
+                </span>
+              </span>
+            )}
+            <cite>{book.title}</cite>
+            <span>{formatAuthors(book.authors)}</span>
+          </a>
+        </li>
+      );
+    })
+  }
+</ol>
+
+<script>
+  import { coverLook, MIRRORED, revealedLook } from "../lib/bookshelf";
+
+  type Look = ReturnType<typeof coverLook>;
+
+  const reduced = matchMedia("(prefers-reduced-motion: reduce)");
+  const shown = new Set<BookCover>();
+
+  // The backdrop persists across navigations, so its canvas is watched once.
+  let backdrop: Element | null = null;
+  // Reading the gap colour forces a style recalc, so it is read once a change.
+  let current: { look: Look; gapColor: string } | undefined;
+  const restyle = new MutationObserver(() => {
+    current = undefined;
+    for (const cover of shown) cover.restyle();
+  });
+  function backdropLook() {
+    if (current) return current;
+    backdrop ??= document.querySelector("pixel-backdrop > emulated-canvas");
+    if (backdrop === null) return undefined;
+    const canvas = backdrop;
+    restyle.observe(canvas, {
+      attributeFilter: [...MIRRORED, "data-gap"],
+    });
+    current = {
+      look: coverLook((name) => canvas.getAttribute(name)),
+      gapColor: getComputedStyle(canvas)
+        .getPropertyValue("--emulated-canvas-gap-color")
+        .trim(),
+    };
+    return current;
+  }
+
+  const onScreen = new IntersectionObserver(
+    (entries) => {
+      for (const { isIntersecting, target } of entries) {
+        if (!isIntersecting || !(target instanceof BookCover)) continue;
+        onScreen.unobserve(target);
+        void target.show();
+      }
+    },
+    { rootMargin: "25% 0px" },
+  );
+
+  // Without hover, a cover shows itself as it passes the middle of the screen.
+  const hoverless = matchMedia("(hover: none)");
+  const centred = new IntersectionObserver(
+    (entries) => {
+      for (const { isIntersecting, target } of entries) {
+        if (!(target instanceof BookCover)) continue;
+        if (isIntersecting && hoverless.matches) target.reveal();
+        else target.conceal();
+      }
+    },
+    { rootMargin: "-35% 0px" },
+  );
+
+  /**
+   * A cover drawn on a small pixel panel in the backdrop's display and shape.
+   * It dissolves in as it comes into view and into a new look when the
+   * backdrop changes, as the backdrop does between toys, and pointing at or
+   * focusing its link dissolves the panel away to the cover underneath.
+   */
+  class BookCover extends HTMLElement {
+    #canvas = this.querySelector("emulated-canvas");
+    #cover = this.querySelector<HTMLImageElement>("img.cover");
+    #link = this.closest("a");
+    #revealed = false;
+    #lit = false;
+
+    connectedCallback() {
+      if (this.#canvas === null || this.#link === null) return;
+      void customElements.whenDefined("emulated-canvas").then(() => {
+        if (this.isConnected) onScreen.observe(this);
+      });
+      this.#link.addEventListener("pointerenter", this.reveal);
+      this.#link.addEventListener("focusin", this.reveal);
+      this.#link.addEventListener("pointerleave", this.conceal);
+      this.#link.addEventListener("focusout", this.conceal);
+    }
+
+    disconnectedCallback() {
+      shown.delete(this);
+      onScreen.unobserve(this);
+      centred.unobserve(this);
+      this.#link?.removeEventListener("pointerenter", this.reveal);
+      this.#link?.removeEventListener("focusin", this.reveal);
+      this.#link?.removeEventListener("pointerleave", this.conceal);
+      this.#link?.removeEventListener("focusout", this.conceal);
+    }
+
+    /** Panels are costly to set up, so only those coming into view are. */
+    async show() {
+      const canvas = this.#canvas;
+      if (!this.isConnected || canvas === null || !this.#style()) return;
+      canvas.hidden = false;
+      canvas.present();
+      shown.add(this);
+      await this.#cover?.decode().catch(() => undefined);
+      if (!this.isConnected) return;
+      this.#lit = true;
+      this.#dissolve(() => this.#draw());
+      centred.observe(this);
+    }
+
+    restyle() {
+      this.#dissolve(() => {
+        this.#style();
+        this.#draw();
+      });
+    }
+
+    reveal = () => {
+      if (this.#revealed) return;
+      this.#revealed = true;
+      this.restyle();
+    };
+
+    conceal = () => {
+      const link = this.#link;
+      if (!this.#revealed || link?.matches(":hover, :focus-visible")) return;
+      this.#revealed = false;
+      this.restyle();
+    };
+
+    #style() {
+      const canvas = this.#canvas;
+      const backdrop = backdropLook();
+      if (canvas === null || backdrop === undefined) return false;
+      const look = this.#revealed ? revealedLook(backdrop.look) : backdrop.look;
+      for (const [name, value] of Object.entries(look)) {
+        if (reduced.matches && name.startsWith("data-ghost")) continue;
+        if (value === null) canvas.removeAttribute(name);
+        else canvas.setAttribute(name, value);
+      }
+      const gap = look["data-gap"];
+      canvas.style.setProperty(
+        "--emulated-canvas-scale",
+        `calc((100cqi + ${gap}px) / ${canvas.width} - ${gap}px)`,
+      );
+      canvas.style.setProperty(
+        "--emulated-canvas-gap-color",
+        backdrop.gapColor,
+      );
+      return true;
+    }
+
+    #dissolve(change: () => void) {
+      if (this.#lit && !reduced.matches) this.#canvas?.transition();
+      change();
+    }
+
+    /**
+     * The tile as the page shows it, glow and cover, with the glow veiled
+     * towards unlit so the cover stands out of it, and stretched to the
+     * palette's full range so a pale cover isn't lost.
+     */
+    #draw() {
+      const canvas = this.#canvas;
+      const cover = this.#cover;
+      const context = canvas?.getContext("2d");
+      if (!canvas || !cover || !context) return;
+      const size = canvas.width;
+      context.clearRect(0, 0, size, size);
+      if (this.#revealed || !this.#lit) return;
+      const look = canvas.dataset;
+      const glow = (1.3 * size) / Math.min(cover.naturalWidth, cover.naturalHeight);
+      context.filter = `blur(${size / 16}px) saturate(1.3)`;
+      context.drawImage(
+        cover,
+        (size - cover.naturalWidth * glow) / 2,
+        (size - cover.naturalHeight * glow) / 2,
+        cover.naturalWidth * glow,
+        cover.naturalHeight * glow,
+      );
+      context.filter = "none";
+      context.fillStyle =
+        look.paletteInvert !== undefined
+          ? "rgb(255 255 255 / 0.62)"
+          : `rgb(0 0 0 / ${look.paletteBase ? 0.62 : 0.45})`;
+      context.fillRect(0, 0, size, size);
+      const height = size * 0.78;
+      const width = (height * cover.naturalWidth) / cover.naturalHeight;
+      context.drawImage(cover, (size - width) / 2, (size - height) / 2, width, height);
+      const image = context.getImageData(0, 0, size, size);
+      const pixels = image.data;
+      let low = 255;
+      let high = 0;
+      for (let i = 0; i < pixels.length; i += 4) {
+        const luma =
+          pixels[i] * 0.2126 + pixels[i + 1] * 0.7152 + pixels[i + 2] * 0.0722;
+        low = Math.min(low, luma);
+        high = Math.max(high, luma);
+      }
+      const stretch = 255 / Math.max(51, high - low);
+      for (let i = 0; i < pixels.length; i += 4) {
+        for (let channel = i; channel < i + 3; channel += 1) {
+          pixels[channel] = (pixels[channel] - low) * stretch;
+        }
+      }
+      context.putImageData(image, 0, 0);
+    }
+  }
+
+  customElements.define("book-cover", BookCover);
+</script>
+
+<style>
+  .books {
+    list-style: none;
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(min(9rem, 40%), 1fr));
+    gap: var(--size-md) var(--size-sm);
+
+    > li {
+      margin: 0;
+    }
+  }
+
+  a {
+    display: grid;
+    gap: var(--size-2xs);
+    color: inherit;
+    text-decoration: none;
+
+    &:hover cite,
+    &:focus-visible cite {
+      text-decoration: underline;
+    }
+  }
+
+  .tile {
+    display: grid;
+    grid-template: 100% / 100%;
+    place-items: center;
+    aspect-ratio: 1;
+    overflow: hidden;
+    margin-block-end: var(--size-xs);
+    background: color-mix(in oklab, var(--color-text) 12%, var(--color-bg));
+    container-type: inline-size;
+
+    > * {
+      grid-area: 1 / 1;
+    }
+  }
+
+  .glow {
+    inline-size: 100%;
+    block-size: 100%;
+    object-fit: cover;
+    filter: blur(16px) saturate(1.3);
+    scale: 1.3;
+  }
+
+  .cover {
+    /* The glow's scale paints it over any sibling that is not positioned. */
+    position: relative;
+    block-size: 78%;
+    inline-size: auto;
+    max-inline-size: 78%;
+    object-fit: contain;
+    box-shadow: 0 0.25rem 1rem rgb(0 0 0 / 0.35);
+  }
+
+  emulated-canvas {
+    position: relative;
+    place-self: start;
+
+    /* The canvas's own :host display outranks the browser's [hidden] rule. */
+    &[hidden] {
+      display: none;
+    }
+  }
+
+  .no-cover {
+    padding: var(--size-sm);
+    text-align: center;
+    font-weight: bold;
+  }
+
+  cite {
+    font-style: normal;
+    font-weight: bold;
+  }
+</style>
