@@ -98,6 +98,24 @@ test("bookshelfSections lists books of a series finished on one day with the lat
   ).toEqual([["2026 — 4", ["Saga 11", "Saga 10", "Saga 9", "Saga"], []]]);
 });
 
+test("bookshelfSections lists books finished on one day by when they were started, latest first", () => {
+  const book = (title: string, started?: string): Book => ({
+    id: title,
+    title,
+    series: "Saga",
+    shelf: "finished",
+    started,
+    finished: "2024-05-07",
+  });
+  expect(
+    outline([
+      book("Zenith", "2024-05-04"),
+      book("Middle", "2024-05-06"),
+      book("Alpha"),
+    ]),
+  ).toEqual([["2024 — 3", ["Alpha", "Middle", "Zenith"], []]]);
+});
+
 test("bookshelfSections leaves out empty sections", () => {
   expect(
     bookshelfSections([{ shelf: "did-not-finish" }]).map(({ id }) => id),
