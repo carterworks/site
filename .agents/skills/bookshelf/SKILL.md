@@ -1,0 +1,14 @@
+---
+name: bookshelf
+description: Put a book on carter.works/bookshelf. Use when the user says they finished, started, or gave up on a book.
+---
+
+# Bookshelf
+
+[`scripts/book.mjs`](../../../scripts/book.mjs) finds the book on Fable and writes it into `content/bookshelf.yaml`; `--help` lists its flags. A book already there moves to the new shelf, keeping its other lines.
+
+1. **Dry run.** Run `node scripts/book.mjs "<title> <author>" --shelf=<shelf> --dry-run`, with the author when they gave one. The shelf follows their words: finished is `finished` (the default), started or reading is `reading`, gave up or put down is `did-not-finish`. Pass `--date` only when they named a day, month or year; the date otherwise is today. Done when the run prints the entry it would write.
+2. **Confirm the match.** Fable's search always returns its nearest books, so the `→` line must be the book they named, by title and author. When it isn't, rerun with `--pick=N` for the right result, or a sharper query. When the output shows `Already on the bookshelf as:` with a `finished` date and they say they finished it again, ask them before changing it: an entry holds one finish. Done when the entry is the right book with the right shelf and date.
+3. **Write.** Rerun the confirmed command without `--dry-run`.
+4. **Build.** Run `pnpm build`, which fetches and optimises the cover. Done when it completes.
+5. **Ship.** On a new branch named `bookshelf/<id>`, commit with the `commit` skill and open a pull request with the `file-pr` skill; merging to `main` deploys. Done when you have handed them the pull request's link.
