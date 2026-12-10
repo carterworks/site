@@ -1,7 +1,7 @@
 ---
 import { getCollection } from "astro:content";
 import BaseLayout from "../layouts/BaseLayout.astro";
-import { finishedIn } from "../lib/bookshelf";
+import { consumedPhrase, mediaDietSections } from "../lib/media-diet";
 import { getPostTitle, getPublishedPosts } from "../lib/blog";
 import { formatDateLong } from "../lib/date";
 import InlineAvatar from "../components/InlineAvatar.astro";
@@ -10,11 +10,14 @@ const posts = await getPublishedPosts();
 const blogPostCount = posts.length;
 const blogPostLabel = blogPostCount === 1 ? "blog post" : "blog posts";
 const mostRecentBlogPost = posts[0];
-const booksThisYear = finishedIn(
-  (await getCollection("books")).map(({ data }) => data),
-  new Date().getFullYear(),
-);
-const bookLabel = booksThisYear === 1 ? "book" : "books";
+const thisYear = mediaDietSections({
+  books: (await getCollection("books")).map(({ data, id }) => ({ ...data, id })),
+  movies: (await getCollection("movies")).map(({ data, id }) => ({ ...data, id })),
+  shows: (await getCollection("shows")).map(({ data, id }) => ({ ...data, id })),
+  games: (await getCollection("games")).map(({ data, id }) => ({ ...data, id })),
+}).find((section) => section.id === `${new Date().getFullYear()}`);
+const consumed =
+  thisYear && consumedPhrase([...thisYear.items, ...thisYear.briefly]);
 ---
 
 <BaseLayout class="stack">
@@ -47,9 +50,7 @@ const bookLabel = booksThisYear === 1 ? "book" : "books";
   </p>
   <p>
     He has written
-    <a href="/blog/">{blogPostCount} {blogPostLabel}</a> and has read <a
-      href="/bookshelf/">{booksThisYear} {bookLabel} this year</a
-    >. The most recent post was <a
+    <a href="/blog/">{blogPostCount} {blogPostLabel}</a>{consumed ? <> and has <a href="/media-diet/">{consumed} this year</a></> : <> and keeps a <a href="/media-diet/">media diet</a></>}. The most recent post was <a
       href={`/blog/${mostRecentBlogPost.id}/`}
       ><cite>“{getPostTitle(mostRecentBlogPost)}”</cite></a
     >

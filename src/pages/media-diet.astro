@@ -1,0 +1,293 @@
+---
+import { getCollection } from "astro:content";
+import BaseLayout from "../layouts/BaseLayout.astro";
+import CoverStrip from "../components/CoverStrip.astro";
+import Shelf from "../components/Shelf.astro";
+import { mediaDietSections, tallyVariants } from "../lib/media-diet";
+
+const books = (await getCollection("books")).map(({ data, id }) => ({
+  ...data,
+  id,
+}));
+const movies = (await getCollection("movies")).map(({ data, id }) => ({
+  ...data,
+  id,
+}));
+const shows = (await getCollection("shows")).map(({ data, id }) => ({
+  ...data,
+  id,
+}));
+const games = (await getCollection("games")).map(({ data, id }) => ({
+  ...data,
+  id,
+}));
+const sections = mediaDietSections({ books, movies, shows, games });
+const names = new Intl.ListFormat("en-US");
+const jumpLabel = (section: (typeof sections)[number]) =>
+  section.id === "now" ? "now" : section.heading.split("—")[0].toLowerCase();
+const countsData = (counts: Record<string, boolean | undefined>) =>
+  Object.fromEntries(
+    Object.entries(counts).map(([kind, on]) => [`data-counts-${kind}`, `${on}`]),
+  );
+const kinds = [
+  ["book", "Books"],
+  ["movie", "Movies"],
+  ["tv", "TV"],
+  ["game", "Games"],
+] as const;
+---
+
+<BaseLayout>
+  <article class="stack">
+    <h1>Media diet</h1>
+    <form class="filters">
+      <fieldset>
+        <legend>Show</legend>
+        {
+          kinds.map(([kind, label]) => (
+            <>
+              <input
+                type="checkbox"
+                id={`show-${kind}`}
+                checked
+                autocomplete="off"
+              />
+              <label for={`show-${kind}`}>{label}</label>
+            </>
+          ))
+        }
+      </fieldset>
+      <button type="reset">All</button>
+    </form>
+    <nav aria-label="Years">
+      <p>
+        Jump to{" "}
+        {sections.map((section, index) => (
+          <>{index > 0 && ", "}<a href={`#${section.id}`}>{jumpLabel(section)}</a></>
+        ))}
+      </p>
+    </nav>
+    {
+      sections.map((section) => {
+        const body = (
+          <>
+            {section.items.length > 0 && <Shelf items={section.items} />}
+            {section.briefly.length > 0 && (
+              <p class="briefly" data-kind="game">
+                Also briefly played:{" "}
+                {names.format(section.briefly.map((item) => item.title))}.
+              </p>
+            )}
+            {section.didNotFinish.length > 0 && (
+              <div class="unfinished stack">
+                <h3>Did not finish</h3>
+                <Shelf items={section.didNotFinish} />
+              </div>
+            )}
+          </>
+        );
+        const [title] = section.heading.split("—");
+        const variants =
+          section.id === "now"
+            ? []
+            : tallyVariants([...section.items, ...section.briefly]);
+        const heading = (
+          <h2 id={`${section.id}-heading`}>
+            {title}{variants.length > 0 && <span class="tally">{variants.map(({ counts, text }) => <span class="variant" {...countsData(counts)}>—{text}</span>)}</span>}
+          </h2>
+        );
+        return (
+          <section aria-labelledby={`${section.id}-heading`}>
+            {section.id === "now" ? (
+              <div class="stack" id={section.id}>
+                {heading}
+                {body}
+              </div>
+            ) : (
+              <details>
+                <summary>
+                  {heading}
+                  <CoverStrip items={[...section.items, ...section.briefly]} />
+                </summary>
+                <div class="stack">
+                  <span class="anchor" id={section.id} />
+                  {body}
+                </div>
+              </details>
+            )}
+          </section>
+        );
+      })
+    }
+  </article>
+</BaseLayout>
+
+<style>
+  .filters {
+    position: relative;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: var(--size-xs);
+  }
+
+  fieldset {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: var(--size-xs);
+    min-inline-size: 0;
+    margin: 0;
+    padding: 0;
+    border: 0;
+  }
+
+  legend,
+  .filters input {
+    position: absolute;
+    inline-size: 1px;
+    block-size: 1px;
+    margin: 0;
+    padding: 0;
+    border: 0;
+    overflow: hidden;
+    clip-path: inset(50%);
+    white-space: nowrap;
+  }
+
+  .filters label,
+  .filters button {
+    padding: var(--size-2xs) var(--size-sm);
+    border: 1px solid currentColor;
+    border-radius: 999px;
+    background: transparent;
+    color: inherit;
+    font: inherit;
+    cursor: pointer;
+  }
+
+  .filters input:checked + label {
+    background: var(--color-text);
+    color: var(--color-bg);
+  }
+
+  .filters input:focus-visible + label,
+  .filters button:focus-visible {
+    outline: 2px solid currentColor;
+    outline-offset: 2px;
+  }
+
+  .filters:not(:has(input:not(:checked))) button {
+    display: none;
+  }
+
+  article:has(.filters input:not(:checked)) section {
+    display: none;
+  }
+
+  article:has(#show-book:checked) section:has(:global([data-kind="book"])),
+  article:has(#show-movie:checked) section:has(:global([data-kind="movie"])),
+  article:has(#show-tv:checked) section:has(:global([data-kind="tv"])),
+  article:has(#show-game:checked) section:has(:global([data-kind="game"])) {
+    display: block;
+  }
+
+  /* Shelf renders the list items, so they sit outside this page's scope. */
+  article:has(#show-book:not(:checked)) :global([data-kind="book"]),
+  article:has(#show-movie:not(:checked)) :global([data-kind="movie"]),
+  article:has(#show-tv:not(:checked)) :global([data-kind="tv"]),
+  article:has(#show-game:not(:checked)) :global([data-kind="game"]) {
+    display: none;
+  }
+
+  summary {
+    cursor: pointer;
+  }
+
+  details {
+    container-type: inline-size;
+  }
+
+  details:not([open]) .tally {
+    display: none;
+  }
+
+  /* Each year words its tally for every mix of kinds; these leave only the one for the pills that are on. */
+  article:has(#show-book:checked) .variant[data-counts-book="false"],
+  article:has(#show-book:not(:checked)) .variant[data-counts-book="true"],
+  article:has(#show-movie:checked) .variant[data-counts-movie="false"],
+  article:has(#show-movie:not(:checked)) .variant[data-counts-movie="true"],
+  article:has(#show-tv:checked) .variant[data-counts-tv="false"],
+  article:has(#show-tv:not(:checked)) .variant[data-counts-tv="true"],
+  article:has(#show-game:checked) .variant[data-counts-game="false"],
+  article:has(#show-game:not(:checked)) .variant[data-counts-game="true"] {
+    display: none;
+  }
+
+  details > .stack {
+    margin-block-start: var(--size-md);
+  }
+
+  /* A jump to a folded year targets this, inside the fold, so the browser opens it; the margin brings its summary into view. */
+  .anchor {
+    display: block;
+    scroll-margin-block-start: 6lh;
+  }
+
+  /* Clears the sticky site header. */
+  section > .stack {
+    scroll-margin-block-start: 4lh;
+  }
+
+  .briefly {
+    padding: var(--size-xs) var(--size-sm);
+    border-radius: var(--size-xs);
+    background: color-mix(in srgb, var(--color-text) 8%, transparent);
+  }
+
+  summary h2 {
+    display: inline;
+  }
+
+  details::details-content {
+    interpolate-size: allow-keywords;
+    overflow: clip;
+    /* Keeps containment the same open and closed, or the stack's margin makes the height jitter. */
+    contain: layout;
+  }
+
+  details:not([open])::details-content {
+    block-size: 0;
+  }
+
+  summary :global(.strip) {
+    interpolate-size: allow-keywords;
+  }
+
+  /* The strip folds away as the year opens, rather than repeating the covers above them. */
+  details[open] :global(.strip) {
+    block-size: 0;
+    margin-block-start: 0;
+    opacity: 0;
+    overflow: clip;
+  }
+
+  @media (prefers-reduced-motion: no-preference) {
+    details::details-content {
+      transition:
+        block-size 300ms ease-in-out,
+        content-visibility 300ms allow-discrete;
+    }
+
+    summary :global(.strip) {
+      transition:
+        block-size 300ms ease-in-out,
+        margin-block-start 300ms ease-in-out,
+        opacity 200ms ease-out;
+    }
+  }
+
+  article:has(#show-book:not(:checked)) .unfinished {
+    display: none;
+  }
+</style>

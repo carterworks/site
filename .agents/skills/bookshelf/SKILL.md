@@ -1,6 +1,6 @@
 ---
 name: bookshelf
-description: Put a book on carter.works/bookshelf. Use when the user says they finished, started, or gave up on a book.
+description: Put a book on carter.works/media-diet. Use when the user says they finished, started, or gave up on a book.
 ---
 
 # Bookshelf
