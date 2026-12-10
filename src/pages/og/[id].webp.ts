@@ -8,7 +8,7 @@ import {
   displaysFor,
 } from "../../components/pixel-backdrop/backdrop-displays";
 import { getPostTitle, getPublishedPosts } from "../../lib/blog";
-import { mediaDietSections } from "../../lib/media-diet";
+import { mediaDietSections, tallyItems } from "../../lib/media-diet";
 import { formatDateLong } from "../../lib/date";
 import {
   cardLandscape,
@@ -36,7 +36,7 @@ type Card = {
 };
 
 const SIZE = 48;
-const COVER_HEIGHT = 250;
+const COVER_HEIGHT = 200;
 const COVERS = 4;
 const [SITE] = displaysFor("light");
 const PAGE = SITE.page.bg;
@@ -92,14 +92,18 @@ export async function getStaticPaths() {
       return file && existsSync(file) ? [file] : [];
     })
     .slice(0, COVERS);
-  const finished = books.filter(
-    ({ hidden, shelf }) => !hidden && shelf === "finished",
-  ).length;
+  // A title shelved in several years counts once.
+  const everything = new Map(
+    sections
+      .filter((section) => section.id !== "now")
+      .flatMap((section) => [...section.items, ...section.briefly])
+      .map((item) => [item.id, item]),
+  );
   const pageCards: Record<string, Partial<Card>> = {
     index: { title: undefined, scene: "peaks" },
     blog: { line: `${posts.length} posts` },
     "media-diet": {
-      line: `${finished} books`,
+      line: tallyItems([...everything.values()]),
       covers: recentCovers,
     },
     play: { scene: "display" },
