@@ -17,7 +17,7 @@
   isbn: "9781938570575"
   fable: "https://fable.co/book/elsecallerking-lopen-the-first-of-alethkar-by-isaac-stewart-9781938570575"
 - id: tristan-strong-punches-a-hole-in-the-sky-tristan-strong-1
-  title: "Tristan Strong Punches a Hole in the Sky (Tristan Strong, #1)"
+  title: "Tristan Strong Punches a Hole in the Sky"
   authors: ["Kwame Mbalia"]
   series: "Tristan Strong"
   shelf: finished
@@ -27,7 +27,6 @@
   fable: "https://fable.co/book/tristan-strong-punches-a-hole-in-the-sky-tristan-strong-1-by-kwame-mbalia-9MwDAGaSMF"
 - id: the-martian
   title: "The Martian"
-  subtitle: "A Novel"
   authors: ["Andy Weir"]
   series: "The Martian"
   shelf: finished
@@ -46,8 +45,8 @@
   isbn: "B0G5B6QMMW"
   fable: "https://fable.co/book/the-fires-of-december-by-brandon-sanderson-B0G5B6QMMW"
 - id: heaven-official-s-blessing
-  title: "Heaven Official's Blessing"
-  authors: ["Mò Xiāng Tóng Xiù", "墨香铜臭"]
+  title: "Heaven Official’s Blessing"
+  authors: ["Mò Xiāng Tóng Xiù"]
   series: "Heaven Official's Blessing: Tian Guan Ci Fu (Novel)"
   shelf: finished
   started: "2026-08-31"
@@ -73,7 +72,7 @@
   fable: "https://fable.co/book/scion-by-james-islington-9781668239261"
 - id: he-who-fights-with-monsters-12-a-litrpg-adventure
   title: "He Who Fights with Monsters 12"
-  authors: ["Shirtaloon", "Travis Deverell"]
+  authors: ["Shirtaloon"]
   series: "He Who Fights with Monsters"
   shelf: finished
   started: "2026-08-26"
@@ -189,7 +188,6 @@
   fable: "https://fable.co/book/he-who-fights-with-monsters-he-who-fights-with-monsters-1-by-shirtaloon-O7WA9OkasU"
 - id: interesting-facts-about-space
   title: "Interesting Facts about Space"
-  subtitle: "A Novel"
   authors: ["Emily Austin"]
   shelf: finished
   started: "2026-07-12"
@@ -209,7 +207,6 @@
   fable: "https://fable.co/book/twelve-months-by-jim-butcher-9780593199350"
 - id: godkiller
   title: "Godkiller"
-  subtitle: "A Novel"
   authors: ["Hannah Kaner"]
   series: "Fallen Gods"
   shelf: finished
@@ -229,8 +226,7 @@
   isbn: "9781250334893"
   fable: "https://fable.co/book/brigands-breadknives-by-travis-baldree-9781250334893"
 - id: malibu-rising-a-read-with-jenna-pick
-  title: "Malibu Rising: A Read with Jenna Pick"
-  subtitle: "A Novel"
+  title: "Malibu Rising"
   authors: ["Taylor Jenkins Reid"]
   series: "Reidverse Series"
   shelf: finished
@@ -258,7 +254,7 @@
   isbn: "Rrnh6Z6qpY"
   fable: "https://fable.co/book/neil-patrick-harris-choose-your-own-autobiography-by-neil-patrick-harris-Rrnh6Z6qpY"
 - id: spell-or-high-water-magic-2-0-2
-  title: "Spell or High Water (Magic 2.0, #2)"
+  title: "Spell or High Water"
   authors: ["Scott Meyer"]
   series: "Magic 2.0"
   shelf: finished
@@ -266,7 +262,7 @@
   isbn: "9781477823484"
   fable: "https://fable.co/book/spell-or-high-water-magic-20-2-by-scott-meyer-9781477823484"
 - id: off-to-be-the-wizard-magic-2-0-1
-  title: "Off to Be the Wizard (Magic 2.0, #1)"
+  title: "Off to Be the Wizard"
   authors: ["Scott Meyer"]
   series: "Magic 2.0"
   shelf: finished
@@ -275,31 +271,35 @@
   isbn: "9781612184715"
   fable: "https://fable.co/book/off-to-be-the-wizard-magic-20-1-by-scott-meyer-9781612184715"
 - id: summer-knight-the-dresden-files-4
-  title: "Summer Knight (The Dresden Files, #4)"
+  title: "Summer Knight"
   authors: ["Jim Butcher"]
+  series: "The Dresden Files"
   shelf: finished
   finished: "2024-07-30"
   pages: 446
   isbn: "0451458923"
   fable: "https://fable.co/book/summer-knight-the-dresden-files-4-by-jim-butcher-0451458923"
 - id: fool-moon-the-dresden-files-2
-  title: "Fool Moon (The Dresden Files, #2)"
+  title: "Fool Moon"
   authors: ["Jim Butcher"]
+  series: "The Dresden Files"
   shelf: finished
   finished: "2024-07-25"
   pages: 432
   isbn: "9780451458124"
   fable: "https://fable.co/book/fool-moon-the-dresden-files-2-by-jim-butcher-9780451458124"
 - id: grave-peril-the-dresden-files-3
-  title: "Grave Peril (The Dresden Files, #3)"
+  title: "Grave Peril"
   authors: ["Jim Butcher"]
+  series: "The Dresden Files"
   shelf: finished
   pages: 378
   isbn: "XxPnCoaaxC"
   fable: "https://fable.co/book/grave-peril-the-dresden-files-3-by-jim-butcher-XxPnCoaaxC"
 - id: storm-front-the-dresden-files-1
-  title: "Storm Front (The Dresden Files, #1)"
+  title: "Storm Front"
   authors: ["Jim Butcher"]
+  series: "The Dresden Files"
   shelf: finished
   finished: "2024-07-24"
   pages: 355
@@ -314,45 +314,51 @@
   isbn: "9781591842002"
   fable: "https://fable.co/book/the-go-giver-a-little-story-about-a-powerful-business-idea-by-bob-burg-9781591842002"
 - id: an-unwelcome-quest-magic-2-0-3
-  title: "An Unwelcome Quest (Magic 2.0, #3)"
+  title: "An Unwelcome Quest"
   authors: ["Scott Meyer"]
+  series: "Magic 2.0"
   shelf: finished
   finished: "2024-05-20"
   pages: 434
   isbn: "mLL5GGmxnZ"
   fable: "https://fable.co/book/an-unwelcome-quest-magic-20-3-by-scott-meyer-mLL5GGmxnZ"
 - id: white-night-the-dresden-files-9
-  title: "White Night (The Dresden Files, #9)"
+  title: "White Night"
   authors: ["Jim Butcher"]
+  series: "The Dresden Files"
   shelf: finished
   finished: "2024-08-06"
   isbn: "0451461401"
   fable: "https://fable.co/book/white-night-the-dresden-files-9-by-jim-butcher-0451461401"
 - id: proven-guilty-the-dresden-files-8
-  title: "Proven Guilty (The Dresden Files, #8)"
+  title: "Proven Guilty"
   authors: ["Jim Butcher"]
+  series: "The Dresden Files"
   shelf: finished
   finished: "2024-08-05"
   pages: 547
   isbn: "9780451461032"
   fable: "https://fable.co/book/proven-guilty-the-dresden-files-8-by-jim-butcher-9780451461032"
 - id: dead-beat-the-dresden-files-7
-  title: "Dead Beat (The Dresden Files, #7)"
+  title: "Dead Beat"
   authors: ["Jim Butcher"]
+  series: "The Dresden Files"
   shelf: finished
   finished: "2024-08-04"
   pages: 528
   isbn: "9780451460912"
   fable: "https://fable.co/book/dead-beat-the-dresden-files-7-by-jim-butcher-9780451460912"
 - id: blood-rites-the-dresden-files-6
-  title: "Blood Rites (The Dresden Files, #6)"
+  title: "Blood Rites"
   authors: ["Jim Butcher"]
+  series: "The Dresden Files"
   shelf: finished
   isbn: "0451459873"
   fable: "https://fable.co/book/blood-rites-the-dresden-files-6-by-jim-butcher-0451459873"
 - id: death-masks-dresden-files
-  title: "Death Masks (Dresden Files)"
+  title: "Death Masks"
   authors: ["Jim Butcher"]
+  series: "The Dresden Files"
   shelf: finished
   finished: "2024-08-01"
   pages: 464
@@ -368,37 +374,42 @@
   isbn: "9780698157897"
   fable: "https://fable.co/book/skin-game-by-jim-butcher-9780698157897"
 - id: ghost-story-the-dresden-files-13
-  title: "Ghost Story (The Dresden Files, #13)"
+  title: "Ghost Story"
   authors: ["Jim Butcher"]
+  series: "The Dresden Files"
   shelf: finished
   pages: 481
   isbn: "9780451463791"
   fable: "https://fable.co/book/ghost-story-the-dresden-files-13-by-jim-butcher-9780451463791"
 - id: cold-days-the-dresden-files-14
-  title: "Cold Days (The Dresden Files, #14)"
+  title: "Cold Days"
   authors: ["Jim Butcher"]
+  series: "The Dresden Files"
   shelf: finished
   finished: "2024-08-11"
   pages: 528
   isbn: "9780451464408"
   fable: "https://fable.co/book/cold-days-the-dresden-files-14-by-jim-butcher-9780451464408"
 - id: changes-the-dresden-files-12
-  title: "Changes (The Dresden Files, #12)"
+  title: "Changes"
   authors: ["Jim Butcher"]
+  series: "The Dresden Files"
   shelf: finished
   pages: 438
   isbn: "9780451463173"
   fable: "https://fable.co/book/changes-the-dresden-files-12-by-jim-butcher-9780451463173"
 - id: turn-coat-the-dresden-files-11
-  title: "Turn Coat (The Dresden Files, #11)"
+  title: "Turn Coat"
   authors: ["Jim Butcher"]
+  series: "The Dresden Files"
   shelf: finished
   finished: "2024-08-08"
   isbn: "0451462564"
   fable: "https://fable.co/book/turn-coat-the-dresden-files-11-by-jim-butcher-0451462564"
 - id: small-favor-the-dresden-files-10
-  title: "Small Favor (The Dresden Files, #10)"
+  title: "Small Favor"
   authors: ["Jim Butcher"]
+  series: "The Dresden Files"
   shelf: finished
   finished: "2024-08-07"
   isbn: "0451461894"
@@ -421,15 +432,17 @@
   isbn: "9781250755704"
   fable: "https://fable.co/book/in-the-shadow-of-lightning-by-brian-mcclellan-9781250755704"
 - id: battle-ground-the-dresden-files-17
-  title: "Battle Ground (The Dresden Files, #17)"
+  title: "Battle Ground"
   authors: ["Jim Butcher"]
+  series: "The Dresden Files"
   shelf: finished
   finished: "2024-08-16"
   isbn: "0593199308"
   fable: "https://fable.co/book/battle-ground-the-dresden-files-17-by-jim-butcher-0593199308"
 - id: peace-talks-the-dresden-files-16
-  title: "Peace Talks (The Dresden Files, #16)"
+  title: "Peace Talks"
   authors: ["Jim Butcher"]
+  series: "The Dresden Files"
   shelf: finished
   isbn: "0451464419"
   fable: "https://fable.co/book/peace-talks-the-dresden-files-16-by-jim-butcher-0451464419"
@@ -448,16 +461,18 @@
   isbn: "9780356510590"
   fable: "https://fable.co/book/jade-legacy-by-fonda-lee-9780356510590"
 - id: jade-war-the-green-bone-saga-2
-  title: "Jade War (The Green Bone Saga, 2)"
+  title: "Jade War"
   authors: ["Fonda Lee"]
+  series: "The Green Bone Saga"
   shelf: finished
   finished: "2024-10-01"
   pages: 587
   isbn: "9780316440929"
   fable: "https://fable.co/book/jade-war-the-green-bone-saga-2-by-fonda-lee-9780316440929"
 - id: new-jade-city-the-green-bone-saga-1
-  title: "NEW-Jade City (The Green Bone Saga, 1)"
+  title: "Jade City"
   authors: ["Fonda Lee"]
+  series: "The Green Bone Saga"
   shelf: finished
   pages: 540
   isbn: "9780316440882"
@@ -490,7 +505,6 @@
   fable: "https://fable.co/book/wind-and-truth-by-brandon-sanderson-9781250319173"
 - id: gathering-moss-a-natural-and-cultural-history-of-mosses
   title: "Gathering Moss: A Natural and Cultural History of Mosses"
-  subtitle: "Gathering Moss: A Natural And Cultural History Of Mosses"
   authors: ["Robin Wall Kimmerer"]
   shelf: finished
   finished: "2024-12-11"
@@ -506,16 +520,16 @@
   isbn: "9781250880314"
   fable: "https://fable.co/book/listen-for-the-lie-by-amy-tintera-9781250880314"
 - id: siege-of-vraks-warhammer-40-000
-  title: "Siege of Vraks (Warhammer 40,000)"
+  title: "Siege of Vraks"
   authors: ["Steve Lyons"]
+  series: "Warhammer 40,000"
   shelf: finished
   finished: "2025-03-08"
   pages: 304
   isbn: "9781804077511"
   fable: "https://fable.co/book/siege-of-vraks-warhammer-40000-by-steve-lyons-9781804077511"
 - id: i-m-starting-to-worry-about-this-black-box-of-doom
-  title: "I'm Starting to Worry About This Black Box of Doom"
-  subtitle: "A Novel"
+  title: "I’m Starting to Worry About This Black Box of Doom"
   authors: ["Jason Pargin"]
   shelf: finished
   finished: "2025-02-20"
@@ -523,22 +537,25 @@
   isbn: "9781250285959"
   fable: "https://fable.co/book/im-starting-to-worry-about-this-black-box-of-doom-by-jason-pargin-9781250285959"
 - id: six-of-crows-six-of-crows-1
-  title: "Six of Crows (Six of Crows, #1)"
+  title: "Six of Crows"
   authors: ["Leigh Bardugo"]
+  series: "Six of Crows"
   shelf: finished
   finished: "2025-01-10"
   isbn: "B00UG9LC4I"
   fable: "https://fable.co/book/six-of-crows-six-of-crows-1-by-leigh-bardugo-B00UG9LC4I"
 - id: crooked-kingdom-six-of-crows-2
-  title: "Crooked Kingdom (Six of Crows, #2)"
+  title: "Crooked Kingdom"
   authors: ["Leigh Bardugo"]
+  series: "Six of Crows"
   shelf: finished
   finished: "2025-01-04"
   isbn: "B01BBXF0HM"
   fable: "https://fable.co/book/crooked-kingdom-six-of-crows-2-by-leigh-bardugo-B01BBXF0HM"
 - id: this-inevitable-ruin-dungeon-crawler-carl-7
-  title: "This Inevitable Ruin (Dungeon Crawler Carl #7)"
+  title: "This Inevitable Ruin"
   authors: ["Matt Dinniman"]
+  series: "Dungeon Crawler Carl"
   shelf: finished
   finished: "2025-01-09"
   isbn: "B0DJWKWV8W"
@@ -584,15 +601,15 @@
   isbn: "9780399584022"
   fable: "https://fable.co/book/lost-boy-the-true-story-of-captain-hook-by-christina-henry-9780399584022"
 - id: the-black-prism-lightbringer-1
-  title: "The Black Prism (Lightbringer, #1)"
+  title: "The Black Prism"
   authors: ["Brent Weeks"]
+  series: "Lightbringer"
   shelf: finished
   finished: "2023-11-12"
   isbn: "nyAEfhRh3g"
   fable: "https://fable.co/book/the-black-prism-lightbringer-1-by-brent-weeks-nyAEfhRh3g"
 - id: the-sunlit-man
   title: "The Sunlit Man"
-  subtitle: "Secret Projects"
   authors: ["Brandon Sanderson"]
   series: "Secret Projects"
   shelf: finished
@@ -600,8 +617,9 @@
   isbn: "9781938570414"
   fable: "https://fable.co/book/the-sunlit-man-by-brandon-sanderson-9781938570414"
 - id: rhythm-of-war-the-stormlight-archive-4
-  title: "Rhythm of War (The Stormlight Archive, #4)"
+  title: "Rhythm of War"
   authors: ["Brandon Sanderson"]
+  series: "The Stormlight Archive"
   shelf: finished
   finished: "2020-11-18"
   isbn: "B0826NKZHR"
@@ -616,15 +634,17 @@
   isbn: "9780316552745"
   fable: "https://fable.co/book/the-shadow-of-what-was-lost-by-james-islington-9780316552745"
 - id: oathbringer-the-stormlight-archive-3
-  title: "Oathbringer (The Stormlight Archive, #3)"
+  title: "Oathbringer"
   authors: ["Brandon Sanderson"]
+  series: "The Stormlight Archive"
   shelf: finished
   finished: "2017-11-18"
   isbn: "woqtid9Yeq"
   fable: "https://fable.co/book/oathbringer-the-stormlight-archive-3-by-brandon-sanderson-woqtid9Yeq"
 - id: a-sky-beyond-the-storm-an-ember-in-the-ashes-4
-  title: "A Sky Beyond the Storm (An Ember in the Ashes, #4)"
+  title: "A Sky Beyond the Storm"
   authors: ["Sabaa Tahir"]
+  series: "An Ember in the Ashes"
   shelf: finished
   finished: "2025-06-06"
   pages: 516
@@ -639,15 +659,17 @@
   isbn: "9780448494517"
   fable: "https://fable.co/book/a-reaper-at-the-gates-by-sabaa-tahir-9780448494517"
 - id: a-psalm-for-the-wild-built-monk-robot-1
-  title: "A Psalm for the Wild-Built (Monk & Robot, #1)"
+  title: "A Psalm for the Wild-Built"
   authors: ["Becky Chambers"]
+  series: "Monk & Robot"
   shelf: finished
   pages: 151
   isbn: "B0FSKGSDZ6"
   fable: "https://fable.co/book/a-psalm-for-the-wild-built-monk-robot-1-by-becky-chambers-B0FSKGSDZ6"
 - id: gunner-s-apprentice-lightbringer-2-5
-  title: "Gunner's Apprentice (Lightbringer, #2.5)"
+  title: "Gunner’s Apprentice"
   authors: ["Brent Weeks"]
+  series: "Lightbringer"
   shelf: finished
   pages: 40
   isbn: "B0DM1HDT16"
@@ -660,15 +682,17 @@
   isbn: "9780316251303"
   fable: "https://fable.co/book/the-burning-white-by-brent-weeks-9780316251303"
 - id: the-blood-mirror-lightbringer-4
-  title: "The Blood Mirror (Lightbringer, #4)"
+  title: "The Blood Mirror"
   authors: ["Brent Weeks"]
+  series: "Lightbringer"
   shelf: finished
   finished: "2023-11-21"
   isbn: "B01CO4AVC6"
   fable: "https://fable.co/book/the-blood-mirror-lightbringer-4-by-brent-weeks-B01CO4AVC6"
 - id: the-blinding-knife-lightbringer-book-2
-  title: "The Blinding Knife (Lightbringer, #2)"
+  title: "The Blinding Knife"
   authors: ["Brent Weeks"]
+  series: "Lightbringer"
   shelf: finished
   finished: "2023-11-15"
   pages: 663
@@ -714,15 +738,17 @@
   isbn: "9780316235556"
   fable: "https://fable.co/book/the-broken-eye-by-brent-weeks-9780316235556"
 - id: gideon-the-ninth-the-locked-tomb-1
-  title: "Gideon the Ninth (The Locked Tomb, #1)"
+  title: "Gideon the Ninth"
   authors: ["Tamsyn Muir"]
+  series: "The Locked Tomb"
   shelf: finished
   finished: "2025-07-14"
   isbn: "B07J6HWLPR"
   fable: "https://fable.co/book/gideon-the-ninth-the-locked-tomb-1-by-tamsyn-muir-B07J6HWLPR"
 - id: a-prayer-for-the-crown-shy-monk-robot-2
-  title: "A Prayer for the Crown-Shy (Monk & Robot, #2)"
+  title: "A Prayer for the Crown-Shy"
   authors: ["Becky Chambers"]
+  series: "Monk & Robot"
   shelf: finished
   finished: "2024-01-17"
   isbn: "B09CNFL3W7"
@@ -761,8 +787,9 @@
   isbn: "9781481481960"
   fable: "https://fable.co/book/dry-by-neal-shusterman-9781481481960"
 - id: the-devils-the-devils-1
-  title: "The Devils (The Devils, #1)"
+  title: "The Devils"
   authors: ["Joe Abercrombie"]
+  series: "The Devils"
   shelf: finished
   finished: "2025-08-11"
   isbn: "B0D3CB76TV"
@@ -776,8 +803,9 @@
   isbn: "9781534432758"
   fable: "https://fable.co/book/all-better-now-by-neal-shusterman-9781534432758"
 - id: dungeon-crawler-carl-dungeon-crawler-carl-1
-  title: "Dungeon Crawler Carl (Dungeon Crawler Carl, #1)"
+  title: "Dungeon Crawler Carl"
   authors: ["Matt Dinniman"]
+  series: "Dungeon Crawler Carl"
   shelf: finished
   finished: "2024-05-02"
   isbn: "B0DT38PQYW"
@@ -792,23 +820,26 @@
   isbn: "9781534437838"
   fable: "https://fable.co/book/the-two-faced-queen-by-nick-martell-9781534437838"
 - id: the-kingdom-of-liars-the-legacy-of-the-mercenary-kings-1
-  title: "The Kingdom of Liars (The Legacy of the Mercenary Kings #1)"
+  title: "The Kingdom of Liars"
   authors: ["Nick Martell"]
+  series: "The Legacy of the Mercenary Kings"
   shelf: finished
   finished: "2024-02-15"
   isbn: "1534437789"
   fable: "https://fable.co/book/the-kingdom-of-liars-the-legacy-of-the-mercenary-kings-1-by-nick-martell-1534437789"
 - id: the-engineer-the-last-horizon-2
-  title: "The Engineer (The Last Horizon, #2)"
+  title: "The Engineer"
   authors: ["Will Wight"]
+  series: "The Last Horizon"
   shelf: finished
   finished: "2024-02-13"
   pages: 419
   isbn: "B0CM6SG9WD"
   fable: "https://fable.co/book/the-engineer-the-last-horizon-2-by-will-wight-B0CM6SG9WD"
 - id: the-captain-the-last-horizon-1
-  title: "The Captain (The Last Horizon, #1)"
+  title: "The Captain"
   authors: ["Will Wight"]
+  series: "The Last Horizon"
   shelf: finished
   finished: "2024-02-11"
   isbn: "B0BXPYQD4D"
@@ -847,8 +878,9 @@
   isbn: "B0DLSY3DQL"
   fable: "https://fable.co/book/scythe-by-neal-shusterman-B0DLSY3DQL"
 - id: nona-the-ninth-the-locked-tomb-series
-  title: "Nona the Ninth (The Locked Tomb Series)"
+  title: "Nona the Ninth"
   authors: ["Tamsyn Muir"]
+  series: "The Locked Tomb"
   shelf: finished
   pages: 496
   isbn: "9781250854117"
@@ -862,15 +894,17 @@
   isbn: "B0FPSNX8QM"
   fable: "https://fable.co/book/atmosphere-by-taylor-jenkins-reid-B0FPSNX8QM"
 - id: harrow-the-ninth-the-locked-tomb-2
-  title: "Harrow the Ninth (The Locked Tomb, #2)"
+  title: "Harrow the Ninth"
   authors: ["Tamsyn Muir"]
+  series: "The Locked Tomb"
   shelf: finished
   pages: 512
   isbn: "9781250313225"
   fable: "https://fable.co/book/harrow-the-ninth-the-locked-tomb-2-by-tamsyn-muir-9781250313225"
 - id: the-voyage-of-the-forgotten-the-legacy-of-the-mercenary-kings-3
-  title: "The Voyage of the Forgotten (The Legacy of the Mercenary Kings, #3)"
+  title: "The Voyage of the Forgotten"
   authors: ["Nick Martell"]
+  series: "The Legacy of the Mercenary Kings"
   shelf: finished
   isbn: "9781534437845"
   fable: "https://fable.co/book/the-voyage-of-the-forgotten-the-legacy-of-the-mercenary-kings-3-by-nick-martell-9781534437845"
@@ -899,8 +933,9 @@
   isbn: "B08FHHQRM2"
   fable: "https://fable.co/book/there-is-no-antimemetics-division-by-qntm-B08FHHQRM2"
 - id: the-strength-of-the-few-hierarchy-2
-  title: "The Strength of the Few (Hierarchy, #2)"
+  title: "The Strength of the Few"
   authors: ["James Islington"]
+  series: "Hierarchy"
   shelf: finished
   finished: "2025-11-16"
   pages: 736
@@ -915,15 +950,17 @@
   isbn: "9781250765376"
   fable: "https://fable.co/book/fugitive-telemetry-by-martha-wells-9781250765376"
 - id: exit-strategy-the-murderbot-diaries-4
-  title: "Exit Strategy (The Murderbot Diaries, #4)"
+  title: "Exit Strategy"
   authors: ["Martha Wells"]
+  series: "The Murderbot Diaries"
   shelf: finished
   finished: "2024-02-28"
   isbn: "B078X1N8VF"
   fable: "https://fable.co/book/exit-strategy-the-murderbot-diaries-4-by-martha-wells-B078X1N8VF"
 - id: network-effect-the-murderbot-diaries-5
-  title: "Network Effect (The Murderbot Diaries, #5)"
+  title: "Network Effect"
   authors: ["Martha Wells"]
+  series: "The Murderbot Diaries"
   shelf: finished
   finished: "2024-03-01"
   pages: 350
@@ -938,44 +975,49 @@
   isbn: "9781250191786"
   fable: "https://fable.co/book/rogue-protocol-by-martha-wells-9781250191786"
 - id: artificial-condition-the-murderbot-diaries-2
-  title: "Artificial Condition (The Murderbot Diaries, #2)"
+  title: "Artificial Condition"
   authors: ["Martha Wells"]
+  series: "The Murderbot Diaries"
   shelf: finished
   finished: "2024-02-28"
   pages: 158
   isbn: "B0FSKGLCP5"
   fable: "https://fable.co/book/artificial-condition-the-murderbot-diaries-2-by-martha-wells-B0FSKGLCP5"
 - id: all-systems-red-the-murderbot-diaries-1
-  title: "All Systems Red (The Murderbot Diaries, #1)"
+  title: "All Systems Red"
   authors: ["Martha Wells"]
+  series: "The Murderbot Diaries"
   shelf: finished
   finished: "2024-02-28"
   pages: 144
   isbn: "KAz60XxHus"
   fable: "https://fable.co/book/all-systems-red-the-murderbot-diaries-1-by-martha-wells-KAz60XxHus"
 - id: the-looking-glass-wars-the-looking-glass-wars-1
-  title: "The Looking Glass Wars (The Looking Glass Wars, #1)"
+  title: "The Looking Glass Wars"
   authors: ["Frank Beddor"]
+  series: "The Looking Glass Wars"
   shelf: finished
   isbn: "0803731531"
   fable: "https://fable.co/book/the-looking-glass-wars-the-looking-glass-wars-1-by-frank-beddor-0803731531"
 - id: the-millionaire-next-door-the-surprising-secrets-of-america-s-wealthy
-  title: "The Millionaire Next Door: The Surprising Secrets of America's Wealthy"
+  title: "The Millionaire Next Door: The Surprising Secrets of America’s Wealthy"
   authors: ["Thomas J. Stanley"]
   shelf: finished
   finished: "2026-01-16"
   isbn: "0671015206"
   fable: "https://fable.co/book/the-millionaire-next-door-the-surprising-secrets-of-americas-wealthy-by-thomas-j-stanley-0671015206"
 - id: depths-of-vanalf-grimnir-chronicles-1
-  title: "Depths of Vanalf (Grimnir Chronicles, #1)"
+  title: "Depths of Vanalf"
   authors: ["Brady Hunsaker"]
+  series: "Grimnir Chronicles"
   shelf: finished
   finished: "2026-01-14"
   isbn: "B0DRDYL2C6"
   fable: "https://fable.co/book/depths-of-vanalf-grimnir-chronicles-1-by-brady-hunsaker-B0DRDYL2C6"
 - id: the-blade-itself-the-first-law-1
-  title: "The Blade Itself (The First Law, #1)"
+  title: "The Blade Itself"
   authors: ["Joe Abercrombie"]
+  series: "The First Law"
   shelf: finished
   finished: "2024-04-04"
   pages: 515
@@ -983,7 +1025,7 @@
   fable: "https://fable.co/book/the-blade-itself-the-first-law-1-by-joe-abercrombie-0575079797"
 - id: dune-messiah
   title: "Dune Messiah"
-  authors: ["Frank Herbert", "Brian Herbert"]
+  authors: ["Frank Herbert"]
   shelf: finished
   finished: "2024-03-24"
   pages: 336
@@ -998,16 +1040,18 @@
   isbn: "9780593099322"
   fable: "https://fable.co/book/dune-by-frank-herbert-9780593099322"
 - id: gleanings-stories-from-the-arc-of-a-scythe-arc-of-a-scythe-3-5
-  title: "Gleanings: Stories from the Arc of a Scythe (Arc of a Scythe, #3.5)"
+  title: "Gleanings: Stories from the Arc of a Scythe"
   authors: ["Neal Shusterman"]
+  series: "Arc of a Scythe"
   shelf: finished
   finished: "2024-03-07"
   pages: 423
   isbn: "1534499970"
   fable: "https://fable.co/book/gleanings-stories-from-the-arc-of-a-scythe-arc-of-a-scythe-35-by-neal-shusterman-1534499970"
 - id: system-collapse-the-murderbot-diaries-7
-  title: "System Collapse (The Murderbot Diaries, #7)"
+  title: "System Collapse"
   authors: ["Martha Wells"]
+  series: "The Murderbot Diaries"
   shelf: finished
   finished: "2024-03-06"
   pages: 245
@@ -1045,8 +1089,9 @@
   isbn: "9781250886118"
   fable: "https://fable.co/book/bookshops-bonedust-by-travis-baldree-9781250886118"
 - id: the-chalice-of-the-gods-percy-jackson-and-the-olympians-6
-  title: "The Chalice of the Gods (Percy Jackson and the Olympians, #6)"
+  title: "The Chalice of the Gods"
   authors: ["Rick Riordan"]
+  series: "Percy Jackson and the Olympians"
   shelf: finished
   finished: "2024-04-11"
   pages: 288
@@ -1060,22 +1105,25 @@
   isbn: "B08WL8CS8B"
   fable: "https://fable.co/book/the-perfect-run-by-maxime-j-durand-B08WL8CS8B"
 - id: all-these-worlds-bobiverse-3
-  title: "All These Worlds (Bobiverse, #3)"
+  title: "All These Worlds"
   authors: ["Dennis E. Taylor"]
+  series: "Bobiverse"
   shelf: finished
   finished: "2024-04-28"
   isbn: "B0736185ZL"
   fable: "https://fable.co/book/all-these-worlds-bobiverse-3-by-dennis-e-taylor-B0736185ZL"
 - id: we-are-legion-we-are-bob-bobiverse-1
-  title: "We Are Legion (We Are Bob) (Bobiverse, #1)"
+  title: "We Are Legion (We Are Bob)"
   authors: ["Dennis E. Taylor"]
+  series: "Bobiverse"
   shelf: finished
   finished: "2024-04-25"
   isbn: "B01LWAESYQ"
   fable: "https://fable.co/book/we-are-legion-we-are-bob-bobiverse-1-by-dennis-e-taylor-B01LWAESYQ"
 - id: last-argument-of-kings-the-first-law-3
-  title: "Last Argument of Kings (The First Law, #3)"
+  title: "Last Argument of Kings"
   authors: ["Joe Abercrombie"]
+  series: "The First Law"
   shelf: finished
   finished: "2024-04-22"
   isbn: "0575077905"
@@ -1090,7 +1138,7 @@
   fable: "https://fable.co/book/before-they-are-hanged-by-joe-abercrombie-9780575077881"
 - id: the-perfect-run-iii
   title: "The Perfect Run III"
-  authors: ["Maxime J. Durand", "Void Herald"]
+  authors: ["Maxime J. Durand"]
   shelf: finished
   pages: 656
   isbn: "B09NPBL57X"
@@ -1128,42 +1176,48 @@
   isbn: "B0C1R52V2J"
   fable: "https://fable.co/book/the-eye-of-the-bedlam-bride-by-matt-dinniman-B0C1R52V2J"
 - id: the-butcher-s-masquerade-dungeon-crawler-carl-5
-  title: "The Butcher's Masquerade (Dungeon Crawler Carl, #5)"
+  title: "The Butcher’s Masquerade"
   authors: ["Matt Dinniman"]
+  series: "Dungeon Crawler Carl"
   shelf: finished
   pages: 732
   isbn: "B09R6C5X88"
   fable: "https://fable.co/book/the-butchers-masquerade-dungeon-crawler-carl-5-by-matt-dinniman-B09R6C5X88"
 - id: the-gate-of-the-feral-gods-dungeon-crawler-carl-4
-  title: "The Gate of the Feral Gods (Dungeon Crawler Carl, #4)"
+  title: "The Gate of the Feral Gods"
   authors: ["Matt Dinniman"]
+  series: "Dungeon Crawler Carl"
   shelf: finished
   finished: "2024-05-07"
   isbn: "B093DJ7F3C"
   fable: "https://fable.co/book/the-gate-of-the-feral-gods-dungeon-crawler-carl-4-by-matt-dinniman-B093DJ7F3C"
 - id: the-dungeon-anarchist-s-cookbook-dungeon-crawler-carl-3
-  title: "The Dungeon Anarchist's Cookbook (Dungeon Crawler Carl, #3)"
+  title: "The Dungeon Anarchist’s Cookbook"
   authors: ["Matt Dinniman"]
+  series: "Dungeon Crawler Carl"
   shelf: finished
   finished: "2024-05-04"
   isbn: "B08V4QSV6W"
   fable: "https://fable.co/book/the-dungeon-anarchists-cookbook-dungeon-crawler-carl-3-by-matt-dinniman-B08V4QSV6W"
 - id: carl-s-doomsday-scenario-dungeon-crawler-carl-2
-  title: "Carl's Doomsday Scenario (Dungeon Crawler Carl, #2)"
+  title: "Carl’s Doomsday Scenario"
   authors: ["Matt Dinniman"]
+  series: "Dungeon Crawler Carl"
   shelf: finished
   finished: "2024-05-03"
   isbn: "B08PBCD9Y7"
   fable: "https://fable.co/book/carls-doomsday-scenario-dungeon-crawler-carl-2-by-matt-dinniman-B08PBCD9Y7"
 - id: heaven-s-river-bobiverse-4
-  title: "Heaven's River (Bobiverse, #4)"
-  authors: ["Dennis E. Taylor", "Ray Porter"]
+  title: "Heaven’s River"
+  authors: ["Dennis E. Taylor"]
+  series: "Bobiverse"
   shelf: finished
   isbn: "B088C51F5H"
   fable: "https://fable.co/book/heavens-river-bobiverse-4-by-dennis-e-taylor-B088C51F5H"
 - id: for-we-are-many-bobiverse-2
-  title: "For We Are Many (Bobiverse, #2)"
+  title: "For We Are Many"
   authors: ["Dennis E. Taylor"]
+  series: "Bobiverse"
   shelf: finished
   finished: "2024-04-27"
   isbn: "ydGIFMtuwX"
@@ -1184,7 +1238,6 @@
   fable: "https://fable.co/book/the-day-of-the-jackal-by-frederick-forsyth-9781101604670"
 - id: sunbringer
   title: "Sunbringer"
-  subtitle: "A Novel"
   authors: ["Hannah Kaner"]
   series: "Fallen Gods"
   shelf: did-not-finish
