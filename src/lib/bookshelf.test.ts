@@ -17,6 +17,7 @@ type Book = {
   shelf: Shelf;
   title?: string;
   series?: string;
+  number?: number;
   started?: string;
   finished?: string;
   stopped?: string;
@@ -85,17 +86,29 @@ test("bookshelfSections files a book put down under the year it was stopped, ove
   ).toEqual([["2026 — 0", [], ["dropped"]]]);
 });
 
-test("bookshelfSections lists books of a series finished on one day with the later ones first", () => {
-  const book = (title: string): Book => ({
+test("bookshelfSections lists books of a series finished on one day with the later numbers first", () => {
+  const book = (title: string, number: number): Book => ({
     id: title,
     title,
-    series: "Saga",
+    series: "The Murderbot Diaries",
+    number,
     shelf: "finished",
-    finished: "2026-08-26",
+    started: "2024-02-28",
+    finished: "2024-02-28",
   });
   expect(
-    outline([book("Saga 9"), book("Saga"), book("Saga 11"), book("Saga 10")]),
-  ).toEqual([["2026 — 4", ["Saga 11", "Saga 10", "Saga 9", "Saga"], []]]);
+    outline([
+      book("Rogue Protocol", 3),
+      book("Exit Strategy", 4),
+      book("Artificial Condition", 2),
+    ]),
+  ).toEqual([
+    [
+      "2024 — 3",
+      ["Exit Strategy", "Rogue Protocol", "Artificial Condition"],
+      [],
+    ],
+  ]);
 });
 
 test("bookshelfSections lists books finished on one day by when they were started, latest first", () => {

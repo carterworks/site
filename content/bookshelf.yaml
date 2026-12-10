@@ -75,6 +75,7 @@
   title: "He Who Fights with Monsters 12"
   authors: ["Shirtaloon"]
   series: "He Who Fights with Monsters"
+  number: 12
   shelf: finished
   started: "2026-08-26"
   finished: "2026-08-31"
@@ -85,6 +86,7 @@
   title: "He Who Fights with Monsters 11"
   authors: ["Shirtaloon"]
   series: "He Who Fights with Monsters"
+  number: 11
   shelf: finished
   finished: "2026-08-26"
   pages: 984
@@ -94,6 +96,7 @@
   title: "He Who Fights with Monsters 10"
   authors: ["Shirtaloon"]
   series: "He Who Fights with Monsters"
+  number: 10
   shelf: finished
   finished: "2026-08-26"
   pages: 758
@@ -103,6 +106,7 @@
   title: "He Who Fights with Monsters 9"
   authors: ["Shirtaloon"]
   series: "He Who Fights with Monsters"
+  number: 9
   shelf: finished
   started: "2026-08-12"
   finished: "2026-08-26"
@@ -113,6 +117,7 @@
   title: "He Who Fights with Monsters 8"
   authors: ["Shirtaloon"]
   series: "He Who Fights with Monsters"
+  number: 8
   shelf: finished
   started: "2026-08-05"
   finished: "2026-08-12"
@@ -123,6 +128,7 @@
   title: "He Who Fights with Monsters 7"
   authors: ["Shirtaloon"]
   series: "He Who Fights with Monsters"
+  number: 7
   shelf: finished
   finished: "2026-08-05"
   pages: 622
@@ -132,6 +138,7 @@
   title: "He Who Fights with Monsters 6"
   authors: ["Shirtaloon"]
   series: "He Who Fights with Monsters"
+  number: 6
   shelf: finished
   started: "2026-07-29"
   finished: "2026-08-05"
@@ -142,6 +149,7 @@
   title: "He Who Fights with Monsters 5"
   authors: ["Shirtaloon"]
   series: "He Who Fights with Monsters"
+  number: 5
   shelf: finished
   finished: "2026-07-29"
   pages: 759
@@ -151,6 +159,7 @@
   title: "He Who Fights with Monsters 4"
   authors: ["Shirtaloon"]
   series: "He Who Fights with Monsters"
+  number: 4
   shelf: finished
   started: "2026-07-22"
   finished: "2026-07-23"
@@ -161,6 +170,7 @@
   title: "He Who Fights with Monsters 3"
   authors: ["Shirtaloon"]
   series: "He Who Fights with Monsters"
+  number: 3
   shelf: finished
   started: "2026-07-19"
   finished: "2026-07-22"
@@ -171,6 +181,7 @@
   title: "He Who Fights with Monsters 2"
   authors: ["Shirtaloon"]
   series: "He Who Fights with Monsters"
+  number: 2
   shelf: finished
   started: "2026-07-17"
   finished: "2026-07-19"
@@ -181,9 +192,10 @@
   title: "He Who Fights with Monsters"
   authors: ["Shirtaloon"]
   series: "He Who Fights with Monsters"
+  number: 1
   shelf: finished
   started: "2026-07-15"
-  finished: "2026-07-19"
+  finished: "2026-07-17"
   pages: 680
   isbn: "O7WA9OkasU"
   fable: "https://fable.co/book/he-who-fights-with-monsters-he-who-fights-with-monsters-1-by-shirtaloon-O7WA9OkasU"
@@ -200,6 +212,7 @@
   title: "Twelve Months"
   authors: ["Jim Butcher"]
   series: "The Dresden Files"
+  number: 18
   shelf: finished
   started: "2026-06-20"
   finished: "2026-06-24"
@@ -210,6 +223,7 @@
   title: "Godkiller"
   authors: ["Hannah Kaner"]
   series: "Fallen Gods"
+  number: 1
   shelf: finished
   started: "2026-06-16"
   finished: "2026-06-20"
@@ -220,6 +234,7 @@
   title: "Brigands & Breadknives"
   authors: ["Travis Baldree"]
   series: "Legends & Lattes"
+  number: 2
   shelf: finished
   started: "2026-06-13"
   finished: "2026-06-16"
@@ -240,6 +255,7 @@
   title: "A Parade of Horribles"
   authors: ["Matt Dinniman"]
   series: "Dungeon Crawler Carl"
+  number: 8
   shelf: finished
   started: "2026-05-12"
   finished: "2026-05-14"
@@ -258,6 +274,7 @@
   title: "Spell or High Water"
   authors: ["Scott Meyer"]
   series: "Magic 2.0"
+  number: 2
   shelf: finished
   finished: "2024-05-13"
   pages: 431
@@ -267,6 +284,7 @@
   title: "Off to Be the Wizard"
   authors: ["Scott Meyer"]
   series: "Magic 2.0"
+  number: 1
   shelf: finished
   started: "2024-05-11"
   finished: "2024-05-12"
@@ -277,6 +295,7 @@
   title: "Summer Knight"
   authors: ["Jim Butcher"]
   series: "The Dresden Files"
+  number: 4
   shelf: finished
   started: "2024-07-28"
   finished: "2024-07-30"
@@ -287,6 +306,7 @@
   title: "Fool Moon"
   authors: ["Jim Butcher"]
   series: "The Dresden Files"
+  number: 2
   shelf: finished
   started: "2024-07-25"
   finished: "2024-07-25"
@@ -297,6 +317,7 @@
   title: "Grave Peril"
   authors: ["Jim Butcher"]
   series: "The Dresden Files"
+  number: 3
   shelf: finished
   finished: "2024-07-25"
   pages: 378
@@ -306,6 +327,7 @@
   title: "Storm Front"
   authors: ["Jim Butcher"]
   series: "The Dresden Files"
+  number: 1
   shelf: finished
   started: "2024-07-24"
   finished: "2024-07-24"
@@ -325,6 +347,7 @@
   title: "An Unwelcome Quest"
   authors: ["Scott Meyer"]
   series: "Magic 2.0"
+  number: 3
   shelf: finished
   started: "2024-05-13"
   finished: "2024-05-20"
@@ -335,6 +358,7 @@
   title: "White Night"
   authors: ["Jim Butcher"]
   series: "The Dresden Files"
+  number: 9
   shelf: finished
   started: "2024-08-05"
   finished: "2024-08-06"
@@ -345,6 +369,7 @@
   title: "Proven Guilty"
   authors: ["Jim Butcher"]
   series: "The Dresden Files"
+  number: 8
   shelf: finished
   started: "2024-08-04"
   finished: "2024-08-05"
@@ -355,6 +380,7 @@
   title: "Dead Beat"
   authors: ["Jim Butcher"]
   series: "The Dresden Files"
+  number: 7
   shelf: finished
   started: "2024-08-03"
   finished: "2024-08-04"
@@ -365,6 +391,7 @@
   title: "Blood Rites"
   authors: ["Jim Butcher"]
   series: "The Dresden Files"
+  number: 6
   shelf: finished
   finished: "2024-08-03"
   pages: 372
@@ -374,6 +401,7 @@
   title: "Death Masks"
   authors: ["Jim Butcher"]
   series: "The Dresden Files"
+  number: 5
   shelf: finished
   started: "2024-07-30"
   finished: "2024-08-01"
@@ -384,6 +412,7 @@
   title: "Skin Game"
   authors: ["Jim Butcher"]
   series: "The Dresden Files"
+  number: 15
   shelf: finished
   started: "2024-08-11"
   finished: "2024-08-13"
@@ -394,6 +423,7 @@
   title: "Ghost Story"
   authors: ["Jim Butcher"]
   series: "The Dresden Files"
+  number: 13
   shelf: finished
   finished: "2024-08-09"
   pages: 481
@@ -403,6 +433,7 @@
   title: "Cold Days"
   authors: ["Jim Butcher"]
   series: "The Dresden Files"
+  number: 14
   shelf: finished
   started: "2024-08-09"
   finished: "2024-08-11"
@@ -413,6 +444,7 @@
   title: "Changes"
   authors: ["Jim Butcher"]
   series: "The Dresden Files"
+  number: 12
   shelf: finished
   started: "2024-08-08"
   finished: "2024-08-09"
@@ -423,6 +455,7 @@
   title: "Turn Coat"
   authors: ["Jim Butcher"]
   series: "The Dresden Files"
+  number: 11
   shelf: finished
   started: "2024-08-07"
   finished: "2024-08-08"
@@ -433,6 +466,7 @@
   title: "Small Favor"
   authors: ["Jim Butcher"]
   series: "The Dresden Files"
+  number: 10
   shelf: finished
   started: "2024-08-06"
   finished: "2024-08-07"
@@ -462,6 +496,7 @@
   title: "Battle Ground"
   authors: ["Jim Butcher"]
   series: "The Dresden Files"
+  number: 17
   shelf: finished
   started: "2024-08-14"
   finished: "2024-08-16"
@@ -472,6 +507,7 @@
   title: "Peace Talks"
   authors: ["Jim Butcher"]
   series: "The Dresden Files"
+  number: 16
   shelf: finished
   finished: "2024-08-14"
   pages: 340
@@ -489,6 +525,8 @@
 - id: jade-legacy
   title: "Jade Legacy"
   authors: ["Fonda Lee"]
+  series: "The Green Bone Saga"
+  number: 3
   shelf: finished
   finished: "2024-10-08"
   pages: 713
@@ -498,6 +536,7 @@
   title: "Jade War"
   authors: ["Fonda Lee"]
   series: "The Green Bone Saga"
+  number: 2
   shelf: finished
   started: "2024-09-26"
   finished: "2024-10-01"
@@ -508,6 +547,7 @@
   title: "Jade City"
   authors: ["Fonda Lee"]
   series: "The Green Bone Saga"
+  number: 1
   shelf: finished
   finished: "2024-09-26"
   pages: 540
@@ -526,6 +566,7 @@
   title: "The Will of the Many"
   authors: ["James Islington"]
   series: "Hierarchy"
+  number: 1
   shelf: finished
   started: "2024-12-24"
   finished: "2024-12-27"
@@ -537,6 +578,7 @@
   subtitle: "Book Five of the Stormlight Archive"
   authors: ["Brandon Sanderson"]
   series: "The Stormlight Archive"
+  number: 5
   shelf: finished
   started: "2024-12-05"
   finished: "2024-12-08"
@@ -584,9 +626,10 @@
   title: "Six of Crows"
   authors: ["Leigh Bardugo"]
   series: "Six of Crows"
+  number: 1
   shelf: finished
   started: "2024-12-30"
-  finished: "2025-01-10"
+  finished: "2025-01-04"
   pages: 498
   isbn: "B00UG9LC4I"
   fable: "https://fable.co/book/six-of-crows-six-of-crows-1-by-leigh-bardugo-B00UG9LC4I"
@@ -594,9 +637,10 @@
   title: "Crooked Kingdom"
   authors: ["Leigh Bardugo"]
   series: "Six of Crows"
+  number: 2
   shelf: finished
-  started: "2024-12-30"
-  finished: "2025-01-04"
+  started: "2025-01-04"
+  finished: "2025-01-10"
   pages: 560
   isbn: "B01BBXF0HM"
   fable: "https://fable.co/book/crooked-kingdom-six-of-crows-2-by-leigh-bardugo-B01BBXF0HM"
@@ -604,6 +648,7 @@
   title: "This Inevitable Ruin"
   authors: ["Matt Dinniman"]
   series: "Dungeon Crawler Carl"
+  number: 7
   shelf: finished
   started: "2025-01-07"
   finished: "2025-01-09"
@@ -614,6 +659,7 @@
   title: "A Torch Against the Night"
   authors: ["Sabaa Tahir"]
   series: "An Ember in the Ashes"
+  number: 2
   shelf: finished
   started: "2025-05-15"
   finished: "2025-05-17"
@@ -623,6 +669,8 @@
 - id: an-ember-in-the-ashes
   title: "An Ember in the Ashes"
   authors: ["Sabaa Tahir"]
+  series: "An Ember in the Ashes"
+  number: 1
   shelf: finished
   started: "2025-05-12"
   finished: "2025-05-15"
@@ -659,6 +707,7 @@
   title: "The Black Prism"
   authors: ["Brent Weeks"]
   series: "Lightbringer"
+  number: 1
   shelf: finished
   finished: "2023-11-12"
   pages: 678
@@ -678,6 +727,7 @@
   title: "Rhythm of War"
   authors: ["Brandon Sanderson"]
   series: "The Stormlight Archive"
+  number: 4
   shelf: finished
   started: "2020-11-17"
   finished: "2020-11-18"
@@ -698,6 +748,7 @@
   title: "Oathbringer"
   authors: ["Brandon Sanderson"]
   series: "The Stormlight Archive"
+  number: 3
   shelf: finished
   finished: "2017-11-18"
   pages: 1220
@@ -707,6 +758,7 @@
   title: "A Sky Beyond the Storm"
   authors: ["Sabaa Tahir"]
   series: "An Ember in the Ashes"
+  number: 4
   shelf: finished
   started: "2025-05-27"
   finished: "2025-06-06"
@@ -716,6 +768,8 @@
 - id: a-reaper-at-the-gates
   title: "A Reaper at the Gates"
   authors: ["Sabaa Tahir"]
+  series: "An Ember in the Ashes"
+  number: 3
   shelf: finished
   started: "2025-05-17"
   finished: "2025-05-27"
@@ -726,6 +780,7 @@
   title: "A Psalm for the Wild-Built"
   authors: ["Becky Chambers"]
   series: "Monk & Robot"
+  number: 1
   shelf: finished
   finished: "2023-12-03"
   pages: 151
@@ -735,14 +790,17 @@
   title: "Gunner’s Apprentice"
   authors: ["Brent Weeks"]
   series: "Lightbringer"
+  number: 2.5
   shelf: finished
-  finished: "2023-12-03"
+  finished: "2023-11-15"
   pages: 40
   isbn: "B0DM1HDT16"
   fable: "https://fable.co/book/gunners-apprentice-lightbringer-25-by-brent-weeks-B0DM1HDT16"
 - id: the-burning-white
   title: "The Burning White"
   authors: ["Brent Weeks"]
+  series: "Lightbringer"
+  number: 5
   shelf: finished
   finished: "2023-11-26"
   pages: 960
@@ -752,6 +810,7 @@
   title: "The Blood Mirror"
   authors: ["Brent Weeks"]
   series: "Lightbringer"
+  number: 4
   shelf: finished
   started: "2023-11-18"
   finished: "2023-11-21"
@@ -762,6 +821,7 @@
   title: "The Blinding Knife"
   authors: ["Brent Weeks"]
   series: "Lightbringer"
+  number: 2
   shelf: finished
   started: "2023-11-12"
   finished: "2023-11-15"
@@ -799,6 +859,7 @@
   title: "The Broken Eye"
   authors: ["Brent Weeks"]
   series: "Lightbringer"
+  number: 3
   shelf: finished
   finished: "2023-11-18"
   pages: 816
@@ -808,6 +869,7 @@
   title: "Gideon the Ninth"
   authors: ["Tamsyn Muir"]
   series: "The Locked Tomb"
+  number: 1
   shelf: finished
   started: "2025-07-10"
   finished: "2025-07-14"
@@ -818,6 +880,7 @@
   title: "A Prayer for the Crown-Shy"
   authors: ["Becky Chambers"]
   series: "Monk & Robot"
+  number: 2
   shelf: finished
   started: "2024-01-16"
   finished: "2024-01-17"
@@ -837,6 +900,8 @@
 - id: legends-lattes
   title: "Legends & Lattes"
   authors: ["Travis Baldree"]
+  series: "Legends & Lattes"
+  number: 1
   shelf: finished
   started: "2023-12-26"
   finished: "2023-12-26"
@@ -884,6 +949,7 @@
   title: "Dungeon Crawler Carl"
   authors: ["Matt Dinniman"]
   series: "Dungeon Crawler Carl"
+  number: 1
   shelf: finished
   started: "2024-05"
   finished: "2024-05-02"
@@ -894,6 +960,7 @@
   title: "The Two-Faced Queen"
   authors: ["Nick Martell"]
   series: "The Legacy of the Mercenary Kings"
+  number: 2
   shelf: finished
   started: "2024-02-15"
   finished: "2024-02-18"
@@ -904,6 +971,7 @@
   title: "The Kingdom of Liars"
   authors: ["Nick Martell"]
   series: "The Legacy of the Mercenary Kings"
+  number: 1
   shelf: finished
   started: "2024-02-15"
   finished: "2024-02-15"
@@ -914,6 +982,7 @@
   title: "The Engineer"
   authors: ["Will Wight"]
   series: "The Last Horizon"
+  number: 2
   shelf: finished
   started: "2024-02-11"
   finished: "2024-02-13"
@@ -924,6 +993,7 @@
   title: "The Captain"
   authors: ["Will Wight"]
   series: "The Last Horizon"
+  number: 1
   shelf: finished
   started: "2024-02-10"
   finished: "2024-02-11"
@@ -944,6 +1014,8 @@
 - id: the-toll
   title: "The Toll"
   authors: ["Neal Shusterman"]
+  series: "Arc of a Scythe"
+  number: 3
   shelf: finished
   started: "2024-01-20"
   finished: "2024-01-23"
@@ -953,6 +1025,8 @@
 - id: thunderhead
   title: "Thunderhead"
   authors: ["Neal Shusterman"]
+  series: "Arc of a Scythe"
+  number: 2
   shelf: finished
   started: "2024-01-20"
   finished: "2024-01-20"
@@ -962,6 +1036,8 @@
 - id: scythe
   title: "Scythe"
   authors: ["Neal Shusterman"]
+  series: "Arc of a Scythe"
+  number: 1
   shelf: finished
   finished: "2024-01-20"
   pages: 435
@@ -971,6 +1047,7 @@
   title: "Nona the Ninth"
   authors: ["Tamsyn Muir"]
   series: "The Locked Tomb"
+  number: 3
   shelf: finished
   finished: "2025-09-07"
   pages: 496
@@ -989,6 +1066,7 @@
   title: "Harrow the Ninth"
   authors: ["Tamsyn Muir"]
   series: "The Locked Tomb"
+  number: 2
   shelf: finished
   finished: "2025-07-14"
   pages: 512
@@ -998,6 +1076,7 @@
   title: "The Voyage of the Forgotten"
   authors: ["Nick Martell"]
   series: "The Legacy of the Mercenary Kings"
+  number: 3
   shelf: finished
   finished: "2024-02-22"
   pages: 592
@@ -1035,6 +1114,7 @@
   title: "The Strength of the Few"
   authors: ["James Islington"]
   series: "Hierarchy"
+  number: 2
   shelf: finished
   started: "2025-11-12"
   finished: "2025-11-16"
@@ -1044,6 +1124,8 @@
 - id: fugitive-telemetry
   title: "Fugitive Telemetry"
   authors: ["Martha Wells"]
+  series: "The Murderbot Diaries"
+  number: 6
   shelf: finished
   started: "2024-03"
   finished: "2024-03-02"
@@ -1054,6 +1136,7 @@
   title: "Exit Strategy"
   authors: ["Martha Wells"]
   series: "The Murderbot Diaries"
+  number: 4
   shelf: finished
   started: "2024-02-28"
   finished: "2024-02-28"
@@ -1064,6 +1147,7 @@
   title: "Network Effect"
   authors: ["Martha Wells"]
   series: "The Murderbot Diaries"
+  number: 5
   shelf: finished
   started: "2024-02-28"
   finished: "2024-03-01"
@@ -1073,6 +1157,8 @@
 - id: rogue-protocol
   title: "Rogue Protocol"
   authors: ["Martha Wells"]
+  series: "The Murderbot Diaries"
+  number: 3
   shelf: finished
   started: "2024-02-28"
   finished: "2024-02-28"
@@ -1083,6 +1169,7 @@
   title: "Artificial Condition"
   authors: ["Martha Wells"]
   series: "The Murderbot Diaries"
+  number: 2
   shelf: finished
   started: "2024-02-28"
   finished: "2024-02-28"
@@ -1093,6 +1180,7 @@
   title: "All Systems Red"
   authors: ["Martha Wells"]
   series: "The Murderbot Diaries"
+  number: 1
   shelf: finished
   started: "2024-02-27"
   finished: "2024-02-28"
@@ -1131,6 +1219,7 @@
   title: "The Blade Itself"
   authors: ["Joe Abercrombie"]
   series: "The First Law"
+  number: 1
   shelf: finished
   started: "2024-03-30"
   finished: "2024-04-04"
@@ -1140,6 +1229,8 @@
 - id: dune-messiah
   title: "Dune Messiah"
   authors: ["Frank Herbert"]
+  series: "Dune"
+  number: 2
   shelf: finished
   started: "2024-03-24"
   finished: "2024-03-24"
@@ -1149,6 +1240,8 @@
 - id: dune
   title: "Dune"
   authors: ["Frank Herbert"]
+  series: "Dune"
+  number: 1
   shelf: finished
   started: "2024-03-07"
   finished: "2024-03-20"
@@ -1159,6 +1252,7 @@
   title: "Gleanings: Stories from the Arc of a Scythe"
   authors: ["Neal Shusterman"]
   series: "Arc of a Scythe"
+  number: 3.5
   shelf: finished
   started: "2024-03-06"
   finished: "2024-03-07"
@@ -1169,6 +1263,7 @@
   title: "System Collapse"
   authors: ["Martha Wells"]
   series: "The Murderbot Diaries"
+  number: 7
   shelf: finished
   started: "2024-03-02"
   finished: "2024-03-06"
@@ -1223,6 +1318,8 @@
 - id: the-perfect-run
   title: "The Perfect Run"
   authors: ["Maxime J. Durand"]
+  series: "The Perfect Run"
+  number: 1
   shelf: finished
   started: "2026-03-17"
   finished: "2026-03-22"
@@ -1233,6 +1330,7 @@
   title: "All These Worlds"
   authors: ["Dennis E. Taylor"]
   series: "Bobiverse"
+  number: 3
   shelf: finished
   started: "2024-04-27"
   finished: "2024-04-28"
@@ -1243,6 +1341,7 @@
   title: "We Are Legion (We Are Bob)"
   authors: ["Dennis E. Taylor"]
   series: "Bobiverse"
+  number: 1
   shelf: finished
   started: "2024-04-24"
   finished: "2024-04-25"
@@ -1253,6 +1352,7 @@
   title: "Last Argument of Kings"
   authors: ["Joe Abercrombie"]
   series: "The First Law"
+  number: 3
   shelf: finished
   started: "2024-04-18"
   finished: "2024-04-22"
@@ -1262,6 +1362,8 @@
 - id: before-they-are-hanged
   title: "Before They Are Hanged"
   authors: ["Joe Abercrombie"]
+  series: "The First Law"
+  number: 2
   shelf: finished
   started: "2024-04-04"
   finished: "2024-04-18"
@@ -1271,6 +1373,8 @@
 - id: the-perfect-run-iii
   title: "The Perfect Run III"
   authors: ["Maxime J. Durand"]
+  series: "The Perfect Run"
+  number: 3
   shelf: finished
   finished: "2026-03-22"
   pages: 656
@@ -1279,6 +1383,8 @@
 - id: the-perfect-run-ii
   title: "The Perfect Run II"
   authors: ["Maxime J. Durand"]
+  series: "The Perfect Run"
+  number: 2
   shelf: finished
   finished: "2026-03-22"
   pages: 653
@@ -1289,6 +1395,7 @@
   subtitle: "The Sun Eater: Book One"
   authors: ["Christopher Ruocchio"]
   series: "The Sun Eater"
+  number: 1
   shelf: finished
   started: "2025-12-20"
   finished: "2026-02-24"
@@ -1308,6 +1415,7 @@
   title: "The Eye of the Bedlam Bride"
   authors: ["Matt Dinniman"]
   series: "Dungeon Crawler Carl"
+  number: 6
   shelf: finished
   started: "2024-05-07"
   finished: "2024-05-10"
@@ -1318,6 +1426,7 @@
   title: "The Butcher’s Masquerade"
   authors: ["Matt Dinniman"]
   series: "Dungeon Crawler Carl"
+  number: 5
   shelf: finished
   finished: "2024-05-07"
   pages: 732
@@ -1327,6 +1436,7 @@
   title: "The Gate of the Feral Gods"
   authors: ["Matt Dinniman"]
   series: "Dungeon Crawler Carl"
+  number: 4
   shelf: finished
   started: "2024-05-04"
   finished: "2024-05-07"
@@ -1337,6 +1447,7 @@
   title: "The Dungeon Anarchist’s Cookbook"
   authors: ["Matt Dinniman"]
   series: "Dungeon Crawler Carl"
+  number: 3
   shelf: finished
   started: "2024-05-03"
   finished: "2024-05-04"
@@ -1347,6 +1458,7 @@
   title: "Carl’s Doomsday Scenario"
   authors: ["Matt Dinniman"]
   series: "Dungeon Crawler Carl"
+  number: 2
   shelf: finished
   started: "2024-05-02"
   finished: "2024-05-03"
@@ -1357,6 +1469,7 @@
   title: "Heaven’s River"
   authors: ["Dennis E. Taylor"]
   series: "Bobiverse"
+  number: 4
   shelf: finished
   finished: "2024-05-01"
   isbn: "B088C51F5H"
@@ -1365,6 +1478,7 @@
   title: "For We Are Many"
   authors: ["Dennis E. Taylor"]
   series: "Bobiverse"
+  number: 2
   shelf: finished
   started: "2024-04-25"
   finished: "2024-04-27"
@@ -1390,6 +1504,7 @@
   title: "Sunbringer"
   authors: ["Hannah Kaner"]
   series: "Fallen Gods"
+  number: 2
   shelf: did-not-finish
   started: "2026-06-24"
   pages: 304
@@ -1400,6 +1515,7 @@
   subtitle: "The Sun Eater: Book Two"
   authors: ["Christopher Ruocchio"]
   series: "The Sun Eater"
+  number: 2
   shelf: did-not-finish
   started: "2026-04-11"
   pages: 688

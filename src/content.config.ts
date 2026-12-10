@@ -23,6 +23,7 @@ const books = defineCollection({
     subtitle: z.string().optional(),
     authors: z.array(z.string()).min(1),
     series: z.string().optional(),
+    number: z.number().positive().optional(),
     shelf: z.enum(["reading", "finished", "did-not-finish"]),
     started: readingDate.optional(),
     finished: readingDate.optional(),
