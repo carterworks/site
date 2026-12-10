@@ -111,11 +111,17 @@ const covers = await Promise.all(
       for (const { isIntersecting, target } of entries) {
         if (!isIntersecting || !(target instanceof BookCover)) continue;
         onScreen.unobserve(target);
-        void target.show();
+        sized.observe(target);
       }
     },
     { rootMargin: "25% 0px" },
   );
+
+  const sized = new ResizeObserver((entries) => {
+    for (const { contentBoxSize, target } of entries) {
+      if (target instanceof BookCover) target.fit(contentBoxSize[0].inlineSize);
+    }
+  });
 
   // Without hover, a cover shows itself as it passes the middle of the screen.
   const hoverless = matchMedia("(hover: none)");
@@ -141,6 +147,8 @@ const covers = await Promise.all(
   class BookCover extends HTMLElement {
     #canvas = this.querySelector("emulated-canvas");
     #cover = this.querySelector<HTMLImageElement>("img.cover");
+    #columns = Number(this.#canvas?.dataset.width);
+    #size = 0;
     #lit = false;
 
     connectedCallback() {
@@ -153,13 +161,21 @@ const covers = await Promise.all(
     disconnectedCallback() {
       shown.delete(this);
       onScreen.unobserve(this);
+      sized.unobserve(this);
       centred.unobserve(this);
+    }
+
+    fit(size: number) {
+      const first = this.#size === 0;
+      this.#size = size;
+      if (first) void this.show();
+      else if (this.#fit()) this.#draw();
     }
 
     /** Panels are costly to set up, so only those coming into view are. */
     async show() {
-      const canvas = this.#canvas;
-      if (!this.isConnected || canvas === null || !this.#style()) return;
+      if (!this.isConnected || !this.#style()) return;
+      const canvas = this.#canvas!;
       canvas.hidden = false;
       canvas.present();
       shown.add(this);
@@ -187,15 +203,38 @@ const covers = await Promise.all(
         if (value === null) canvas.removeAttribute(name);
         else canvas.setAttribute(name, value);
       }
-      const gap = look["data-gap"];
-      canvas.style.setProperty(
-        "--emulated-canvas-scale",
-        `calc((100cqi + ${gap}px) / ${canvas.width} - ${gap}px)`,
-      );
       canvas.style.setProperty(
         "--emulated-canvas-gap-color",
         backdrop.gapColor,
       );
+      this.#fit();
+      return true;
+    }
+
+    /**
+     * Cells a whole number of pixels across, as many as fit the tile, about
+     * the columns asked for. At a fractional size the browser rounds the gaps
+     * and the pixels under them differently, and they drift out of line.
+     * A canvas keeps the bitmap it was first drawn at, so a new column count
+     * takes a new canvas. Returns whether it did, as that one is blank.
+     */
+    #fit() {
+      const canvas = this.#canvas;
+      if (canvas === null) return false;
+      const gap = Number(canvas.dataset.gap ?? 0);
+      const stride = Math.max(
+        gap + 1,
+        Math.round((this.#size + gap) / this.#columns),
+      );
+      canvas.style.setProperty("--emulated-canvas-scale", `${stride - gap}px`);
+      const columns = Math.floor((this.#size + gap) / stride);
+      canvas.dataset.width = `${columns}`;
+      canvas.dataset.height = `${columns}`;
+      if (canvas.width === columns) return false;
+      const fresh = canvas.cloneNode() as typeof canvas;
+      canvas.replaceWith(fresh);
+      this.#canvas = fresh;
+      fresh.present();
       return true;
     }
 
@@ -233,9 +272,16 @@ const covers = await Promise.all(
           ? "rgb(255 255 255 / 0.62)"
           : `rgb(0 0 0 / ${look.paletteBase ? 0.62 : 0.45})`;
       context.fillRect(0, 0, size, size);
-      const height = size * 0.78;
-      const width = (height * cover.naturalWidth) / cover.naturalHeight;
-      context.drawImage(cover, (size - width) / 2, (size - height) / 2, width, height);
+      context.imageSmoothingQuality = "high";
+      const height = Math.round(size * 0.78);
+      const width = Math.round((height * cover.naturalWidth) / cover.naturalHeight);
+      context.drawImage(
+        cover,
+        Math.floor((size - width) / 2),
+        Math.floor((size - height) / 2),
+        width,
+        height,
+      );
       const image = context.getImageData(0, 0, size, size);
       const pixels = image.data;
       let low = 255;
@@ -318,7 +364,8 @@ const covers = await Promise.all(
 
   emulated-canvas {
     position: relative;
-    place-self: start;
+    /* The cells fit the tile to within one, and the rest is more gap. */
+    outline: 1rem solid var(--emulated-canvas-gap-color);
 
     a:is(:hover, :focus-visible) &,
     [data-revealed] > & {
