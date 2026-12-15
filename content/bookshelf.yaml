@@ -1,3 +1,21 @@
+- id: not-till-we-are-lost-bobiverse-book-5
+  title: "Not Till We Are Lost: Bobiverse, Book 5"
+  authors: ["Dennis E. Taylor"]
+  series: "Bobiverse"
+  shelf: finished
+  finished: "2026-12-15"
+  pages: 11
+  isbn: "4rxS6fVQ8M"
+  fable: "https://fable.co/book/not-till-we-are-lost-bobiverse-book-5-by-dennis-e-taylor-4rxS6fVQ8M"
+- id: the-infinite-extent
+  title: "The Infinite Extent"
+  authors: ["Dennis E. Taylor"]
+  series: "Bobiverse"
+  shelf: reading
+  started: "2026-12-11"
+  pages: 8
+  isbn: "B0H8T5TBBS"
+  fable: "https://fable.co/book/the-infinite-extent-by-dennis-e-taylor-B0H8T5TBBS"
 - id: extra-focus-the-quick-start-guide-to-adult-adhd
   title: "Extra Focus: The Quick Start Guide to Adult ADHD"
   authors: ["Jesse J. Anderson"]

@@ -1,3 +1,11 @@
+- id: outer-wilds
+  title: "Outer Wilds"
+  hours: 2.5
+  platform: "Steam"
+  lastPlayed: "2026-12-12"
+  played:
+    "2026": { hours: 2.5, last: "2026-12-12" }
+  steam: "https://store.steampowered.com/app/753640/"
 - id: big-walk
   title: "Big Walk"
   hours: 29.0
