@@ -1,3 +1,12 @@
+- id: skyward
+  title: "Skyward"
+  authors: ["Brandon Sanderson"]
+  series: "Skyward"
+  shelf: reading
+  started: "2026-12-20"
+  pages: 528
+  isbn: "9780399555794"
+  fable: "https://fable.co/book/skyward-by-brandon-sanderson-9780399555794"
 - id: not-till-we-are-lost-bobiverse-book-5
   title: "Not Till We Are Lost: Bobiverse, Book 5"
   authors: ["Dennis E. Taylor"]
@@ -11,8 +20,9 @@
   title: "The Infinite Extent"
   authors: ["Dennis E. Taylor"]
   series: "Bobiverse"
-  shelf: reading
+  shelf: finished
   started: "2026-12-11"
+  finished: "2026-12-16"
   pages: 8
   isbn: "B0H8T5TBBS"
   fable: "https://fable.co/book/the-infinite-extent-by-dennis-e-taylor-B0H8T5TBBS"
