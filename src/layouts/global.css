@@ -7,7 +7,20 @@
     box-sizing: border-box;
   }
   :where(h1, h2, h3, h4, h5) {
-    font-size: initial;
+    font-size: inherit;
+  }
+  /* A browser shrinks its default monospace face; naming another first stops it. */
+  :where(code, kbd, pre, samp) {
+    font-family: ui-monospace, monospace;
+    font-size: inherit;
+  }
+  /* The font's own raised figures, where a browser can use them, need no smaller text. */
+  @supports (font-variant-position: super) {
+    :where(sup) {
+      font-size: inherit;
+      font-variant-position: super;
+      vertical-align: baseline;
+    }
   }
   :where(img, svg, video) {
     max-inline-size: 100%;
@@ -130,5 +143,4 @@ input:focus-visible {
 }
 a[href^="http"]:not(:has(img))::after {
   content: "↗" / "";
-  font-size: 0.8em;
 }
