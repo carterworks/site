@@ -97,13 +97,17 @@
 
   accent-color: var(--color-accent);
   scrollbar-color: var(--color-accent) transparent;
-  /* Keeps the page where it is between one that scrolls and one that doesn't. */
-  scrollbar-gutter: stable;
   /* Four lines, so what a link jumps to clears the sticky header. */
   scroll-padding-block-start: calc(var(--size-lg) * 2);
 
   @media (pointer: coarse) {
     --size-target: 2.75rem;
+  }
+
+  /* Keeps the page where it is between one that scrolls and one that doesn't.
+     Wider than this, the body balances the scrollbar instead. */
+  @media (width < 52rem) {
+    scrollbar-gutter: stable;
   }
 }
 body {
@@ -121,6 +125,12 @@ body {
     [content-end] minmax(var(--size-md), auto);
   align-content: start;
   justify-content: center;
+
+  /* The scrollbar's width, or nothing without one, so the column is centred in
+     the window on every page. */
+  @media (width >= 52rem) {
+    padding-inline-start: calc(100vw - 100%);
+  }
 
   > * {
     grid-column: content;
