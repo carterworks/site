@@ -72,7 +72,7 @@
 
   /* All space is a quarter, a half, one or two lines of text, in rem: in lh a
      step would change size with the text of whatever used it. */
-  --line-height: 1.3;
+  --line-height: 1.5;
   --size-xs: calc(var(--line-height) * 0.25rem);
   --size-sm: calc(var(--line-height) * 0.5rem);
   --size-md: calc(var(--line-height) * 1rem);
