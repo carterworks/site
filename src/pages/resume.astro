@@ -29,7 +29,7 @@ import BaseLayout from "../layouts/BaseLayout.astro";
       >
       <span
         ><a href="https://www.linkedin.com/in/thatcartermcbride/"
-          >linkedin.com/in/thatcartermcbride</a
+          >linkedin.com/in/<wbr />thatcartermcbride</a
         ></span
       >
     </p>
@@ -215,6 +215,17 @@ import BaseLayout from "../layouts/BaseLayout.astro";
   .contact span,
   .nowrap {
     white-space: nowrap;
+  }
+
+  /* The one place an address may break, and only where it must. */
+  .contact wbr {
+    display: none;
+  }
+
+  @media screen and (width < 24rem) {
+    .contact wbr {
+      display: revert;
+    }
   }
 
   .skills p + p {
