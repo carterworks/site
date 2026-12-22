@@ -84,6 +84,8 @@
 
   accent-color: var(--color-accent);
   scrollbar-color: var(--color-accent) transparent;
+  /* Keeps the page where it is between one that scrolls and one that doesn't. */
+  scrollbar-gutter: stable;
 }
 body {
   background-color: var(--color-bg);

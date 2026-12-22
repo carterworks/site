@@ -7,3 +7,10 @@ import PlayToolbar from "../components/play-toolbar/PlayToolbar.astro";
   <meta slot="head" name="robots" content="noindex" />
   <PlayToolbar />
 </BaseLayout>
+
+<style is:global>
+  /* It never scrolls, so the backdrop takes the scrollbar's width too. */
+  html:root {
+    scrollbar-gutter: auto;
+  }
+</style>
