@@ -147,7 +147,6 @@ const displays = schemes.map((scheme): [string, string, string[]] => [
   main,
   header {
     background: var(--color-bg);
-    border-radius: var(--size-sm);
     /* The inline padding holds the hanging list markers; the matching negative
        margin keeps the text on its original column. The roomier value applies
        once the body gutters are wide enough to absorb it. */
@@ -166,8 +165,6 @@ const displays = schemes.map((scheme): [string, string, string[]] => [
 
   header {
     align-items: center;
-    border-start-start-radius: 0;
-    border-start-end-radius: 0;
     container-name: sticky-header;
     container-type: scroll-state;
     display: flex;
