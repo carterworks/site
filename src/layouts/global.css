@@ -120,6 +120,14 @@ body {
     grid-column: content;
   }
 }
+a {
+  color: inherit;
+  text-decoration-color: var(--color-accent);
+  text-underline-offset: 0.2em;
+}
+a:hover {
+  text-decoration-color: currentColor;
+}
 input {
   background: var(--color-bg);
   border: 1px solid currentColor;
