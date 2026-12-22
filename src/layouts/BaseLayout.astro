@@ -165,12 +165,16 @@ const displays = schemes.map((scheme): [string, string, string[]] => [
 
   header {
     align-items: center;
+    border-start-start-radius: 0;
+    border-start-end-radius: 0;
     container-name: sticky-header;
     container-type: scroll-state;
     display: flex;
     justify-content: space-between;
+    /* It rests where it sticks, so a page opened from partway down another
+       never moves it. */
     position: sticky;
-    top: var(--size-sm);
+    top: 0;
     z-index: 1;
   }
 

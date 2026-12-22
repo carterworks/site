@@ -286,14 +286,14 @@ import BaseLayout from "../layouts/BaseLayout.astro";
       color-scheme: light;
     }
 
-    /* The site's body is a viewport-high grid that centres its content, and
-       Chromium still honours that centring on a block container. */
+    /* The site's body is a viewport-high grid with a gap at its foot, which
+       could push the page onto a second sheet. */
     :global(body) {
       background: none;
       color: #000;
       display: block;
       min-height: 0;
-      place-content: normal;
+      padding: 0;
       container-type: inline-size;
     }
 
