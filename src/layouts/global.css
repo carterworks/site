@@ -136,6 +136,9 @@ input {
   font: inherit;
   padding: var(--size-xs) var(--size-sm);
 }
+input::placeholder {
+  color: color-mix(in oklab, var(--color-text) 75%, var(--color-bg));
+}
 input:focus-visible {
   outline: 2px solid currentColor;
   outline-offset: 2px;
