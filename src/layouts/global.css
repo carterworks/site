@@ -97,8 +97,8 @@
 
   accent-color: var(--color-accent);
   scrollbar-color: var(--color-accent) transparent;
-  /* Four lines, so what a link jumps to clears the sticky header. */
-  scroll-padding-block-start: calc(var(--size-lg) * 2);
+  /* Keeps what a link jumps to off the window's very edge. */
+  scroll-padding-block-start: var(--size-md);
 
   @media (pointer: coarse) {
     --size-target: 2.75rem;
@@ -118,7 +118,7 @@ body {
   font-optical-sizing: auto;
   line-height: var(--line-height);
   min-height: var(--size-screen);
-  padding-block-end: var(--size-md);
+  padding-block: var(--size-lg) var(--size-md);
   display: grid;
   grid-template-columns:
     minmax(var(--size-md), auto) [content-start] minmax(0, var(--size-prose))
@@ -126,9 +126,15 @@ body {
   align-content: start;
   justify-content: center;
 
-  /* The scrollbar's width, or nothing without one, so the column is centred in
-     the window on every page. */
   @media (width >= 52rem) {
+    /* Half the height of the homepage, its header included, which centres it
+       in the window. Every page starts there, so the header never moves; if
+       the homepage gains or loses lines, measure it again. */
+    --home-half: 14.6875rem;
+
+    padding-block-start: max(var(--size-md), 50svh - var(--home-half));
+    /* The scrollbar's width, or nothing without one, so the column is centred
+       in the window on every page. */
     padding-inline-start: calc(100vw - 100%);
   }
 
