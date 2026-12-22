@@ -20,6 +20,7 @@ vi.mock("@carterworks/pixel-backdrop/toys", () => ({
 }));
 
 const markup = `
+  <a class="skip-link" href="#content">Skip to content</a>
   <a href="/blog/post/">Article on this page</a>
   <a href="https://example.com/reference">External reference</a>
   <command-bar>

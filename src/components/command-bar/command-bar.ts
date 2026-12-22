@@ -117,7 +117,9 @@ class CommandBarElement extends HTMLElement {
     const rebuildPageLinks = () => {
       pageLinks.replaceChildren();
       const sourceLinks = [
-        ...document.querySelectorAll<HTMLAnchorElement>("body a[href]"),
+        ...document.querySelectorAll<HTMLAnchorElement>(
+          "body a[href]:not(.skip-link)",
+        ),
       ].filter((link) => !this.contains(link));
       const sitemapLinks = [
         ...this.querySelectorAll<HTMLAnchorElement>("[data-sitemap]"),

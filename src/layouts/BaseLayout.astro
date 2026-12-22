@@ -112,6 +112,7 @@ const displays = schemes.map((scheme): [string, string, string[]] => [
       ) : (
         <div class="stack">
           <header>
+            <a class="skip-link" href="#content">Skip to content</a>
             <a href="/">
               <strong>
                 <InlineAvatar
@@ -126,7 +127,7 @@ const displays = schemes.map((scheme): [string, string, string[]] => [
             </a>
             <CommandBar />
           </header>
-          <main class={className}>
+          <main id="content" class={className} tabindex="-1">
             <slot />
           </main>
         </div>
@@ -177,6 +178,30 @@ const displays = schemes.map((scheme): [string, string, string[]] => [
     top: 0;
     view-transition-name: site-header;
     z-index: 1;
+  }
+
+  main:focus {
+    outline: none;
+  }
+
+  /* Wide enough to cover the name it opens over. */
+  .skip-link {
+    align-content: center;
+    background: var(--color-bg);
+    inset: 0 auto 0 0;
+    outline-offset: -2px;
+    padding-inline: var(--size-lg);
+    position: absolute;
+    z-index: 1;
+  }
+
+  .skip-link:not(:focus) {
+    block-size: 1px;
+    clip-path: inset(50%);
+    inline-size: 1px;
+    overflow: hidden;
+    padding: 0;
+    white-space: nowrap;
   }
 
   header strong {
