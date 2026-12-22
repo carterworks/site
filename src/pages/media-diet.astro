@@ -147,6 +147,7 @@ const kinds = [
     position: absolute;
     inline-size: 1px;
     block-size: 1px;
+    min-block-size: 0;
     margin: 0;
     padding: 0;
     border: 0;
@@ -157,6 +158,9 @@ const kinds = [
 
   .filters label,
   .filters button {
+    display: inline-flex;
+    align-items: center;
+    min-block-size: var(--size-target);
     padding: var(--size-xs) var(--size-sm);
     border: 1px solid currentColor;
     background: transparent;

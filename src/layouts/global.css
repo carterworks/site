@@ -77,6 +77,8 @@
   --size-sm: calc(var(--line-height) * 0.5rem);
   --size-md: calc(var(--line-height) * 1rem);
   --size-lg: calc(var(--line-height) * 2rem);
+  /* The least height of a control: wide enough for a pointer, or a fingertip. */
+  --size-target: 1.5rem;
   --size-screen: 100svh;
   --size-prose: 65ch;
 
@@ -99,6 +101,10 @@
   scrollbar-gutter: stable;
   /* Four lines, so what a link jumps to clears the sticky header. */
   scroll-padding-block-start: calc(var(--size-lg) * 2);
+
+  @media (pointer: coarse) {
+    --size-target: 2.75rem;
+  }
 }
 body {
   background-color: var(--color-bg);
@@ -134,6 +140,7 @@ input {
   border-radius: 0;
   color: inherit;
   font: inherit;
+  min-block-size: var(--size-target);
   padding: var(--size-xs) var(--size-sm);
 }
 input::placeholder {

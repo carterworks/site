@@ -228,6 +228,7 @@ const sitemapPages = [
     background: transparent;
     display: block;
     inline-size: 100%;
+    min-block-size: var(--size-target);
     padding: var(--size-xs) var(--size-sm);
     text-align: start;
   }
@@ -249,6 +250,8 @@ const sitemapPages = [
     display: grid;
     gap: var(--size-sm);
     grid-template-columns: minmax(0, 1fr) auto;
+    min-block-size: var(--size-target);
+    align-content: center;
     padding: var(--size-xs) var(--size-sm);
     text-align: start;
     text-decoration: none;
