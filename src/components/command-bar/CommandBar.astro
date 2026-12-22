@@ -170,8 +170,9 @@ const sitemapPages = [
     align-items: center;
     color: var(--color-text);
     display: flex;
+    flex: 0 1 12rem;
     font-weight: 400;
-    gap: var(--size-sm);
+    min-inline-size: 0;
   }
 
   dialog :is(button, input) {
@@ -186,7 +187,7 @@ const sitemapPages = [
 
   .command-trigger {
     anchor-name: --command-trigger;
-    inline-size: min(12rem, 50vw);
+    inline-size: 100%;
   }
 
   .command-label {

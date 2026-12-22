@@ -154,7 +154,7 @@ const displays = schemes.map((scheme): [string, string, string[]] => [
        are wide enough to absorb it. */
     margin-inline: calc(var(--size-sm) * -1);
     padding-block: var(--size-sm);
-    padding-inline: var(--size-md);
+    padding-inline: var(--size-sm);
   }
 
   @media (min-width: 48rem) {
@@ -170,6 +170,7 @@ const displays = schemes.map((scheme): [string, string, string[]] => [
     container-name: sticky-header;
     container-type: scroll-state;
     display: flex;
+    gap: var(--size-sm);
     justify-content: space-between;
     /* It rests where it sticks, so a page opened from partway down another
        never moves it. */
@@ -206,6 +207,7 @@ const displays = schemes.map((scheme): [string, string, string[]] => [
   .home {
     align-content: center;
     display: block;
+    flex: none;
     min-block-size: var(--size-target);
     white-space: nowrap;
   }
