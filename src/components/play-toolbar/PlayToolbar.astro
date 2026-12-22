@@ -38,11 +38,11 @@
     display: flex;
     flex-wrap: wrap;
     font-size: 0.8125rem;
-    gap: var(--size-2xs);
+    gap: var(--size-xs);
     inline-size: fit-content;
     inset: max(var(--size-sm), env(safe-area-inset-top)) var(--size-sm) auto;
     margin-inline: auto;
-    padding: var(--size-2xs);
+    padding: var(--size-xs);
     position: fixed;
     z-index: 1;
   }
@@ -122,7 +122,7 @@
   }
 
   .notes {
-    inset: calc(100% + var(--size-2xs)) 0 auto;
+    inset: calc(100% + var(--size-xs)) 0 auto;
     pointer-events: none;
     position: absolute;
     text-align: center;
@@ -132,8 +132,8 @@
     background: var(--color-bg);
     border-radius: var(--size-xs);
     inline-size: fit-content;
-    margin: 0 auto var(--size-2xs);
-    padding: var(--size-2xs) var(--size-xs);
+    margin: 0 auto var(--size-xs);
+    padding: var(--size-xs) var(--size-xs);
   }
 
   .notes p:empty,
@@ -156,7 +156,7 @@
     inset: auto var(--size-sm) max(var(--size-sm), env(safe-area-inset-bottom))
       auto;
     justify-items: end;
-    padding: var(--size-2xs) var(--size-xs);
+    padding: var(--size-xs) var(--size-xs);
     position: fixed;
   }
 

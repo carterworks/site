@@ -70,15 +70,13 @@
 :root {
   color-scheme: light dark;
 
-  --spacer: 0.25lh;
-  --size-2xs: calc(var(--spacer) * 0.5);
-  --size-xs: calc(var(--spacer) * 1);
-  --size-sm: calc(var(--spacer) * 2);
-  --size-md: calc(var(--spacer) * 4);
-  --size-lg: calc(var(--size-md) * 2);
-  --size-xl: calc(var(--size-md) * 4);
-  --size-2xl: calc(var(--size-xl) * 2);
-  --size-3xl: calc(var(--size-2xl) * 2);
+  /* All space is a quarter, a half, one or two lines of text, in rem: in lh a
+     step would change size with the text of whatever used it. */
+  --line-height: 1.3;
+  --size-xs: calc(var(--line-height) * 0.25rem);
+  --size-sm: calc(var(--line-height) * 0.5rem);
+  --size-md: calc(var(--line-height) * 1rem);
+  --size-lg: calc(var(--line-height) * 2rem);
   --size-screen: 100svh;
   --size-prose: 65ch;
 
@@ -108,7 +106,7 @@ body {
 
   font-family: "InterVariable", sans-serif;
   font-optical-sizing: auto;
-  line-height: 1.3;
+  line-height: var(--line-height);
   min-height: var(--size-screen);
   padding-block-end: var(--size-md);
   display: grid;
@@ -135,11 +133,18 @@ input:focus-visible {
   outline-offset: 2px;
 }
 :is(ol, ul) > li + li {
-  /* match the line-height on the body */
-  margin-block-start: calc(1lh - 1em);
+  margin-block-start: var(--size-xs);
 }
 .stack > * + * {
-  margin-block-start: var(--flow-space, var(--size-md, 1lh));
+  margin-block-start: var(--flow-space, var(--size-md));
+}
+/* Every heading is the size of the text, so space shows its level and what it
+   heads. */
+.stack > * + :is(h1, h2) {
+  margin-block-start: var(--size-lg);
+}
+.stack > :is(h1, h2, h3) + :not(h1, h2, h3) {
+  margin-block-start: var(--size-sm);
 }
 a[href^="http"]:not(:has(img))::after {
   content: "↗" / "";

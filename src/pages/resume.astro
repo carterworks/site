@@ -191,8 +191,6 @@ import BaseLayout from "../layouts/BaseLayout.astro";
 
 <style>
   :global(.resume) {
-    --flow-space: var(--size-sm);
-
     display: grid;
     gap: var(--size-md);
   }
@@ -263,6 +261,10 @@ import BaseLayout from "../layouts/BaseLayout.astro";
 
   li {
     text-wrap: pretty;
+  }
+
+  li + li {
+    margin-block-start: calc(1lh - 1em);
   }
 
   a {

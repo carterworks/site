@@ -43,13 +43,29 @@ const description = getPostDescription(entry);
         padding-inline-start: var(--size-xs);
       }
 
+      article pre {
+        padding: var(--size-sm);
+      }
+
       article :is(ul, ol) :is(ul, ol) {
-        padding-inline-start: 1.5em;
+        padding-inline-start: var(--size-md);
+      }
+
+      article li > :is(ul, ol) {
+        margin-block-start: var(--size-xs);
+      }
+
+      article :is(blockquote, li) > * + p {
+        margin-block-start: var(--size-md);
+      }
+
+      article .footnotes > * + * {
+        margin-block-start: var(--size-sm);
       }
     </style>
   </Fragment>
   <article class:list={["stack", remarkPluginFrontmatter.articleClass]}>
-    <header class="stack">
+    <header>
       <h1>
         {entry.data.draft && "Rough Draft: "}{title}
       </h1>
