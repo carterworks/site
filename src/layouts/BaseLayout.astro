@@ -178,6 +178,10 @@ const displays = schemes.map((scheme): [string, string, string[]] => [
     z-index: 1;
   }
 
+  header strong {
+    white-space: nowrap;
+  }
+
   header::after {
     background: linear-gradient(var(--color-bg), transparent);
     block-size: var(--size-lg);
