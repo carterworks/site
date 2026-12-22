@@ -147,9 +147,9 @@ const displays = schemes.map((scheme): [string, string, string[]] => [
   main,
   header {
     background: var(--color-bg);
-    /* The inline padding holds the hanging list markers; the matching negative
-       margin keeps the text on its original column. The roomier value applies
-       once the body gutters are wide enough to absorb it. */
+    /* The negative margin offsets the inline padding, so the text keeps the
+       column the grid gives it. The roomier value applies once the gutters
+       are wide enough to absorb it. */
     margin-inline: calc(var(--size-sm) * -1);
     padding-block: var(--size-sm);
     padding-inline: var(--size-md);
