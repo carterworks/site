@@ -86,6 +86,8 @@
   scrollbar-color: var(--color-accent) transparent;
   /* Keeps the page where it is between one that scrolls and one that doesn't. */
   scrollbar-gutter: stable;
+  /* Four lines, so what a link jumps to clears the sticky header. */
+  scroll-padding-block-start: calc(var(--size-lg) * 2);
 }
 body {
   background-color: var(--color-bg);
