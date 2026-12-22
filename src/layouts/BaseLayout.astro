@@ -140,7 +140,7 @@ const displays = schemes.map((scheme): [string, string, string[]] => [
 
 <style>
   /* The backdrop is a fixed layer at z-index 0; the content stacks above it. */
-  .stack {
+  :global(body) > .stack {
     position: relative;
     z-index: 1;
   }
