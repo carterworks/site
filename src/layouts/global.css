@@ -142,13 +142,10 @@ body {
     grid-column: content;
   }
 }
+/* The browser's own link blue, which is lighter in the dark themes. */
 a {
-  color: inherit;
-  text-decoration-color: var(--color-accent);
+  color: LinkText;
   text-underline-offset: 0.2em;
-}
-a:hover {
-  text-decoration-color: currentColor;
 }
 input {
   background: var(--color-bg);
