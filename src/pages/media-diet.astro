@@ -147,6 +147,7 @@ const kinds = [
     position: absolute;
     inline-size: 1px;
     block-size: 1px;
+    min-block-size: 0;
     margin: 0;
     padding: 0;
     border: 0;
@@ -157,9 +158,11 @@ const kinds = [
 
   .filters label,
   .filters button {
-    padding: var(--size-2xs) var(--size-sm);
+    display: inline-flex;
+    align-items: center;
+    min-block-size: var(--size-target);
+    padding: var(--size-xs) var(--size-sm);
     border: 1px solid currentColor;
-    border-radius: 999px;
     background: transparent;
     color: inherit;
     font: inherit;
@@ -231,17 +234,11 @@ const kinds = [
   /* A jump to a folded year targets this, inside the fold, so the browser opens it; the margin brings its summary into view. */
   .anchor {
     display: block;
-    scroll-margin-block-start: 6lh;
-  }
-
-  /* Clears the sticky site header. */
-  section > .stack {
-    scroll-margin-block-start: 4lh;
+    scroll-margin-block-start: 3lh;
   }
 
   .briefly {
     padding: var(--size-xs) var(--size-sm);
-    border-radius: var(--size-xs);
     background: color-mix(in srgb, var(--color-text) 8%, transparent);
   }
 

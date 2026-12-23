@@ -22,6 +22,8 @@ const metadata = pageMetadata ?? getPageMetadata(Astro.url.pathname);
 if (!metadata?.title)
   throw new Error(`Missing page title: ${Astro.url.pathname}`);
 const { title } = metadata;
+// The homepage has no heading but the name.
+const Name = metadata.id === "index" ? "h1" : "strong";
 const ogImage = new URL(`/og/${metadata.id}.webp`, Astro.site);
 const fediverseCreator = "@literallyacar@mastodon.social";
 const socialTitle = metadata.ogTitle ?? title;
@@ -112,8 +114,9 @@ const displays = schemes.map((scheme): [string, string, string[]] => [
       ) : (
         <div class="stack">
           <header>
-            <a href="/">
-              <strong view-transition-name="carter">
+            <a class="skip-link" href="#content">Skip to content</a>
+            <a class="home" href="/">
+              <Name>
                 <InlineAvatar
                   src="/assets/avatar-460.avif"
                   srcset="/assets/avatar-39.avif 39w, /assets/avatar-460.avif 460w"
@@ -122,11 +125,11 @@ const displays = schemes.map((scheme): [string, string, string[]] => [
                   height={39}
                   alt="A headshot of Carter"
                 />Carter McBride
-              </strong>
+              </Name>
             </a>
             <CommandBar />
           </header>
-          <main class={className}>
+          <main id="content" class={className} tabindex="-1">
             <slot />
           </main>
         </div>
@@ -137,7 +140,7 @@ const displays = schemes.map((scheme): [string, string, string[]] => [
 
 <style>
   /* The backdrop is a fixed layer at z-index 0; the content stacks above it. */
-  .stack {
+  :global(body) > .stack {
     position: relative;
     z-index: 1;
   }
@@ -146,13 +149,12 @@ const displays = schemes.map((scheme): [string, string, string[]] => [
   main,
   header {
     background: var(--color-bg);
-    border-radius: var(--size-sm);
-    /* The inline padding holds the hanging list markers; the matching negative
-       margin keeps the text on its original column. The roomier value applies
-       once the body gutters are wide enough to absorb it. */
+    /* The negative margin offsets the inline padding, so the text keeps the
+       column the grid gives it. The roomier value applies once the gutters
+       are wide enough to absorb it. */
     margin-inline: calc(var(--size-sm) * -1);
     padding-block: var(--size-sm);
-    padding-inline: var(--size-md);
+    padding-inline: var(--size-sm);
   }
 
   @media (min-width: 48rem) {
@@ -165,28 +167,49 @@ const displays = schemes.map((scheme): [string, string, string[]] => [
 
   header {
     align-items: center;
-    container-name: sticky-header;
-    container-type: scroll-state;
     display: flex;
+    gap: var(--size-sm);
     justify-content: space-between;
-    position: sticky;
-    top: var(--size-sm);
+    /* It scrolls away with the page rather than sticking, so it is only ever
+       in one place. */
+    position: relative;
+    view-transition-name: site-header;
+  }
+
+  main:focus {
+    outline: none;
+  }
+
+  /* Wide enough to cover the name it opens over. */
+  .skip-link {
+    align-content: center;
+    background: var(--color-bg);
+    inset: 0 auto 0 0;
+    outline-offset: -2px;
+    padding-inline: var(--size-lg);
+    position: absolute;
     z-index: 1;
   }
 
-  header::after {
-    background: linear-gradient(var(--color-bg), transparent);
-    block-size: var(--size-lg);
-    content: "";
-    inset: 100% 0 auto;
-    opacity: 0;
-    pointer-events: none;
-    position: absolute;
+  .skip-link:not(:focus) {
+    block-size: 1px;
+    clip-path: inset(50%);
+    inline-size: 1px;
+    overflow: hidden;
+    padding: 0;
+    white-space: nowrap;
   }
 
-  @container sticky-header scroll-state(stuck: top) {
-    header::after {
-      opacity: 1;
-    }
+  .home {
+    align-content: center;
+    display: block;
+    flex: none;
+    min-block-size: var(--size-target);
+    white-space: nowrap;
+  }
+
+  /* From a page scrolled a little way, it would slide down to its place. */
+  :global(::view-transition-group(site-header)) {
+    animation: none;
   }
 </style>

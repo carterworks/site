@@ -7,7 +7,20 @@
     box-sizing: border-box;
   }
   :where(h1, h2, h3, h4, h5) {
-    font-size: initial;
+    font-size: inherit;
+  }
+  /* A browser shrinks its default monospace face; naming another first stops it. */
+  :where(code, kbd, pre, samp) {
+    font-family: ui-monospace, monospace;
+    font-size: inherit;
+  }
+  /* The font's own raised figures, where a browser can use them, need no smaller text. */
+  @supports (font-variant-position: super) {
+    :where(sup) {
+      font-size: inherit;
+      font-variant-position: super;
+      vertical-align: baseline;
+    }
   }
   :where(img, svg, video) {
     max-inline-size: 100%;
@@ -57,15 +70,15 @@
 :root {
   color-scheme: light dark;
 
-  --spacer: 0.25lh;
-  --size-2xs: calc(var(--spacer) * 0.5);
-  --size-xs: calc(var(--spacer) * 1);
-  --size-sm: calc(var(--spacer) * 2);
-  --size-md: calc(var(--spacer) * 4);
-  --size-lg: calc(var(--size-md) * 2);
-  --size-xl: calc(var(--size-md) * 4);
-  --size-2xl: calc(var(--size-xl) * 2);
-  --size-3xl: calc(var(--size-2xl) * 2);
+  /* All space is a quarter, a half, one or two lines of text, in rem: in lh a
+     step would change size with the text of whatever used it. */
+  --line-height: 1.5;
+  --size-xs: calc(var(--line-height) * 0.25rem);
+  --size-sm: calc(var(--line-height) * 0.5rem);
+  --size-md: calc(var(--line-height) * 1rem);
+  --size-lg: calc(var(--line-height) * 2rem);
+  /* The least height of a control: wide enough for a pointer, or a fingertip. */
+  --size-target: 1.5rem;
   --size-screen: 100svh;
   --size-prose: 65ch;
 
@@ -84,44 +97,55 @@
 
   accent-color: var(--color-accent);
   scrollbar-color: var(--color-accent) transparent;
+  /* Keeps what a link jumps to off the window's very edge. */
+  scroll-padding-block-start: var(--size-md);
+
+  @media (pointer: coarse) {
+    --size-target: 2.75rem;
+  }
+
+  /* Keeps the page where it is between one that scrolls and one that doesn't.
+     Wider than this, the body balances the scrollbar instead. */
+  @media (width < 52rem) {
+    scrollbar-gutter: stable;
+  }
 }
 body {
-  --top-gutter-size: clamp(var(--size-md), 40svh, var(--size-3xl));
-
   background-color: var(--color-bg);
   color: var(--color-text);
 
   font-family: "InterVariable", sans-serif;
   font-optical-sizing: auto;
-  line-height: 1.3;
+  line-height: var(--line-height);
   min-height: var(--size-screen);
+  padding-block: var(--size-lg) var(--size-md);
   display: grid;
-  grid-template:
-    [top-gutter-start] "left-gutter top-gutter right-gutter" var(
-      --top-gutter-size
-    )
-    [top-gutter-end content-row-start] "left-gutter content right-gutter" min-content
-    [content-row-end bottom-gutter-start] "left-gutter bottom-gutter right-gutter" minmax(
-      var(--size-md),
-      1fr
-    )
-    [bottom-gutter-end] /
-    [left-gutter-start] minmax(var(--size-md), auto)
-    [left-gutter-end content-col-start] minmax(0, var(--size-prose))
-    [content-col-end right-gutter-start] minmax(var(--size-md), auto)
-    [right-gutter-end];
-  place-content: center;
+  grid-template-columns:
+    minmax(var(--size-md), auto) [content-start] minmax(0, var(--size-prose))
+    [content-end] minmax(var(--size-md), auto);
+  align-content: start;
+  justify-content: center;
 
-  @media (max-width: 640px) {
-    --top-gutter-size: clamp(var(--size-md), 20svh, var(--size-lg));
-  }
-  @media (max-height: 500px) {
-    --top-gutter-size: clamp(var(--size-md), 10svh, var(--size-lg));
+  @media (width >= 52rem) {
+    /* Half the height of the homepage, its header included, which centres it
+       in the window. Every page starts there, so the header never moves; if
+       the homepage gains or loses lines, measure it again. */
+    --home-half: 14.6875rem;
+
+    padding-block-start: max(var(--size-md), 50svh - var(--home-half));
+    /* The scrollbar's width, or nothing without one, so the column is centred
+       in the window on every page. */
+    padding-inline-start: calc(100vw - 100%);
   }
 
   > * {
-    grid-area: content;
+    grid-column: content;
   }
+}
+/* The browser's own link blue, which is lighter in the dark themes. */
+a {
+  color: LinkText;
+  text-underline-offset: 0.2em;
 }
 input {
   background: var(--color-bg);
@@ -129,20 +153,30 @@ input {
   border-radius: 0;
   color: inherit;
   font: inherit;
+  min-block-size: var(--size-target);
   padding: var(--size-xs) var(--size-sm);
+}
+input::placeholder {
+  color: color-mix(in oklab, var(--color-text) 75%, var(--color-bg));
 }
 input:focus-visible {
   outline: 2px solid currentColor;
   outline-offset: 2px;
 }
 :is(ol, ul) > li + li {
-  /* match the line-height on the body */
-  margin-block-start: calc(1lh - 1em);
+  margin-block-start: var(--size-xs);
 }
 .stack > * + * {
-  margin-block-start: var(--flow-space, var(--size-md, 1lh));
+  margin-block-start: var(--flow-space, var(--size-md));
+}
+/* Every heading is the size of the text, so space shows its level and what it
+   heads. */
+.stack > * + :is(h1, h2) {
+  margin-block-start: var(--size-lg);
+}
+.stack > :is(h1, h2, h3) + :not(h1, h2, h3) {
+  margin-block-start: var(--size-sm);
 }
 a[href^="http"]:not(:has(img))::after {
   content: "↗" / "";
-  font-size: 0.8em;
 }

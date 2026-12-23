@@ -79,12 +79,15 @@ const covers = await Promise.all(
 
   .item {
     display: grid;
-    gap: var(--size-2xs);
     color: inherit;
     text-decoration: none;
   }
 
   a.item {
+    cite {
+      color: LinkText;
+    }
+
     &:hover cite,
     &:focus-visible cite {
       text-decoration: underline;

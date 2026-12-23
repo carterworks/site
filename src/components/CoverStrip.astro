@@ -74,7 +74,7 @@ const thumbs = await Promise.all(
   .strip {
     display: grid;
     grid-template-columns: repeat(8, minmax(0, 1fr));
-    gap: var(--size-2xs);
+    gap: var(--size-xs);
     margin-block-start: var(--size-xs);
   }
 
@@ -93,7 +93,7 @@ const thumbs = await Promise.all(
   .titled {
     display: grid;
     place-items: center;
-    padding: var(--size-2xs);
+    padding: var(--size-xs);
     text-align: center;
     overflow-wrap: anywhere;
     background: color-mix(in oklab, var(--color-text) 12%, var(--color-bg));

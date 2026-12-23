@@ -15,6 +15,7 @@ const sitemapPages = [
   { href: "/blog/", label: "Blog" },
   { href: "/resume/", label: "Resume" },
   { href: "/media-diet/", label: "Media diet" },
+  { href: "/play/", label: "Playground" },
   ...posts.map((post) => ({
     href: `/blog/${post.id}/`,
     label: getPostTitle(post),
@@ -169,10 +170,9 @@ const sitemapPages = [
     align-items: center;
     color: var(--color-text);
     display: flex;
-    font-size: 0.875rem;
+    flex: 0 1 12rem;
     font-weight: 400;
-    gap: var(--size-sm);
-    line-height: 1.3;
+    min-inline-size: 0;
   }
 
   dialog :is(button, input) {
@@ -187,8 +187,7 @@ const sitemapPages = [
 
   .command-trigger {
     anchor-name: --command-trigger;
-    font-size: 1rem;
-    inline-size: min(12rem, 50vw);
+    inline-size: 100%;
   }
 
   .command-label {
@@ -230,6 +229,7 @@ const sitemapPages = [
     background: transparent;
     display: block;
     inline-size: 100%;
+    min-block-size: var(--size-target);
     padding: var(--size-xs) var(--size-sm);
     text-align: start;
   }
@@ -251,8 +251,11 @@ const sitemapPages = [
     display: grid;
     gap: var(--size-sm);
     grid-template-columns: minmax(0, 1fr) auto;
+    min-block-size: var(--size-target);
+    align-content: center;
     padding: var(--size-xs) var(--size-sm);
     text-align: start;
+    text-decoration: none;
     inline-size: 100%;
   }
 
@@ -286,7 +289,6 @@ const sitemapPages = [
   }
 
   .group-label {
-    font-size: inherit;
     padding: var(--size-xs) var(--size-sm);
   }
 

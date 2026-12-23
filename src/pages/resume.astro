@@ -29,7 +29,7 @@ import BaseLayout from "../layouts/BaseLayout.astro";
       >
       <span
         ><a href="https://www.linkedin.com/in/thatcartermcbride/"
-          >linkedin.com/in/thatcartermcbride</a
+          >linkedin.com/in/<wbr />thatcartermcbride</a
         ></span
       >
     </p>
@@ -191,10 +191,9 @@ import BaseLayout from "../layouts/BaseLayout.astro";
 
 <style>
   :global(.resume) {
-    --flow-space: var(--size-sm);
-
     display: grid;
-    gap: var(--size-md);
+    gap: 1.3rem;
+    line-height: 1.3;
   }
 
   /* The children take it, not main, whose padding and margins are in lh and
@@ -216,6 +215,17 @@ import BaseLayout from "../layouts/BaseLayout.astro";
   .contact span,
   .nowrap {
     white-space: nowrap;
+  }
+
+  /* The one place an address may break, and only where it must. */
+  .contact wbr {
+    display: none;
+  }
+
+  @media screen and (width < 24rem) {
+    .contact wbr {
+      display: revert;
+    }
   }
 
   .skills p + p {
@@ -265,11 +275,14 @@ import BaseLayout from "../layouts/BaseLayout.astro";
     text-wrap: pretty;
   }
 
+  li + li {
+    margin-block-start: calc(1lh - 1em);
+  }
+
   a {
     color: inherit;
     text-decoration-color: color-mix(in srgb, currentColor 35%, transparent);
     text-decoration-thickness: 1px;
-    text-underline-offset: 0.2em;
   }
 
   a[href]::after {
@@ -286,14 +299,14 @@ import BaseLayout from "../layouts/BaseLayout.astro";
       color-scheme: light;
     }
 
-    /* The site's body is a viewport-high grid that centres its content, and
-       Chromium still honours that centring on a block container. */
+    /* The site's body is a viewport-high grid with a gap at its foot, which
+       could push the page onto a second sheet. */
     :global(body) {
       background: none;
       color: #000;
       display: block;
       min-height: 0;
-      place-content: normal;
+      padding: 0;
       container-type: inline-size;
     }
 

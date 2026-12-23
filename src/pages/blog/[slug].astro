@@ -39,17 +39,33 @@ const description = getPostDescription(entry);
     <meta property="og:article:author" content="Carter McBride" />
     <style is:global>
       article blockquote {
-        border-inline-start: 2px solid black;
+        border-inline-start: 2px solid currentColor;
         padding-inline-start: var(--size-xs);
       }
 
-      article :is(ul, ol) :is(ul, ol) {
-        padding-inline-start: 1.5em;
+      article pre {
+        padding: var(--size-sm);
+      }
+
+      article :is(ul, ol) {
+        padding-inline-start: var(--size-md);
+      }
+
+      article li > :is(ul, ol) {
+        margin-block-start: var(--size-xs);
+      }
+
+      article :is(blockquote, li) > * + p {
+        margin-block-start: var(--size-md);
+      }
+
+      article .footnotes > * + * {
+        margin-block-start: var(--size-sm);
       }
     </style>
   </Fragment>
   <article class:list={["stack", remarkPluginFrontmatter.articleClass]}>
-    <header class="stack">
+    <header>
       <h1>
         {entry.data.draft && "Rough Draft: "}{title}
       </h1>

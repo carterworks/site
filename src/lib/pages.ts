@@ -44,6 +44,11 @@ export const pages: Record<string, PageMetadata> = {
     ogTitle: "Playground",
     title: "Playground | carter.works",
   },
+  "/404/": {
+    id: "404",
+    ogTitle: "Page not found",
+    title: "Page not found | carter.works",
+  },
 };
 
 export function getPageMetadata(path: string): PageMetadata | undefined {
