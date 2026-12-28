@@ -7,6 +7,7 @@
   pages: 452
   isbn: "9781938570636"
   fable: "https://fable.co/book/the-fires-of-december-by-brandon-sanderson-9781938570636"
+  hidden: true
 - id: starsight
   title: "Starsight"
   authors: ["Brandon Sanderson"]
