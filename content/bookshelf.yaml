@@ -1,9 +1,46 @@
+- id: the-fires-of-december-brandon-sanderson
+  title: "The Fires of December"
+  authors: ["Brandon Sanderson"]
+  series: "Hoid's Travails"
+  shelf: finished
+  finished: "2026-09"
+  pages: 452
+  isbn: "9781938570636"
+  fable: "https://fable.co/book/the-fires-of-december-by-brandon-sanderson-9781938570636"
+- id: starsight
+  title: "Starsight"
+  authors: ["Brandon Sanderson"]
+  series: "Skyward"
+  shelf: finished
+  finished: "2026-12-25"
+  pages: 480
+  isbn: "9780399555831"
+  fable: "https://fable.co/book/starsight-by-brandon-sanderson-9780399555831"
+- id: sunreach-skyward-flight-novella-1
+  title: "Sunreach (Skyward Flight: Novella 1)"
+  authors: ["Brandon Sanderson", "Janci Patterson"]
+  series: "Skyward"
+  shelf: finished
+  finished: "2026-12-28"
+  pages: 208
+  isbn: "9780593566619"
+  fable: "https://fable.co/book/sunreach-skyward-flight-novella-1-by-brandon-sanderson-9780593566619"
+- id: redawn-skyward-flight-novella-2
+  title: "ReDawn (Skyward Flight: Novella 2)"
+  authors: ["Brandon Sanderson", "Janci Patterson"]
+  series: "Skyward"
+  shelf: reading
+  started: "2026-12-28"
+  pages: 208
+  isbn: "9780593566626"
+  fable: "https://fable.co/book/redawn-skyward-flight-novella-2-by-brandon-sanderson-9780593566626"
 - id: skyward
   title: "Skyward"
   authors: ["Brandon Sanderson"]
   series: "Skyward"
-  shelf: reading
+  shelf: finished
   started: "2026-12-20"
+  finished: "2026-12-22"
   pages: 528
   isbn: "9780399555794"
   fable: "https://fable.co/book/skyward-by-brandon-sanderson-9780399555794"

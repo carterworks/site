@@ -1,3 +1,12 @@
+- id: big-walk
+  title: "Big Walk"
+  hours: 31.6
+  platform: "Steam"
+  playing: true
+  lastPlayed: "2026-12-22"
+  played:
+    "2026": { hours: 31.6, last: "2026-12-22" }
+  steam: "https://store.steampowered.com/app/1478500/"
 - id: outer-wilds
   title: "Outer Wilds"
   hours: 7.6
@@ -6,15 +15,6 @@
   played:
     "2026": { hours: 7.6, last: "2026-12-21" }
   steam: "https://store.steampowered.com/app/753640/"
-- id: big-walk
-  title: "Big Walk"
-  hours: 30.0
-  platform: "Steam"
-  playing: true
-  lastPlayed: "2026-12-15"
-  played:
-    "2026": { hours: 30.0, last: "2026-12-15" }
-  steam: "https://store.steampowered.com/app/1478500/"
 - id: what-the-car
   title: "WHAT THE CAR?"
   hours: 9.4

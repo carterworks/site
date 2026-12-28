@@ -1,3 +1,15 @@
+- id: the-iron-giant-1999
+  title: "The Iron Giant"
+  year: 1999
+  shelf: "finished"
+  watched: ["2026-12-22"]
+  tmdb: "https://www.themoviedb.org/movie/10386"
+- id: the-martian-2015
+  title: "The Martian"
+  year: 2015
+  shelf: "finished"
+  watched: ["2026-12-13"]
+  tmdb: "https://www.themoviedb.org/movie/286217"
 - id: dug-s-special-mission-2009
   title: "Dug's Special Mission"
   year: 2009
